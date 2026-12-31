@@ -1,7 +1,7 @@
 # TechCoreX
 **TechCore X** es una aplicación nativa para Android diseñada para explorar, filtrar y comparar fichas técnicas completas de smartphones y tablets de **38 marcas oficiales**, combinada con monitoreo en tiempo real del hardware de tu propio dispositivo.
 
-[![Descargar última versión](https://shields.io)]([https://github.com](https://github.com/MrCountryVenezuela/TechCoreX/releases/tag/v1.0.0))
+[![Descargar última versión]([https://github.com](https://github.com/MrCountryVenezuela/TechCoreX/releases/tag/v1.0.0))
 
 ---
 
