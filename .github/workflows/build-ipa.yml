@@ -1,0 +1,52 @@
+name: Build TechCoreX IPA
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: ios
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Instalar XcodeGen
+        run: brew install xcodegen
+
+      - name: Generar proyecto Xcode
+        run: xcodegen generate
+
+      - name: Compilar TechCoreX (Release sin firma)
+        run: |
+          xcodebuild -project TechCoreX.xcodeproj \
+            -scheme TechCoreX \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Empaquetar archivo .ipa
+        run: |
+          mkdir -p Payload
+          cp -r build/Build/Products/Release-iphoneos/TechCoreX.app Payload/
+          zip -r "../TechCoreX V1.1.ipa" Payload
+
+      - name: Subir .ipa como Artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: TechCoreX-IPA
+          path: TechCoreX V1.1.ipa
+
+      - name: Adjuntar .ipa al Release v1.1 en GitHub
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: TechCoreX V1.1.ipa

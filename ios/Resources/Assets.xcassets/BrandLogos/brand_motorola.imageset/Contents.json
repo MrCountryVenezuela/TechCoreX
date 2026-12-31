@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "brand_motorola.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

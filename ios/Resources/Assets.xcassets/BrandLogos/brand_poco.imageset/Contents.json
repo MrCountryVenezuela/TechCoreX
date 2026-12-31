@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "brand_poco.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
