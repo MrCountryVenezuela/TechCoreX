@@ -16,7 +16,7 @@
 
 ## 📥 Instalación (Android 11 o superior)
 
-1. Ve a la sección de [**Releases**]([https://github.com](https://github.com/MrCountryVenezuela/TechCoreX/releases)) y descarga el archivo **`TechCoreX.V1.0.0.apk`**.
+1. Ve a la sección de [**Releases**]([https://github.com](https://github.com/MrCountryVenezuela/TechCoreX/releases)) y descarga el archivo **`TechCoreX.V1.0.5.apk`**.
 2. Ábrelo desde tu gestor de archivos en Android y acepta la instalación.
 
 ---
