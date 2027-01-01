@@ -877,7 +877,7 @@
   // Dual-deck seamless crossfade loop + safe Web Audio EQ/Limiter mastering
   // =========================================================================
   (function initBackgroundAudio() {
-    const AUDIO_SRC = '/TechCoreX_final_al_ritmo_1080x1920_60fps.mp3';
+    const AUDIO_SRC = '/Cancion.MP3';
     const TARGET_VOLUME = 0.85; // 85% (dentro del rango 80%-90%)
     const CROSSFADE_SEC = 2.6;
 
