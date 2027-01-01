@@ -379,8 +379,8 @@ button {
 .phone-frame {
   width: 100%;
   max-width: 344px;
-  border-radius: 36px;
-  padding: 16px;
+  border-radius: 44px;
+  padding: 16px 16px 12px;
   transition: all 0.45s var(--ease-out);
   animation: gentleFloat 6.5s ease-in-out infinite;
 }
@@ -389,14 +389,14 @@ button {
   background: var(--glass-bg);
   backdrop-filter: blur(26px) saturate(165%);
   -webkit-backdrop-filter: blur(26px) saturate(165%);
-  border: 1px solid var(--glass-border);
+  border: 1.5px solid var(--glass-border);
   box-shadow: inset 0 1px 0 var(--glass-highlight), var(--shadow-lg);
 }
 
 [data-ui-style="material"] .phone-frame {
   background: var(--bg-elevated);
-  border: 1px solid var(--border-strong);
-  border-radius: 28px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 40px;
   box-shadow: var(--shadow-sm);
 }
 
@@ -404,17 +404,42 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 2px 8px 14px;
+  padding: 0 8px 16px;
   font-family: var(--font-mono);
   font-size: 11px;
   color: var(--text-muted);
 }
 
+/* iPhone Dynamic Island */
 .phone-notch {
-  width: 68px;
-  height: 6px;
+  position: relative;
+  width: 92px;
+  height: 24px;
+  border-radius: 999px;
+  background: #050608;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.phone-notch::after {
+  content: "";
+  position: absolute;
+  right: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #243b6b, #080b12 72%);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.phone-home-bar {
+  width: 112px;
+  height: 4px;
   border-radius: 999px;
   background: var(--border-strong);
+  margin: 12px auto 0;
 }
 
 .phone-screen {

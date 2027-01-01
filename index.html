@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
 </head>
 <body data-ui-style="liquid">
 
@@ -139,12 +139,12 @@
           </div>
         </div>
 
-        <!-- Interactive Phone Mockup -->
+        <!-- Interactive iPhone Mockup -->
         <div class="phone-stage reveal delay-2 is-visible">
           <div class="phone-frame">
             <div class="phone-statusbar">
-              <span>12:00</span>
-              <div class="phone-notch"></div>
+              <span style="color:var(--text);font-weight:600">9:41</span>
+              <div class="phone-notch" aria-hidden="true"></div>
               <span style="color:var(--text);font-weight:600">120 Hz</span>
             </div>
 
@@ -153,8 +153,8 @@
               <div id="phone-view-catalog" class="phone-view">
                 <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px">
                   <div>
-                    <div style="font-size:0.82em;color:var(--text-muted)">Ficha Técnica · 2026</div>
-                    <div style="font-size:1.2em;font-weight:700;letter-spacing:-0.02em">Galaxy S25 Ultra</div>
+                    <div style="font-size:0.82em;color:var(--text-muted)">Ficha Técnica · Apple</div>
+                    <div style="font-size:1.2em;font-weight:700;letter-spacing:-0.02em">iPhone 16 Pro Max</div>
                   </div>
                   <span class="brand-version">5G VE</span>
                 </div>
@@ -162,19 +162,19 @@
                 <div>
                   <div class="phone-spec-row">
                     <span class="phone-spec-key">Chipset</span>
-                    <span class="phone-spec-val">Snapdragon 8 Elite · 3 nm</span>
+                    <span class="phone-spec-val">Apple A18 Pro · 3 nm</span>
                   </div>
                   <div class="phone-spec-row">
                     <span class="phone-spec-key">Pantalla</span>
-                    <span class="phone-spec-val">6.9" LTPO AMOLED 120 Hz</span>
+                    <span class="phone-spec-val">6.9" Super Retina XDR 120 Hz</span>
                   </div>
                   <div class="phone-spec-row">
                     <span class="phone-spec-key">Cámaras</span>
-                    <span class="phone-spec-val">200 + 50 + 50 + 10 MP</span>
+                    <span class="phone-spec-val">48 + 48 + 12 MP · Zoom 5×</span>
                   </div>
                   <div class="phone-spec-row">
                     <span class="phone-spec-key">Batería</span>
-                    <span class="phone-spec-val">5000 mAh · 45 W</span>
+                    <span class="phone-spec-val">4685 mAh · MagSafe 25 W</span>
                   </div>
                   <div class="phone-spec-row">
                     <span class="phone-spec-key">Bandas 4G / 5G</span>
@@ -260,6 +260,7 @@
                 <button type="button" data-phone-tab="1" class="phone-tab-btn">Comparar</button>
                 <button type="button" data-phone-tab="2" class="phone-tab-btn">Hardware</button>
               </div>
+              <div class="phone-home-bar" aria-hidden="true"></div>
             </div>
           </div>
 
