@@ -820,28 +820,16 @@
   });
 
   // =========================================================================
-  // Extended & Enhanced Background Soundtrack (80%-90% volume, default 85%)
+  // Extended & Enhanced Background Soundtrack (85% volume, icon-only toggle)
   // Dual-deck seamless crossfade loop + subtle Web Audio EQ/Limiter mastering
   // =========================================================================
   (function initBackgroundAudio() {
     const AUDIO_SRC = '/TechCoreX_final_al_ritmo_1080x1920_60fps.mp3';
-    const DEFAULT_VOLUME = 0.85; // 85% (dentro del rango 80%-90%)
+    const TARGET_VOLUME = 0.85; // 85% (dentro del rango 80%-90%)
     const CROSSFADE_SEC = 2.6;
 
-    const dock = document.getElementById('bgm-dock');
     const toggleBtn = document.getElementById('bgm-toggle');
-    const labelEl = document.getElementById('bgm-label');
-    const slider = document.getElementById('bgm-volume');
-    const pctEl = document.getElementById('bgm-pct');
-
-    if (!dock || !toggleBtn || !slider) return;
-
-    const savedVol = parseFloat(localStorage.getItem('tcx-bgm-vol'));
-    let targetVolume = Number.isFinite(savedVol) && savedVol >= 0 && savedVol <= 1 ? savedVol : DEFAULT_VOLUME;
-    let userPaused = localStorage.getItem('tcx-bgm-paused') === '1';
-
-    slider.value = String(Math.round(targetVolume * 100));
-    if (pctEl) pctEl.textContent = `${Math.round(targetVolume * 100)}%`;
+    if (!toggleBtn) return;
 
     function makeDeck() {
       const a = new Audio(AUDIO_SRC);
@@ -855,6 +843,7 @@
 
     const decks = [makeDeck(), makeDeck()];
     let activeIdx = 0;
+    let isEnabled = true; // Permanece activo por defecto
     let isPlaying = false;
     let isCrossfading = false;
     let crossfadeRaf = null;
@@ -927,35 +916,30 @@
       if (webAudioReady && deckGains[idx] && audioCtx) {
         deckGains[idx].gain.setTargetAtTime(clamped, audioCtx.currentTime, 0.03);
       } else {
-        decks[idx].volume = clamped * targetVolume;
+        decks[idx].volume = clamped * TARGET_VOLUME;
       }
     }
 
-    function applyMasterVolume(rampSec = 0.12) {
+    function applyMasterVolume(rampSec = 0.45) {
       if (webAudioReady && masterGain && audioCtx) {
         const now = audioCtx.currentTime;
         masterGain.gain.cancelScheduledValues(now);
         masterGain.gain.setValueAtTime(Math.max(masterGain.gain.value, 0.0001), now);
-        masterGain.gain.linearRampToValueAtTime(Math.max(targetVolume, 0.0001), now + rampSec);
+        masterGain.gain.linearRampToValueAtTime(TARGET_VOLUME, now + rampSec);
       } else if (!isCrossfading) {
-        decks[activeIdx].volume = targetVolume;
+        decks[activeIdx].volume = TARGET_VOLUME;
         decks[1 - activeIdx].volume = 0;
       }
     }
 
     function updateUI() {
-      dock.classList.toggle('is-playing', isPlaying);
-      toggleBtn.setAttribute('aria-pressed', String(isPlaying));
-      if (labelEl) {
-        labelEl.textContent = isPlaying ? 'Sonido activo' : 'Activar sonido';
-      }
-      if (pctEl) {
-        pctEl.textContent = `${Math.round(targetVolume * 100)}%`;
-      }
+      toggleBtn.classList.toggle('is-on', isEnabled);
+      toggleBtn.setAttribute('aria-pressed', String(isEnabled));
+      toggleBtn.setAttribute('aria-label', isEnabled ? 'Silenciar sonido de fondo' : 'Activar sonido de fondo');
     }
 
     function startCrossfadeToNextDeck() {
-      if (isCrossfading || !isPlaying) return;
+      if (isCrossfading || !isPlaying || !isEnabled) return;
       isCrossfading = true;
 
       const fromIdx = activeIdx;
@@ -971,12 +955,11 @@
         const durationMs = CROSSFADE_SEC * 1000;
 
         const step = (now) => {
-          if (!isPlaying) {
+          if (!isPlaying || !isEnabled) {
             isCrossfading = false;
             return;
           }
           const t = Math.min((now - startTs) / durationMs, 1);
-          // Equal-power crossfade curve for seamless extended loop
           const fadeIn = Math.sin(t * Math.PI * 0.5);
           const fadeOut = Math.cos(t * Math.PI * 0.5);
           setDeckLevel(toIdx, fadeIn);
@@ -996,7 +979,6 @@
 
         crossfadeRaf = requestAnimationFrame(step);
       }).catch(() => {
-        // Fallback: replay current deck cleanly
         isCrossfading = false;
         fromDeck.currentTime = 0;
         fromDeck.play().catch(() => {});
@@ -1006,7 +988,7 @@
     function startLoopMonitor() {
       clearInterval(monitorTimer);
       monitorTimer = setInterval(() => {
-        if (!isPlaying || isCrossfading) return;
+        if (!isPlaying || !isEnabled || isCrossfading) return;
         const deck = decks[activeIdx];
         if (deck.duration && Number.isFinite(deck.duration) && deck.duration > CROSSFADE_SEC * 2) {
           const remaining = deck.duration - deck.currentTime;
@@ -1017,59 +999,56 @@
       }, 220);
     }
 
-    // Safety fallback if a deck reaches 'ended' before monitor triggers
     decks.forEach((deck, idx) => {
       deck.addEventListener('ended', () => {
-        if (isPlaying && idx === activeIdx && !isCrossfading) {
+        if (isPlaying && isEnabled && idx === activeIdx && !isCrossfading) {
           deck.currentTime = 0;
           deck.play().catch(() => {});
         }
       });
     });
 
-    async function startPlayback(fromUserGesture = false) {
+    async function startOrResumePlayback() {
+      if (!isEnabled) return false;
       if (isPlaying) return true;
+
       setupWebAudio();
       if (webAudioReady && audioCtx && audioCtx.state === 'suspended') {
         try {
           await audioCtx.resume();
         } catch {
-          // Will retry on next gesture
+          // Will retry on next user gesture
         }
       }
 
       const activeDeck = decks[activeIdx];
+      // Si el deck terminó o no es válido, reinicia desde 0; si no, continúa donde se quedó
+      if (activeDeck.ended || (activeDeck.duration && activeDeck.currentTime >= activeDeck.duration - 0.15)) {
+        activeDeck.currentTime = 0;
+      }
+
       setDeckLevel(activeIdx, 1);
       setDeckLevel(1 - activeIdx, 0);
       if (!webAudioReady) {
-        activeDeck.volume = targetVolume;
+        activeDeck.volume = TARGET_VOLUME;
       }
 
       try {
         await activeDeck.play();
         isPlaying = true;
-        if (fromUserGesture) {
-          userPaused = false;
-          localStorage.setItem('tcx-bgm-paused', '0');
-        }
-        applyMasterVolume(0.95);
+        applyMasterVolume(0.55);
         startLoopMonitor();
-        updateUI();
         removeUnlockListeners();
         return true;
       } catch {
         isPlaying = false;
-        updateUI();
         return false;
       }
     }
 
     function pausePlayback() {
-      if (!isPlaying) return;
       isPlaying = false;
       isCrossfading = false;
-      userPaused = true;
-      localStorage.setItem('tcx-bgm-paused', '1');
       clearInterval(monitorTimer);
       cancelAnimationFrame(crossfadeRaf);
 
@@ -1077,26 +1056,29 @@
         const now = audioCtx.currentTime;
         masterGain.gain.cancelScheduledValues(now);
         masterGain.gain.setValueAtTime(Math.max(masterGain.gain.value, 0.0001), now);
-        masterGain.gain.linearRampToValueAtTime(0.0001, now + 0.28);
+        masterGain.gain.linearRampToValueAtTime(0.0001, now + 0.2);
         setTimeout(() => {
           if (!isPlaying) {
-            decks.forEach((d) => d.pause());
+            // Pausa preservando currentTime para continuar donde se quedó
+            decks[activeIdx].pause();
+            decks[1 - activeIdx].pause();
+            decks[1 - activeIdx].currentTime = 0;
           }
-        }, 300);
+        }, 220);
       } else {
-        decks.forEach((d) => d.pause());
+        decks[activeIdx].pause();
+        decks[1 - activeIdx].pause();
+        decks[1 - activeIdx].currentTime = 0;
       }
-      updateUI();
     }
 
     function onFirstGesture(e) {
-      if (userPaused || isPlaying) {
+      if (!isEnabled || isPlaying) {
         removeUnlockListeners();
         return;
       }
-      // If user clicked the toggle button itself, let its click handler manage state
       if (e.target && toggleBtn.contains(e.target)) return;
-      startPlayback(false);
+      startOrResumePlayback();
     }
 
     function addUnlockListeners() {
@@ -1112,29 +1094,24 @@
     }
 
     toggleBtn.addEventListener('click', () => {
-      if (isPlaying) {
+      if (isEnabled) {
+        isEnabled = false;
+        removeUnlockListeners();
         pausePlayback();
+        updateUI();
       } else {
-        startPlayback(true);
+        isEnabled = true;
+        updateUI();
+        startOrResumePlayback();
       }
     });
 
-    slider.addEventListener('input', () => {
-      const val = parseInt(slider.value, 10);
-      targetVolume = Math.max(0, Math.min(1, val / 100));
-      localStorage.setItem('tcx-bgm-vol', String(targetVolume));
-      applyMasterVolume(0.08);
-      updateUI();
-    });
-
-    // Attempt immediate autoplay if user hasn't explicitly paused; otherwise unlock on first interaction
+    // Inicia activo por defecto; si el navegador bloquea autoplay, arranca al primer toque/clic
     updateUI();
-    if (!userPaused) {
-      startPlayback(false).then((started) => {
-        if (!started) {
-          addUnlockListeners();
-        }
-      });
-    }
+    startOrResumePlayback().then((started) => {
+      if (!started && isEnabled) {
+        addUnlockListeners();
+      }
+    });
   })();
 })();

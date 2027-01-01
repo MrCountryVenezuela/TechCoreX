@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=10" />
+  <link rel="stylesheet" href="/styles.css?v=11" />
 </head>
 <body data-ui-style="liquid" class="intro-active">
 
@@ -822,23 +822,23 @@
     </div>
   </div>
 
-  <!-- Floating Extended Background Audio Dock (85% default volume) -->
-  <div id="bgm-dock" class="bgm-dock" role="region" aria-label="Control de sonido de fondo">
-    <button id="bgm-toggle" type="button" class="bgm-toggle" aria-pressed="false" aria-label="Activar o pausar sonido de fondo" title="Sonido de fondo TechCore X">
-      <span class="bgm-eq" aria-hidden="true">
-        <i></i><i></i><i></i><i></i>
-      </span>
-      <span id="bgm-label" class="bgm-label">Activar sonido</span>
-    </button>
-    <div class="bgm-volume-wrap">
-      <input id="bgm-volume" type="range" min="0" max="100" value="85" step="1" class="bgm-slider" aria-label="Volumen del sonido de fondo" />
-      <span id="bgm-pct" class="bgm-pct mono">85%</span>
-    </div>
-  </div>
+  <!-- Floating Volume Icon Button (Active by default at 85% volume) -->
+  <button id="bgm-toggle" type="button" class="bgm-fab is-on" aria-pressed="true" aria-label="Silenciar sonido de fondo" title="Sonido de fondo">
+    <svg class="bgm-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+    </svg>
+    <svg class="bgm-icon-off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+      <line x1="23" y1="9" x2="17" y2="15" />
+      <line x1="17" y1="9" x2="23" y2="15" />
+    </svg>
+  </button>
 
   <!-- Hidden iframe to trigger direct file download without leaving the page -->
   <iframe id="direct-download-frame" title="Descarga directa" style="display:none;width:0;height:0;border:0" aria-hidden="true"></iframe>
 
-  <script src="/app.js?v=10" defer></script>
+  <script src="/app.js?v=11" defer></script>
 </body>
 </html>
