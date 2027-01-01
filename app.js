@@ -1052,13 +1052,34 @@
     }
 
     async function tryAutoplayOnLoad() {
-      // 1. Intento directo con sonido (85%)
+      const activeDeck = decks[activeIdx];
+
+      // Si el script inmediato al inicio de la intro ya arrancó el sonido, adoptarlo sin cortes
+      if (!activeDeck.paused && !activeDeck.muted) {
+        isPlaying = true;
+        isEnabled = true;
+        waitingForUnmute = false;
+        activeDeck.volume = TARGET_VOLUME;
+        startLoopMonitor();
+        removeUnlockListeners();
+        updateUI();
+        ensureWebAudioIfRunning();
+        return;
+      }
+
+      // 1. Intento directo con sonido (85%) durante la intro
       const startedWithSound = await playMusic(false);
       if (startedWithSound) return;
 
+      // Reintentar apenas cargue el buffer si aún no estaba listo
+      activeDeck.addEventListener('canplay', () => {
+        if (isEnabled && (!isPlaying || waitingForUnmute)) {
+          playMusic(false);
+        }
+      }, { once: true });
+
       // 2. Si el navegador bloquea autoplay con sonido, arranca en silencio para que
-      //    al primer toque/clic/tecla se active el sonido al instante sin latencia
-      const activeDeck = decks[activeIdx];
+      //    al primer toque/clic/tecla (incluso durante la intro) suene al instante
       try {
         activeDeck.muted = true;
         await activeDeck.play();
