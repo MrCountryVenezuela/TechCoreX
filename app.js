@@ -820,7 +820,7 @@
   });
 
   // =========================================================================
-  // Extended & Enhanced Background Soundtrack (85% volume, icon-only toggle)
+  // Extended & Enhanced Background Soundtrack (85% volume, autoplay + toggle)
   // Dual-deck seamless crossfade loop + safe Web Audio EQ/Limiter mastering
   // =========================================================================
   (function initBackgroundAudio() {
@@ -831,7 +831,13 @@
     const toggleBtn = document.getElementById('bgm-toggle');
     if (!toggleBtn) return;
 
-    function makeDeck() {
+    function getOrCreateDeck(id) {
+      const existing = document.getElementById(id);
+      if (existing) {
+        existing.loop = false;
+        existing.volume = TARGET_VOLUME;
+        return existing;
+      }
       const a = new Audio(AUDIO_SRC);
       a.preload = 'auto';
       a.playsInline = true;
@@ -840,10 +846,11 @@
       return a;
     }
 
-    const decks = [makeDeck(), makeDeck()];
+    const decks = [getOrCreateDeck('bgm-deck-a'), getOrCreateDeck('bgm-deck-b')];
     let activeIdx = 0;
     let isEnabled = true; // Activo por defecto
     let isPlaying = false;
+    let waitingForUnmute = false;
     let isCrossfading = false;
     let crossfadeRaf = null;
     let monitorTimer = null;
@@ -868,7 +875,6 @@
         if (audioCtx.state === 'suspended') {
           await audioCtx.resume();
         }
-        // Nunca conectar createMediaElementSource si AudioContext no está running
         if (audioCtx.state !== 'running') return false;
 
         const lowShelf = audioCtx.createBiquadFilter();
@@ -945,6 +951,7 @@
       const fromDeck = decks[fromIdx];
       const toDeck = decks[toIdx];
 
+      toDeck.muted = false;
       toDeck.currentTime = 0;
       setDeckLevel(toIdx, 0);
 
@@ -1008,10 +1015,12 @@
 
     async function playMusic(fromGesture = false) {
       const activeDeck = decks[activeIdx];
-      // Si terminó, reinicia desde 0; si estaba pausado, continúa donde se quedó
       if (activeDeck.ended || (activeDeck.duration && activeDeck.currentTime >= activeDeck.duration - 0.15)) {
         activeDeck.currentTime = 0;
       }
+
+      activeDeck.muted = false;
+      decks[1 - activeIdx].muted = false;
 
       if (fromGesture) {
         await ensureWebAudioIfRunning();
@@ -1028,10 +1037,10 @@
         await activeDeck.play();
         isPlaying = true;
         isEnabled = true;
+        waitingForUnmute = false;
         startLoopMonitor();
         removeUnlockListeners();
         updateUI();
-        // Si arrancó en autoplay nativo, intenta activar ecualización si el contexto está disponible
         if (!fromGesture) {
           ensureWebAudioIfRunning();
         }
@@ -1042,15 +1051,33 @@
       }
     }
 
+    async function tryAutoplayOnLoad() {
+      // 1. Intento directo con sonido (85%)
+      const startedWithSound = await playMusic(false);
+      if (startedWithSound) return;
+
+      // 2. Si el navegador bloquea autoplay con sonido, arranca en silencio para que
+      //    al primer toque/clic/tecla se active el sonido al instante sin latencia
+      const activeDeck = decks[activeIdx];
+      try {
+        activeDeck.muted = true;
+        await activeDeck.play();
+        waitingForUnmute = true;
+      } catch {
+        waitingForUnmute = false;
+      }
+      addUnlockListeners();
+    }
+
     function pauseMusic() {
       isPlaying = false;
       isEnabled = false;
+      waitingForUnmute = false;
       isCrossfading = false;
       clearInterval(monitorTimer);
       cancelAnimationFrame(crossfadeRaf);
       removeUnlockListeners();
 
-      // Pausa de inmediato preservando currentTime para reanudar donde se quedó
       decks[activeIdx].pause();
       decks[1 - activeIdx].pause();
       decks[1 - activeIdx].currentTime = 0;
@@ -1058,7 +1085,7 @@
     }
 
     function onFirstGesture(e) {
-      if (!isEnabled || isPlaying) {
+      if (!isEnabled || (isPlaying && !waitingForUnmute)) {
         removeUnlockListeners();
         return;
       }
@@ -1069,35 +1096,34 @@
     function addUnlockListeners() {
       window.addEventListener('pointerdown', onFirstGesture, { passive: true });
       window.addEventListener('touchstart', onFirstGesture, { passive: true });
+      window.addEventListener('touchend', onFirstGesture, { passive: true });
+      window.addEventListener('mousedown', onFirstGesture, { passive: true });
       window.addEventListener('click', onFirstGesture, { passive: true });
       window.addEventListener('keydown', onFirstGesture, { passive: true });
+      window.addEventListener('wheel', onFirstGesture, { passive: true });
     }
 
     function removeUnlockListeners() {
       window.removeEventListener('pointerdown', onFirstGesture);
       window.removeEventListener('touchstart', onFirstGesture);
+      window.removeEventListener('touchend', onFirstGesture);
+      window.removeEventListener('mousedown', onFirstGesture);
       window.removeEventListener('click', onFirstGesture);
       window.removeEventListener('keydown', onFirstGesture);
+      window.removeEventListener('wheel', onFirstGesture);
     }
 
     toggleBtn.addEventListener('click', () => {
-      if (isPlaying) {
-        // Si está sonando -> pausa la música
+      if (isPlaying && !waitingForUnmute) {
         pauseMusic();
       } else {
-        // Si estaba pausada o bloqueada por el navegador -> reproduce / continúa
         isEnabled = true;
         updateUI();
         playMusic(true);
       }
     });
 
-    // Inicia activo por defecto; intenta reproducir al cargar y desbloquea al primer toque si el navegador bloquea autoplay
     updateUI();
-    playMusic(false).then((started) => {
-      if (!started && isEnabled) {
-        addUnlockListeners();
-      }
-    });
+    tryAutoplayOnLoad();
   })();
 })();

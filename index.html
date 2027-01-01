@@ -822,8 +822,12 @@
     </div>
   </div>
 
+  <!-- Extended Background Audio Elements (declarative autoplay) -->
+  <audio id="bgm-deck-a" src="/TechCoreX_final_al_ritmo_1080x1920_60fps.mp3" autoplay playsinline preload="auto"></audio>
+  <audio id="bgm-deck-b" src="/TechCoreX_final_al_ritmo_1080x1920_60fps.mp3" playsinline preload="auto"></audio>
+
   <!-- Floating Volume Icon Button (Active by default at 85% volume) -->
-  <button id="bgm-toggle" type="button" class="bgm-fab is-on" aria-pressed="true" aria-label="Silenciar sonido de fondo" title="Sonido de fondo">
+  <button id="bgm-toggle" type="button" class="bgm-fab is-on" aria-pressed="true" aria-label="Pausar sonido de fondo" title="Sonido de fondo">
     <svg class="bgm-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
       <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
@@ -839,6 +843,6 @@
   <!-- Hidden iframe to trigger direct file download without leaving the page -->
   <iframe id="direct-download-frame" title="Descarga directa" style="display:none;width:0;height:0;border:0" aria-hidden="true"></iframe>
 
-  <script src="/app.js?v=12" defer></script>
+  <script src="/app.js?v=13" defer></script>
 </body>
 </html>
