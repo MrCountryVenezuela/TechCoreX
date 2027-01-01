@@ -103,7 +103,7 @@ struct BrandDevicesView: View {
                         .padding(.horizontal, 16)
                     } else {
                         LazyVStack(spacing: 12) {
-                            ForEach(filteredDevices) { device in
+                            ForEach(filteredDevices, id: \.slug) { device in
                                 NavigationLink(value: device) {
                                     DeviceRowCard(device: device)
                                 }

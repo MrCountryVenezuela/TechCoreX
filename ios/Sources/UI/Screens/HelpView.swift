@@ -131,6 +131,17 @@ struct HelpView: View {
                                 openURL(AppLinks.whatsappHelpURL)
                             }
                             .padding(.top, 6)
+
+                            LiquidGlassPillButton(
+                                title: L10n.tr("official_website_title"),
+                                systemImage: "safari.fill",
+                                accent: palette.accent,
+                                secondaryAccent: palette.secondaryAccent,
+                                isProminent: false,
+                                fullWidth: true
+                            ) {
+                                openURL(AppLinks.officialWebsiteURL)
+                            }
                         }
                     }
                 }

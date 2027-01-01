@@ -177,7 +177,12 @@ struct SectionIntroOverlay: View {
 
     var body: some View {
         ZStack {
-            (colorScheme == .dark ? Color(hex: 0x060A14, alpha: 0.97) : Color(hex: 0xF0F6FF, alpha: 0.97))
+            // Opaque + frosted glass backdrop so underlying content never flickers during entrance
+            (colorScheme == .dark ? Color(hex: 0x060A14, alpha: 0.92) : Color(hex: 0xEEF4FF, alpha: 0.92))
+                .ignoresSafeArea()
+            Rectangle()
+                .fill(.regularMaterial)
+                .opacity(colorScheme == .dark ? 0.55 : 0.72)
                 .ignoresSafeArea()
 
             VStack(spacing: 16) {

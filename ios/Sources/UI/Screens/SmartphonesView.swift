@@ -1,5 +1,13 @@
 import SwiftUI
 
+private struct SmartphonesIntroDescriptor: Equatable {
+    let token: UUID
+    let systemImage: String
+    let title: String
+    let subtitle: String
+    let useSecondaryAccent: Bool
+}
+
 struct SmartphonesView: View {
     @EnvironmentObject private var appState: AppStateViewModel
     @Environment(\.colorScheme) private var colorScheme
@@ -8,7 +16,13 @@ struct SmartphonesView: View {
     @State private var searchText: String = ""
     @State private var searchResults: [DeviceModel] = []
     @State private var isSearching: Bool = false
-    @State private var showBrandsIntro: Bool = false
+    @State private var activeIntro: SmartphonesIntroDescriptor? = SmartphonesIntroDescriptor(
+        token: UUID(),
+        systemImage: "iphone.gen3",
+        title: L10n.tr("nav_smartphones"),
+        subtitle: L10n.tr("smartphones_intro_subtitle"),
+        useSecondaryAccent: false
+    )
 
     private let brandGridColumns = [
         GridItem(.flexible(), spacing: 12),
@@ -71,18 +85,21 @@ struct SmartphonesView: View {
                     }
                 }
 
-                // Animated Section Intro Overlay (~1.1s) when entering "Brands" subtab
-                if showBrandsIntro {
+                // Animated Section Intro Overlay on entering Smartphones & switching Latest/Brands/Comparison
+                if let intro = activeIntro {
                     SectionIntroOverlay(
-                        systemImage: "square.grid.2x2.fill",
-                        title: L10n.tr("smartphones_tab_brands"),
-                        subtitle: L10n.tr("brands_intro_subtitle"),
-                        accent: palette.accent,
-                        secondaryAccent: palette.secondaryAccent
+                        systemImage: intro.systemImage,
+                        title: intro.title,
+                        subtitle: intro.subtitle,
+                        accent: intro.useSecondaryAccent ? palette.secondaryAccent : palette.accent,
+                        secondaryAccent: intro.useSecondaryAccent ? palette.accent : palette.secondaryAccent
                     ) {
-                        showBrandsIntro = false
+                        if activeIntro?.token == intro.token {
+                            activeIntro = nil
+                        }
                     }
-                    .zIndex(20)
+                    .id(intro.token)
+                    .zIndex(30)
                 }
             }
             .navigationBarHidden(true)
@@ -94,9 +111,7 @@ struct SmartphonesView: View {
             }
         }
         .onChange(of: appState.smartphonesSubTab) { newSubTab in
-            if newSubTab == .brands {
-                showBrandsIntro = true
-            }
+            activeIntro = introDescriptor(for: newSubTab)
         }
         .onChange(of: typeFilter) { newFilter in
             Task { await appState.loadLatest(filter: newFilter, force: false) }
@@ -113,6 +128,35 @@ struct SmartphonesView: View {
             guard !Task.isCancelled else { return }
             searchResults = await appState.searchDevices(query: trimmed)
             isSearching = false
+        }
+    }
+
+    private func introDescriptor(for subTab: SmartphonesSubTab) -> SmartphonesIntroDescriptor {
+        switch subTab {
+        case .latest:
+            return SmartphonesIntroDescriptor(
+                token: UUID(),
+                systemImage: "sparkles",
+                title: L10n.tr("smartphones_tab_latest"),
+                subtitle: L10n.tr("latest_intro_subtitle"),
+                useSecondaryAccent: false
+            )
+        case .brands:
+            return SmartphonesIntroDescriptor(
+                token: UUID(),
+                systemImage: "square.grid.2x2.fill",
+                title: L10n.tr("smartphones_tab_brands"),
+                subtitle: L10n.tr("brands_intro_subtitle"),
+                useSecondaryAccent: true
+            )
+        case .compare:
+            return SmartphonesIntroDescriptor(
+                token: UUID(),
+                systemImage: "arrow.left.arrow.right.circle.fill",
+                title: L10n.tr("smartphones_tab_compare"),
+                subtitle: L10n.tr("compare_intro_subtitle"),
+                useSecondaryAccent: false
+            )
         }
     }
 
@@ -185,7 +229,7 @@ struct SmartphonesView: View {
                     .padding(.top, 20)
                 } else {
                     LazyVStack(spacing: 12) {
-                        ForEach(devices) { device in
+                        ForEach(devices, id: \.slug) { device in
                             NavigationLink(value: device) {
                                 DeviceRowCard(device: device)
                             }
@@ -269,7 +313,7 @@ struct SmartphonesView: View {
 
             ScrollView(showsIndicators: false) {
                 LazyVGrid(columns: brandGridColumns, spacing: 12) {
-                    ForEach(appState.sortedBrands) { brand in
+                    ForEach(appState.sortedBrands, id: \.slug) { brand in
                         NavigationLink(value: brand) {
                             LiquidGlassCard(accentPalette: appState.accentPalette, cornerRadius: 22, padding: 14) {
                                 HStack(spacing: 12) {
@@ -315,7 +359,7 @@ struct SmartphonesView: View {
                     .padding(.top, 44)
             } else {
                 LazyVStack(spacing: 12) {
-                    ForEach(searchResults) { device in
+                    ForEach(searchResults, id: \.slug) { device in
                         NavigationLink(value: device) {
                             DeviceRowCard(device: device)
                         }

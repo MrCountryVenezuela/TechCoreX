@@ -60,7 +60,7 @@ struct FavoritesView: View {
                             .padding(.top, 26)
                         } else {
                             LazyVStack(spacing: 12) {
-                                ForEach(favoritesStore.favorites) { device in
+                                ForEach(favoritesStore.favorites, id: \.slug) { device in
                                     NavigationLink(value: device) {
                                         DeviceRowCard(device: device)
                                     }
