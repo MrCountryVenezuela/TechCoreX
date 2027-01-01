@@ -1,27 +1,38 @@
-# TechCoreX
-**TechCore X** es una aplicación nativa para Android diseñada para explorar, filtrar y comparar fichas técnicas completas de smartphones y tablets de **38 marcas oficiales**, combinada con monitoreo en tiempo real del hardware de tu propio dispositivo.
----
+# 🚀 TechCore X (v1.1)
 
-## ✨ Características Principales
+**TechCore X** es una plataforma gratuita y sin anuncios creada por **DevTecnology Corporation** para consultar, filtrar y comparar fichas técnicas detalladas de teléfonos y tablets de **38 marcas**, junto con monitoreo en tiempo real del hardware de tu propio equipo.
 
-- **Catálogo de 38 Marcas e Historial Completo:** Consulta especificaciones detalladas desde modelos clásicos (año 2000) hasta los lanzamientos más recientes del mercado.
-- **Sincronización Automática:** Actualización en segundo plano con notificaciones opcionales cuando se detectan nuevos lanzamientos oficiales.
-- **Ficha Técnica Granular:** Información organizada por secciones: Pantalla, Chipset/CPU/GPU (fabricación en nm e ISA), Memoria RAM y almacenamiento, Cámaras lente por lente, Vídeo, Audio, Batería, Sensores y Bandas 5G/4G adaptadas a tu país.
-- **Comparación Lado a Lado:** Enfrenta hasta 3 smartphones o tablets simultáneamente resaltando automáticamente las mejores especificaciones.
-- **Panel de Hardware en Vivo:** Supervisa en tiempo real las frecuencias por núcleo de tu CPU, uso de memoria RAM, almacenamiento interno, estado de batería y tasa de refresco activa (60/90/120/144 Hz).
-- **Dos Estilos Visuales:** Alterna al instante entre **Liquid Glass** y **Material 3 Expressive** (con soporte para color dinámico del dispositivo), tema claro/oscuro e interfaz en **Español, Inglés y Portugués**.
-- **Favoritos sin Conexión:** Guarda tus dispositivos para consultar sus especificaciones en cualquier momento sin internet.
+Disponible de forma nativa para **Android**, **iPhone (iOS)** y **Windows 10/11**.
+
+- 🌐 **Web oficial:** [Aquí Nuestra Web Oficial](https://techcorex.vercel.app/)
+- 📦 **Descargas oficiales:** [GitHub Releases v1.1](https://github.com/MrCountryVenezuela/TechCoreX/releases)
+- 💖 **Apoyar el proyecto:** [Presiona Aquí para la donación](https://techcorex-donaciones.vercel.app/)
 
 ---
 
-## 📥 Instalación (Android 11 o superior)
+## ✨ Novedades y Funciones
 
-1. Ve a la sección de [**Releases**]([https://github.com](https://github.com/MrCountryVenezuela/TechCoreX/releases)) y descarga el archivo **`TechCoreX.V1.0.5.apk`**.
-2. Ábrelo desde tu gestor de archivos en Android y acepta la instalación.
+- **Catálogo de 38 Marcas e Historial Completo:** Especificaciones desde el año 2000 hasta los últimos lanzamientos, con orden **Predeterminado** o **A–Z** e imágenes en alta resolución.
+- **Comparador Lado a Lado:** Enfrenta hasta 3 equipos simultáneamente resaltando las ventajas de cada uno.
+- **Telemetría de Hardware en Vivo:** Supervisa en tiempo real la CPU, memoria RAM, almacenamiento, batería y frecuencia de pantalla en Android, iOS o PC Windows.
+- **Radar Regional 4G / 5G:** Detección automática de país para verificar compatibilidad de bandas y redes móviles locales.
+- **Interfaz Liquid Glass y Personalización:** Animaciones fluidas de cristal, escala de texto en vivo (*Tamaño de Visualización*), soporte bilingüe (**Español / Inglés**) y modo **Favoritos** sin conexión.
+- **Soporte Directo:** Pestaña **Ayuda** integrada con asistencia por WhatsApp y aviso automático de actualizaciones.
+
+---
+
+## 📥 Descarga e Instalación (v1.1)
+
+Entra a [Releases v1.1](https://github.com/MrCountryVenezuela/TechCoreX/releases) y descarga el instalador de tu sistema en la sección **Assets**:
+
+1. **🤖 Android (Android 11 o superior):** Descarga **`TechCoreX V1.1.apk`**, ábrelo desde tu gestor de archivos y completa la instalación.
+2. **🍎 iPhone / iOS (iOS 16.0 o superior):** Descarga **`TechCoreX V1.1.ipa`** e instálalo mediante **SideStore**, **AltStore**, **Sideloadly** o **TrollStore**.
+3. **💻 Windows (Windows 10 / 11):** Descarga **`TechCoreX V1.1.exe`** y sigue el asistente personalizado para instalarlo y crear el acceso directo en el Escritorio.
 
 ---
 
 ## 🔒 Privacidad y Aviso Legal
 
-- **Política de Privacidad:** Consulta nuestras políticas en [PRIVACY.md](PRIVACY.md). No recopilamos datos personales ni requerimos registro de usuario.
-- **Aviso de Marcas:** *TechCore X* es una herramienta informativa independiente de referencia técnica y no está afiliada, patrocinada ni respaldada por los fabricantes mencionados.
+- **Sin rastreo ni cuentas:** No recopilamos datos personales; tus favoritos y ajustes se guardan localmente en tu dispositivo. Consulta [PRIVACY.md](PRIVACY.md).
+- **Aviso legal:** *TechCore X* es una herramienta informativa independiente y no está afiliada a los fabricantes mencionados.
+
