@@ -543,13 +543,13 @@
     windows: {
       title: 'Cómo descargar en Windows 10 / 11',
       subtitle: 'Guía para Google Chrome, Edge, Firefox u otros navegadores:',
-      fileName: 'TechCoreX.V1.1.apk',
-      sizeText: '6.4 MB',
-      url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.apk',
+      fileName: 'TechCoreX.V1.1.exe',
+      sizeText: '91.3 MB',
+      url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.exe',
       steps: [
-        'En <strong>Google Chrome</strong> (u otro navegador en Windows), espera 3 segundos y revisa la descarga en la esquina superior derecha (<strong>Ctrl + J</strong>).',
-        'Si el navegador muestra un aviso de archivo poco común, selecciona <strong>Conservar</strong> para finalizar la descarga en tu PC.',
-        'Abre el archivo descargado (si es instalador Windows y aparece <em>SmartScreen</em>, pulsa <strong>Más información → Ejecutar de todas formas</strong>; si es <code>.apk</code>, ábrelo en <strong>WSA</strong> o <strong>BlueStacks</strong>).'
+        'En <strong>Google Chrome</strong> (Edge, Firefox u otro navegador), espera 3 segundos y revisa la descarga de <strong>TechCoreX.V1.1.exe</strong> arriba a la derecha (<strong>Ctrl + J</strong>).',
+        'Si el navegador muestra un aviso de archivo poco común, pulsa <strong>Conservar</strong> para completar la descarga en tu PC.',
+        'Haz doble clic en <strong>TechCoreX.V1.1.exe</strong> para instalar (si aparece <em>Windows SmartScreen</em>, selecciona <strong>Más información → Ejecutar de todas formas</strong>).'
       ]
     }
   };
@@ -714,7 +714,7 @@
       const assets = Array.isArray(data.assets) ? data.assets : [];
       const apk = assets.find((a) => /\.apk$/i.test(a.name));
       const ipa = assets.find((a) => /\.ipa$/i.test(a.name));
-      const win = assets.find((a) => /\.(exe|msi|msix|zip)$/i.test(a.name) && /win|windows|x64|setup|techcore/i.test(a.name));
+      const win = assets.find((a) => /\.exe$/i.test(a.name)) || assets.find((a) => /\.(msi|msix)$/i.test(a.name));
 
       if (apk) {
         const sizeMb = `${(apk.size / (1024 * 1024)).toFixed(1)} MB`;
@@ -723,11 +723,6 @@
         osPackages.android.fileName = apk.name;
         osPackages.android.sizeText = sizeMb;
         osPackages.android.url = apk.browser_download_url;
-        if (!win) {
-          osPackages.windows.fileName = apk.name;
-          osPackages.windows.sizeText = sizeMb;
-          osPackages.windows.url = apk.browser_download_url;
-        }
       }
       if (ipa) {
         const sizeMb = `${(ipa.size / (1024 * 1024)).toFixed(1)} MB`;
