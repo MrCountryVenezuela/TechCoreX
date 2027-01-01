@@ -33,7 +33,10 @@ final class AppStateViewModel: ObservableObject {
         didSet { UserDefaults.standard.set(accentPalette.rawValue, forKey: Keys.accentPalette) }
     }
     @Published var brandsSortOrder: BrandsSortOrder {
-        didSet { UserDefaults.standard.set(brandsSortOrder.rawValue, forKey: Keys.brandsSortOrder) }
+        didSet {
+            UserDefaults.standard.set(brandsSortOrder.rawValue, forKey: Keys.brandsSortOrder)
+            recomputeSortedBrands()
+        }
     }
     @Published var autoSyncEnabled: Bool {
         didSet { UserDefaults.standard.set(autoSyncEnabled, forKey: Keys.autoSync) }
@@ -53,8 +56,11 @@ final class AppStateViewModel: ObservableObject {
         }
     }
 
-    // MARK: - Catalog State
-    @Published var brands: [BrandModel] = BrandCatalog.seedBrands
+    // MARK: - Catalog State (Pre-sorted to prevent per-frame recomputation)
+    @Published var brands: [BrandModel] = BrandCatalog.seedBrands {
+        didSet { recomputeSortedBrands() }
+    }
+    @Published private(set) var sortedBrands: [BrandModel] = []
     @Published var latestByFilter: [DeviceTypeFilter: [DeviceModel]] = [:]
     @Published var isLoadingLatest: Bool = false
     @Published var isLoadingBrands: Bool = false
@@ -72,6 +78,7 @@ final class AppStateViewModel: ObservableObject {
 
     private var detailedDeviceCache: [String: DeviceModel] = [:]
     private var donationScheduledForSession = false
+    private var hasBootstrapped = false
     private var lastKnownLatestSlug: String? {
         get { UserDefaults.standard.string(forKey: Keys.lastLatestSlug) }
         set { UserDefaults.standard.set(newValue, forKey: Keys.lastLatestSlug) }
@@ -98,22 +105,32 @@ final class AppStateViewModel: ObservableObject {
         self.displaySize = DisplaySizeOption(rawValue: defaults.string(forKey: Keys.displaySize) ?? "") ?? .normal
         self.themeMode = AppThemeMode(rawValue: defaults.string(forKey: Keys.themeMode) ?? "") ?? .dark
         self.accentPalette = AccentPalette(rawValue: defaults.string(forKey: Keys.accentPalette) ?? "") ?? .cyan
-        self.brandsSortOrder = BrandsSortOrder(rawValue: defaults.string(forKey: Keys.brandsSortOrder) ?? "") ?? .defaultOrder
+        let initialSort = BrandsSortOrder(rawValue: defaults.string(forKey: Keys.brandsSortOrder) ?? "") ?? .defaultOrder
+        self.brandsSortOrder = initialSort
         self.autoSyncEnabled = defaults.object(forKey: Keys.autoSync) == nil ? true : defaults.bool(forKey: Keys.autoSync)
         self.launchNotificationsEnabled = defaults.bool(forKey: Keys.launchNotif)
 
         let savedCode = defaults.string(forKey: Keys.countryCode)
         let savedName = defaults.string(forKey: Keys.countryName) ?? ""
         self.detectedCountry = CountryCatalog.resolveOption(code: savedCode, customName: savedName)
+        self.sortedBrands = BrandCatalog.sort(BrandCatalog.seedBrands, order: initialSort)
     }
 
-    var sortedBrands: [BrandModel] {
-        BrandCatalog.sort(brands, order: brandsSortOrder)
+    private func recomputeSortedBrands() {
+        let currentBrands = brands
+        let currentOrder = brandsSortOrder
+        let sorted = BrandCatalog.sort(currentBrands, order: currentOrder)
+        if sorted != sortedBrands {
+            sortedBrands = sorted
+        }
     }
 
     // MARK: - App Startup & Donation Flow
 
     func bootstrapData() async {
+        guard !hasBootstrapped else { return }
+        hasBootstrapped = true
+
         async let brandsTask: Void = loadBrands(force: false)
         async let latestTask: Void = loadLatest(filter: .all, force: false)
         async let updateTask: Void = checkForUpdates(silent: true)
@@ -141,18 +158,16 @@ final class AppStateViewModel: ObservableObject {
         }
     }
 
-    // MARK: - API Loading
+    // MARK: - API Loading (Background network + decoding, MainActor state assignment)
 
     func loadBrands(force: Bool = false) async {
-        if !force && brands.count >= 38 && !isLoadingBrands {
-            // Still allow first network fetch once
-        }
+        guard !isLoadingBrands else { return }
         isLoadingBrands = true
         defer { isLoadingBrands = false }
 
         do {
-            let remote = try await TechCoreAPIService.shared.fetchBrands()
-            if !remote.isEmpty {
+            let remote = try await TechCoreAPIService.shared.fetchBrands(forceRefresh: force)
+            if !remote.isEmpty && remote != self.brands {
                 self.brands = remote
             }
         } catch {
@@ -170,13 +185,18 @@ final class AppStateViewModel: ObservableObject {
         latestErrorMessage = nil
         defer { isLoadingLatest = false }
 
+        let countryCode = detectedCountry.code
         do {
-            let devices = try await TechCoreAPIService.shared.fetchLatestDevices(
-                countryCode: detectedCountry.code,
-                type: filter
+            let sorted = try await TechCoreAPIService.shared.fetchLatestDevices(
+                countryCode: countryCode,
+                type: filter,
+                forceRefresh: force
             )
-            let sorted = devices.sorted { $0.releaseDateSortKey > $1.releaseDateSortKey }
             latestByFilter[filter] = sorted
+
+            // Background prefetch top 8 device thumbnails into NSCache for instant zero-flicker scroll
+            let topURLs = sorted.prefix(8).compactMap(\.resolvedImageURL)
+            prefetchImages(topURLs)
 
             if filter == .all, let newest = sorted.first {
                 let previous = lastKnownLatestSlug
@@ -203,10 +223,12 @@ final class AppStateViewModel: ObservableObject {
         if let cached = detailedDeviceCache[slug], cached.specs != nil {
             return cached
         }
+        let countryCode = detectedCountry.code
         do {
             let detailed = try await TechCoreAPIService.shared.fetchDeviceDetail(
                 slug: slug,
-                countryCode: detectedCountry.code
+                countryCode: countryCode,
+                forceRefresh: false
             )
             detailedDeviceCache[slug] = detailed
             favoritesStore.upsertIfFavorite(detailed)
@@ -222,15 +244,29 @@ final class AppStateViewModel: ObservableObject {
         do {
             return try await TechCoreAPIService.shared.searchDevices(query: trimmed, page: 1)
         } catch {
-            // Fallback local search across loaded latest + favorites
             let pool = (latestByFilter[.all] ?? []) + favoritesStore.favorites
-            var seen = Set<String>()
-            return pool.filter { dev in
-                guard !seen.contains(dev.slug) else { return false }
-                seen.insert(dev.slug)
-                return dev.fullDisplayName.localizedCaseInsensitiveContains(trimmed)
-                    || dev.brandName.localizedCaseInsensitiveContains(trimmed)
-                    || dev.chipset.localizedCaseInsensitiveContains(trimmed)
+            return await Task.detached(priority: .userInitiated) {
+                var seen = Set<String>()
+                return pool.filter { dev in
+                    guard !seen.contains(dev.slug) else { return false }
+                    seen.insert(dev.slug)
+                    return dev.fullDisplayName.localizedCaseInsensitiveContains(trimmed)
+                        || dev.brandName.localizedCaseInsensitiveContains(trimmed)
+                        || dev.chipset.localizedCaseInsensitiveContains(trimmed)
+                }
+            }.value
+        }
+    }
+
+    private func prefetchImages(_ urls: [URL]) {
+        guard !urls.isEmpty else { return }
+        Task.detached(priority: .utility) {
+            await withTaskGroup(of: Void.self) { group in
+                for url in urls {
+                    group.addTask {
+                        _ = await ImageCacheManager.shared.loadImage(from: url)
+                    }
+                }
             }
         }
     }

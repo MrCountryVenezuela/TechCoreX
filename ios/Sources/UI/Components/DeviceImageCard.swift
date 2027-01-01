@@ -1,6 +1,68 @@
 import SwiftUI
 import UIKit
 
+/// Flicker-free cached image view backed by NSCache + 100 MB disk cache + background bitmap decoding.
+struct CachedDeviceImage: View {
+    let url: URL?
+    var padding: CGFloat = 8
+    var accent: Color = Color(hex: 0x38BDF8)
+    var placeholderIconSize: CGFloat = 28
+
+    @State private var loadedImage: UIImage?
+    @State private var isLoading: Bool = false
+
+    init(url: URL?, padding: CGFloat = 8, accent: Color = Color(hex: 0x38BDF8), placeholderIconSize: CGFloat = 28) {
+        self.url = url
+        self.padding = padding
+        self.accent = accent
+        self.placeholderIconSize = placeholderIconSize
+        if let url, let cached = ImageCacheManager.shared.cachedImage(for: url) {
+            _loadedImage = State(initialValue: cached)
+        } else {
+            _loadedImage = State(initialValue: nil)
+        }
+    }
+
+    var body: some View {
+        Group {
+            if let image = loadedImage {
+                Image(uiImage: image)
+                    .resizable()
+                    .interpolation(.high)
+                    .scaledToFit()
+                    .padding(padding)
+            } else if isLoading {
+                ProgressView()
+                    .tint(accent)
+            } else {
+                Image(systemName: "iphone")
+                    .font(.system(size: placeholderIconSize, weight: .light))
+                    .foregroundColor(Color(hex: 0x94A3B8))
+            }
+        }
+        .task(id: url) {
+            guard let url else {
+                loadedImage = nil
+                isLoading = false
+                return
+            }
+            if let cached = ImageCacheManager.shared.cachedImage(for: url) {
+                if loadedImage !== cached {
+                    loadedImage = cached
+                }
+                isLoading = false
+                return
+            }
+            isLoading = true
+            let decoded = await ImageCacheManager.shared.loadImage(from: url)
+            if !Task.isCancelled {
+                loadedImage = decoded
+                isLoading = false
+            }
+        }
+    }
+}
+
 /// Renders HD smartphone/tablet images inside a clean rounded white container without transparent cropping.
 struct DeviceImageCard: View {
     let imageURL: URL?
@@ -20,35 +82,15 @@ struct DeviceImageCard: View {
                 }
                 .shadow(color: Color.black.opacity(0.08), radius: 6, x: 0, y: 3)
 
-            if let url = imageURL {
-                AsyncImage(url: url, transaction: Transaction(animation: .easeInOut(duration: 0.2))) { phase in
-                    switch phase {
-                    case .success(let image):
-                        image
-                            .resizable()
-                            .scaledToFit()
-                            .padding(padding)
-                    case .failure:
-                        placeholder
-                    case .empty:
-                        ProgressView()
-                            .tint(accent)
-                    @unknown default:
-                        placeholder
-                    }
-                }
-            } else {
-                placeholder
-            }
+            CachedDeviceImage(
+                url: imageURL,
+                padding: padding,
+                accent: accent,
+                placeholderIconSize: min(width, height) * 0.34
+            )
         }
         .frame(width: width, height: height)
         .clipShape(RoundedRectangle(cornerRadius: cornerRadius, style: .continuous))
-    }
-
-    private var placeholder: some View {
-        Image(systemName: "iphone")
-            .font(.system(size: min(width, height) * 0.34, weight: .light))
-            .foregroundColor(Color(hex: 0x94A3B8))
     }
 }
 

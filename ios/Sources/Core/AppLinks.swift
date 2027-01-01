@@ -2,6 +2,7 @@ import Foundation
 
 enum AppLinks {
     static let apiBaseURL = "https://tech-core-x-api.vercel.app/v1/"
+    static let officialWebsiteURL = URL(string: "https://techcorex.vercel.app/")!
     static let donationURL = URL(string: "https://techcorex-donaciones.vercel.app/")!
     static let whatsappHelpURL = URL(string: "https://wa.me/584121611045")!
     static let githubReleasesPageURL = URL(string: "https://github.com/MrCountryVenezuela/TechCoreX-iOS/releases")!

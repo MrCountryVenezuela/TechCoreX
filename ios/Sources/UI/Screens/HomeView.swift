@@ -5,6 +5,8 @@ struct HomeView: View {
     @ObservedObject var hardwareMonitor: DeviceHardwareMonitor
     @Environment(\.colorScheme) private var colorScheme
 
+    @State private var showSectionIntro: Bool = true
+
     var body: some View {
         let palette = TechCorePalette.current(colorScheme: colorScheme, accentPalette: appState.accentPalette)
         let hw = hardwareMonitor.snapshot
@@ -243,7 +245,7 @@ struct HomeView: View {
                             }
                         } else {
                             LazyVStack(spacing: 12) {
-                                ForEach(latest) { device in
+                                ForEach(latest, id: \.slug) { device in
                                     NavigationLink(value: device) {
                                         DeviceRowCard(device: device)
                                     }
@@ -258,6 +260,20 @@ struct HomeView: View {
                 .refreshable {
                     hardwareMonitor.refresh()
                     await appState.loadLatest(filter: .all, force: true)
+                }
+
+                // Animated Section Intro Overlay on entering Home
+                if showSectionIntro {
+                    SectionIntroOverlay(
+                        systemImage: "cpu.fill",
+                        title: L10n.tr("nav_home"),
+                        subtitle: L10n.tr("home_intro_subtitle"),
+                        accent: palette.accent,
+                        secondaryAccent: palette.secondaryAccent
+                    ) {
+                        showSectionIntro = false
+                    }
+                    .zIndex(30)
                 }
             }
             .navigationBarHidden(true)

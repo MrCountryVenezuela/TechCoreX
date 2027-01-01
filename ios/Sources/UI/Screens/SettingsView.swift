@@ -251,6 +251,17 @@ struct SettingsView: View {
                                 }
 
                                 LiquidGlassPillButton(
+                                    title: L10n.tr("official_website_title"),
+                                    systemImage: "safari.fill",
+                                    accent: palette.accent,
+                                    secondaryAccent: palette.secondaryAccent,
+                                    isProminent: false,
+                                    fullWidth: true
+                                ) {
+                                    openURL(AppLinks.officialWebsiteURL)
+                                }
+
+                                LiquidGlassPillButton(
                                     title: L10n.tr("settings_tutorial_replay"),
                                     systemImage: "play.circle.fill",
                                     accent: palette.accent,

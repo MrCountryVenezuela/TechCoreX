@@ -3,11 +3,8 @@ import SwiftUI
 struct RootNavigationView: View {
     @EnvironmentObject private var appState: AppStateViewModel
     @Environment(\.colorScheme) private var colorScheme
-    @Namespace private var tabBarNamespace
 
     var body: some View {
-        let palette = TechCorePalette.current(colorScheme: colorScheme, accentPalette: appState.accentPalette)
-
         ZStack {
             if appState.showIntroSplash {
                 IntroSplashView {
@@ -29,7 +26,7 @@ struct RootNavigationView: View {
                 }
                 .zIndex(80)
             } else {
-                mainAppShell(palette: palette)
+                mainAppShell
             }
 
             // Floating Donation Dialog (1s after entering Home on every launch)
@@ -63,9 +60,9 @@ struct RootNavigationView: View {
         }
     }
 
-    // MARK: - 4-Tab Main Shell with Floating Liquid Glass Tab Bar
+    // MARK: - 4-Tab Main Shell with Interactive Liquid Glass Floating Bar
 
-    private func mainAppShell(palette: TechCorePalette) -> some View {
+    private var mainAppShell: some View {
         ZStack(alignment: .bottom) {
             Group {
                 switch appState.selectedTab {
@@ -81,69 +78,13 @@ struct RootNavigationView: View {
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
 
-            // Floating Liquid Glass Navigation Bar with elastic sliding capsule
-            HStack(spacing: 4) {
-                ForEach(MainTab.allCases) { tab in
-                    let isSelected = appState.selectedTab == tab
-                    Button {
-                        withAnimation(.spring(response: 0.36, dampingFraction: 0.72)) {
-                            appState.selectedTab = tab
-                        }
-                    } label: {
-                        VStack(spacing: 3) {
-                            Image(systemName: tabIcon(tab, selected: isSelected))
-                                .font(.system(size: 18, weight: isSelected ? .bold : .medium))
-                            Text(tabTitle(tab))
-                                .font(.system(size: 10.5, weight: isSelected ? .bold : .medium))
-                                .lineLimit(1)
-                                .minimumScaleFactor(0.75)
-                        }
-                        .foregroundColor(isSelected ? .white : palette.textSecondary)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 10)
-                        .background {
-                            if isSelected {
-                                Capsule()
-                                    .fill(
-                                        LinearGradient(
-                                            colors: [palette.accent, palette.secondaryAccent],
-                                            startPoint: .topLeading,
-                                            endPoint: .bottomTrailing
-                                        )
-                                    )
-                                    .overlay {
-                                        Capsule().strokeBorder(Color.white.opacity(0.55), lineWidth: 1)
-                                    }
-                                    .shadow(color: palette.accent.opacity(0.42), radius: 10, x: 0, y: 4)
-                                    .matchedGeometryEffect(id: "floatingTabCapsule", in: tabBarNamespace)
-                            }
-                        }
-                    }
-                    .buttonStyle(LiquidGlassPressStyle(accent: palette.accent))
-                }
-            }
-            .padding(6)
-            .background {
-                Capsule().fill(.ultraThinMaterial)
-            }
-            .overlay {
-                Capsule()
-                    .strokeBorder(
-                        LinearGradient(
-                            colors: [
-                                palette.specularBorderTop,
-                                palette.specularBorderMid,
-                                palette.specularBorderBottom
-                            ],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        lineWidth: 1.2
-                    )
-            }
-            .shadow(color: Color.black.opacity(palette.isDark ? 0.45 : 0.14), radius: 18, x: 0, y: 10)
-            .padding(.horizontal, 16)
-            .padding(.bottom, 8)
+            LiquidGlassFloatingTabBar(
+                selection: $appState.selectedTab,
+                accentPalette: appState.accentPalette,
+                titleProvider: tabTitle,
+                iconProvider: tabIcon
+            )
+            .zIndex(40)
         }
     }
 

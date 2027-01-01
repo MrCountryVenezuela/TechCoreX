@@ -46,9 +46,17 @@
 "nav_settings" = "Settings";
 
 /* Section Intros */
+"home_intro_subtitle" = "Live iPhone hardware & latest releases";
+"smartphones_intro_subtitle" = "Latest launches, 38 brands & side-by-side comparison";
+"latest_intro_subtitle" = "Newest smartphones and tablets";
+"compare_intro_subtitle" = "Compare up to 3 devices side-by-side";
 "favorites_intro_subtitle" = "Your saved devices & offline access";
 "brands_intro_subtitle" = "38 top smartphone manufacturers";
 "help_intro_subtitle" = "Direct support from the TechCore X team";
+
+/* Official Website */
+"official_website_title" = "Official Website";
+"official_website_subtitle" = "Visit techcorex.vercel.app in Safari";
 
 /* Home & Hardware Monitor */
 "home_greeting" = "Hardware Dashboard";

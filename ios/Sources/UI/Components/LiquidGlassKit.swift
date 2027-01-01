@@ -434,3 +434,265 @@ struct LiquidGlassSearchBar: View {
         }
     }
 }
+
+// MARK: - Authentic iOS Liquid Glass Floating Navigation Bar
+
+struct LiquidGlassFloatingTabBar: View {
+    @Environment(\.colorScheme) private var colorScheme
+    @Binding var selection: MainTab
+    let accentPalette: AccentPalette
+    let titleProvider: (MainTab) -> String
+    let iconProvider: (MainTab, Bool) -> String
+
+    @Namespace private var tabCapsuleNamespace
+    @State private var dragLocationX: CGFloat? = nil
+    @State private var hoveredTab: MainTab? = nil
+    @State private var isPressing: Bool = false
+
+    private let tabs = MainTab.allCases
+
+    var body: some View {
+        let palette = TechCorePalette.current(colorScheme: colorScheme, accentPalette: accentPalette)
+        let activeTab = hoveredTab ?? selection
+
+        GeometryReader { geo in
+            let horizontalInset: CGFloat = 6
+            let innerWidth = max(1, geo.size.width - horizontalInset * 2)
+            let slotWidth = innerWidth / CGFloat(tabs.count)
+            let capsuleWidth = max(44, slotWidth - 4)
+
+            ZStack(alignment: .leading) {
+                // Interactive finger-tracking refractive glass capsule when dragging
+                if let dragX = dragLocationX {
+                    let clampedCenter = min(
+                        max(dragX, horizontalInset + capsuleWidth / 2),
+                        geo.size.width - horizontalInset - capsuleWidth / 2
+                    )
+                    liquidSelectionCapsule(palette: palette, pressed: true, dragging: true)
+                        .frame(width: capsuleWidth, height: geo.size.height - 12)
+                        .offset(x: clampedCenter - capsuleWidth / 2)
+                        .animation(.interactiveSpring(response: 0.22, dampingFraction: 0.72, blendDuration: 0.15), value: clampedCenter)
+                }
+
+                // Tab items row
+                HStack(spacing: 4) {
+                    ForEach(tabs) { tab in
+                        let isHighlighted = (tab == activeTab)
+                        let showMatchedCapsule = (dragLocationX == nil && tab == selection)
+
+                        VStack(spacing: 3) {
+                            Image(systemName: iconProvider(tab, isHighlighted))
+                                .font(.system(size: 18, weight: isHighlighted ? .bold : .medium))
+                                .scaleEffect(isHighlighted && isPressing ? 1.12 : (isHighlighted ? 1.04 : 1.0))
+
+                            Text(titleProvider(tab))
+                                .font(.system(size: 10.5, weight: isHighlighted ? .bold : .medium))
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.75)
+                        }
+                        .foregroundColor(
+                            isHighlighted
+                            ? .white
+                            : (palette.isDark ? Color(hex: 0xCBD5E1) : Color(hex: 0x334155))
+                        )
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .background {
+                            if showMatchedCapsule {
+                                liquidSelectionCapsule(palette: palette, pressed: isPressing, dragging: false)
+                                    .matchedGeometryEffect(id: "liquidGlassTabLens", in: tabCapsuleNamespace)
+                            }
+                        }
+                        .contentShape(Rectangle())
+                        .animation(.interactiveSpring(response: 0.34, dampingFraction: 0.68, blendDuration: 0.25), value: isHighlighted)
+                    }
+                }
+                .padding(horizontalInset)
+            }
+            .frame(width: geo.size.width, height: geo.size.height)
+            .background {
+                // Multi-layer Liquid Glass dock shell
+                ZStack {
+                    Capsule().fill(.ultraThinMaterial)
+
+                    // Subtle chromatic refraction wash
+                    Capsule()
+                        .fill(
+                            LinearGradient(
+                                colors: [
+                                    Color.white.opacity(palette.isDark ? 0.12 : 0.52),
+                                    palette.accent.opacity(palette.isDark ? 0.08 : 0.07),
+                                    palette.secondaryAccent.opacity(palette.isDark ? 0.10 : 0.06),
+                                    Color.white.opacity(palette.isDark ? 0.04 : 0.25)
+                                ],
+                                startPoint: .topLeading,
+                                endPoint: .bottomTrailing
+                            )
+                        )
+
+                    // Top specular highlight sheen
+                    Capsule()
+                        .fill(
+                            LinearGradient(
+                                colors: [
+                                    Color.white.opacity(palette.isDark ? 0.28 : 0.72),
+                                    Color.white.opacity(0.0)
+                                ],
+                                startPoint: .top,
+                                endPoint: .center
+                            )
+                        )
+                        .padding(1)
+
+                    // Bottom rim reflection glow
+                    Capsule()
+                        .fill(
+                            LinearGradient(
+                                colors: [
+                                    Color.clear,
+                                    palette.accent.opacity(palette.isDark ? 0.18 : 0.14)
+                                ],
+                                startPoint: .center,
+                                endPoint: .bottom
+                            )
+                        )
+                        .padding(1)
+                }
+            }
+            .overlay {
+                // Crisp dual-tone specular glass rim
+                Capsule()
+                    .strokeBorder(
+                        LinearGradient(
+                            colors: [
+                                Color.white.opacity(palette.isDark ? 0.55 : 0.96),
+                                palette.accent.opacity(palette.isDark ? 0.45 : 0.40),
+                                palette.secondaryAccent.opacity(palette.isDark ? 0.30 : 0.25),
+                                Color.white.opacity(palette.isDark ? 0.22 : 0.70)
+                            ],
+                            startPoint: .topLeading,
+                            endPoint: .bottomTrailing
+                        ),
+                        lineWidth: 1.35
+                    )
+            }
+            .shadow(color: Color.black.opacity(palette.isDark ? 0.52 : 0.16), radius: 22, x: 0, y: 12)
+            .shadow(color: palette.accent.opacity(palette.isDark ? 0.22 : 0.12), radius: 14, x: 0, y: 4)
+            .contentShape(Capsule())
+            .gesture(
+                DragGesture(minimumDistance: 0, coordinateSpace: .local)
+                    .onChanged { value in
+                        let x = value.location.x
+                        let rawIdx = Int((x - horizontalInset) / slotWidth)
+                        let idx = min(max(rawIdx, 0), tabs.count - 1)
+                        let targetTab = tabs[idx]
+
+                        if !isPressing {
+                            isPressing = true
+                            UIImpactFeedbackGenerator(style: .light).impactOccurred(intensity: 0.6)
+                        }
+
+                        if abs(value.translation.width) > 4 || dragLocationX != nil {
+                            dragLocationX = x
+                        }
+
+                        if hoveredTab != targetTab {
+                            if hoveredTab != nil {
+                                UISelectionFeedbackGenerator().selectionChanged()
+                            }
+                            hoveredTab = targetTab
+                        }
+                    }
+                    .onEnded { value in
+                        let x = value.location.x
+                        let rawIdx = Int((x - horizontalInset) / slotWidth)
+                        let idx = min(max(rawIdx, 0), tabs.count - 1)
+                        let finalTab = tabs[idx]
+
+                        withAnimation(.interactiveSpring(response: 0.34, dampingFraction: 0.68, blendDuration: 0.25)) {
+                            selection = finalTab
+                            dragLocationX = nil
+                            hoveredTab = nil
+                            isPressing = false
+                        }
+                        UIImpactFeedbackGenerator(style: .light).impactOccurred(intensity: 0.75)
+                    }
+            )
+        }
+        .frame(height: 64)
+        .padding(.horizontal, 16)
+        .padding(.bottom, 8)
+    }
+
+    @ViewBuilder
+    private func liquidSelectionCapsule(palette: TechCorePalette, pressed: Bool, dragging: Bool) -> some View {
+        ZStack {
+            Capsule()
+                .fill(
+                    LinearGradient(
+                        colors: [
+                            palette.accent.opacity(pressed ? 0.98 : 0.92),
+                            palette.secondaryAccent.opacity(pressed ? 0.98 : 0.90)
+                        ],
+                        startPoint: .topLeading,
+                        endPoint: .bottomTrailing
+                    )
+                )
+
+            // Specular refractive sheen inside the pill
+            Capsule()
+                .fill(
+                    LinearGradient(
+                        colors: [
+                            Color.white.opacity(pressed ? 0.50 : 0.34),
+                            Color.white.opacity(0.05),
+                            Color.clear
+                        ],
+                        startPoint: .top,
+                        endPoint: .bottom
+                    )
+                )
+                .padding(1)
+
+            // Luminous press flare
+            if pressed {
+                Capsule()
+                    .fill(
+                        RadialGradient(
+                            colors: [
+                                Color.white.opacity(0.45),
+                                palette.accent.opacity(0.25),
+                                Color.clear
+                            ],
+                            center: .center,
+                            startRadius: 2,
+                            endRadius: 65
+                        )
+                    )
+            }
+        }
+        .overlay {
+            Capsule()
+                .strokeBorder(
+                    LinearGradient(
+                        colors: [
+                            Color.white.opacity(pressed ? 0.90 : 0.68),
+                            Color.white.opacity(0.20)
+                        ],
+                        startPoint: .top,
+                        endPoint: .bottom
+                    ),
+                    lineWidth: pressed ? 1.4 : 1.1
+                )
+        }
+        .scaleEffect(
+            x: dragging ? 1.07 : (pressed ? 1.03 : 1.0),
+            y: dragging ? 0.95 : (pressed ? 1.03 : 1.0)
+        )
+        .shadow(
+            color: palette.accent.opacity(pressed ? 0.62 : 0.42),
+            radius: pressed ? 14 : 9,
+            x: 0,
+            y: pressed ? 2 : 4
+        )
+    }
+}

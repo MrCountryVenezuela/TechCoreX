@@ -1,12 +1,12 @@
 import Foundation
 import SwiftUI
 
-enum DeviceTypeKind: String, Codable, Hashable {
+enum DeviceTypeKind: String, Codable, Hashable, Sendable {
     case phone
     case tablet
 }
 
-enum DeviceTypeFilter: String, CaseIterable, Identifiable {
+enum DeviceTypeFilter: String, CaseIterable, Identifiable, Sendable {
     case all
     case phone
     case tablet
@@ -125,7 +125,7 @@ enum AccentPalette: String, CaseIterable, Identifiable {
 
 // MARK: - API Envelopes & DTOs
 
-struct ApiEnvelope<T: Decodable>: Decodable {
+struct ApiEnvelope<T: Decodable & Sendable>: Decodable, Sendable {
     let status: Bool
     let data: T
     let page: Int?
@@ -158,7 +158,7 @@ struct ApiEnvelope<T: Decodable>: Decodable {
     }
 }
 
-struct BrandModel: Identifiable, Codable, Hashable {
+struct BrandModel: Identifiable, Codable, Hashable, Sendable {
     var id: String { slug }
     let slug: String
     let name: String
@@ -199,7 +199,7 @@ struct BrandModel: Identifiable, Codable, Hashable {
     }
 }
 
-struct CameraLensModel: Identifiable, Codable, Hashable {
+struct CameraLensModel: Identifiable, Codable, Hashable, Sendable {
     var id: String { "\(label)-\(raw)" }
     let label: String
     let raw: String
@@ -230,8 +230,8 @@ struct CameraLensModel: Identifiable, Codable, Hashable {
     }
 }
 
-struct DetailedSpecsModel: Codable, Hashable {
-    struct Summary: Codable, Hashable {
+struct DetailedSpecsModel: Codable, Hashable, Sendable {
+    struct Summary: Codable, Hashable, Sendable {
         let overview: String
         let announcedDate: String
         let releasedDate: String
@@ -255,7 +255,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct Body: Codable, Hashable {
+    struct Body: Codable, Hashable, Sendable {
         let dimensions: String
         let weightGrams: Int
         let buildMaterials: String
@@ -280,7 +280,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct Display: Codable, Hashable {
+    struct Display: Codable, Hashable, Sendable {
         let panelType: String
         let sizeInches: Double
         let resolution: String
@@ -311,7 +311,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct System: Codable, Hashable {
+    struct System: Codable, Hashable, Sendable {
         let model: String
         let chipset: String
         let chipsetCode: String
@@ -346,7 +346,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct Memory: Codable, Hashable {
+    struct Memory: Codable, Hashable, Sendable {
         let variants: [String]
         let ramOptions: [String]
         let storageOptions: [String]
@@ -374,7 +374,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct Cameras: Codable, Hashable {
+    struct Cameras: Codable, Hashable, Sendable {
         let rear: [CameraLensModel]
         let rearFeatures: String
         let front: [CameraLensModel]
@@ -395,7 +395,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct Video: Codable, Hashable {
+    struct Video: Codable, Hashable, Sendable {
         let rearResolutions: String
         let frontResolutions: String
         let features: String
@@ -414,7 +414,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct AudioAndNetwork: Codable, Hashable {
+    struct AudioAndNetwork: Codable, Hashable, Sendable {
         let speakers: String
         let codecs: String
         let headphoneJack: Bool
@@ -454,7 +454,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct Battery: Codable, Hashable {
+    struct Battery: Codable, Hashable, Sendable {
         let capacityMah: Int
         let batteryType: String
         let wiredCharging: String
@@ -485,7 +485,7 @@ struct DetailedSpecsModel: Codable, Hashable {
         }
     }
 
-    struct Extras: Codable, Hashable {
+    struct Extras: Codable, Hashable, Sendable {
         let sensors: String
         let fingerprint: String
         let specialFeatures: [String]
@@ -526,7 +526,7 @@ struct DetailedSpecsModel: Codable, Hashable {
     }
 }
 
-struct DeviceModel: Identifiable, Codable, Hashable {
+struct DeviceModel: Identifiable, Codable, Hashable, Sendable {
     var id: String { slug }
     let slug: String
     let brandSlug: String
@@ -905,7 +905,7 @@ struct DeviceModel: Identifiable, Codable, Hashable {
     }
 }
 
-struct PaginatedDevicesResponse {
+struct PaginatedDevicesResponse: Sendable {
     let items: [DeviceModel]
     let page: Int
     let totalPages: Int

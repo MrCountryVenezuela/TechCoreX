@@ -46,9 +46,17 @@
 "nav_settings" = "Ajustes";
 
 /* Intros de sección */
+"home_intro_subtitle" = "Hardware del iPhone en vivo y últimos lanzamientos";
+"smartphones_intro_subtitle" = "Últimos lanzamientos, 38 marcas y comparador";
+"latest_intro_subtitle" = "Los smartphones y tablets más recientes";
+"compare_intro_subtitle" = "Compara hasta 3 dispositivos cara a cara";
 "favorites_intro_subtitle" = "Tus dispositivos guardados sin conexión";
 "brands_intro_subtitle" = "38 marcas principales de smartphones";
 "help_intro_subtitle" = "Soporte directo del equipo de TechCore X";
+
+/* Sitio web oficial */
+"official_website_title" = "Sitio web oficial";
+"official_website_subtitle" = "Visita techcorex.vercel.app en Safari";
 
 /* Inicio y Monitor de Hardware */
 "home_greeting" = "Panel de Hardware";
