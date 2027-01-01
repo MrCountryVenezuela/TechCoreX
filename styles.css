@@ -68,6 +68,7 @@ html {
   scroll-behavior: smooth;
   font-size: 16px;
   overflow-x: clip;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -1508,7 +1509,7 @@ button {
   animation: none;
   opacity: 1;
   color: var(--text);
-  transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1), color 0.7s ease 0.1s;
+  transition: color 0.7s ease 0.1s;
 }
 
 .intro-logo-mover svg {

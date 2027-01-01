@@ -225,6 +225,8 @@
     introFinished = true;
     clearTimeout(introTimer);
 
+    window.scrollTo(0, 0);
+
     if (!introSplash || !introLogoMover || !navLogoSvg) {
       document.body.classList.remove('intro-active');
       document.body.classList.add('intro-done', 'logo-docked');
@@ -233,19 +235,38 @@
       return;
     }
 
-    // Measure exact FLIP coordinates from centered intro logo to navbar logo
+    // Origin measured once (centered intro logo, unscaled layout box)
+    introLogoMover.style.animation = 'none';
+    introLogoMover.style.opacity = '1';
+    introLogoMover.style.transform = 'none';
     const fromRect = introLogoMover.getBoundingClientRect();
-    const toRect = navLogoSvg.getBoundingClientRect();
-    const dx = (toRect.left + toRect.width / 2) - (fromRect.left + fromRect.width / 2);
-    const dy = (toRect.top + toRect.height / 2) - (fromRect.top + fromRect.height / 2);
-    const scale = toRect.width / fromRect.width;
+    const fromCx = fromRect.left + fromRect.width / 2;
+    const fromCy = fromRect.top + fromRect.height / 2;
 
-    // Trigger glide transition and backdrop fade
-    introLogoMover.classList.add('is-gliding');
-    // Force reflow before setting target transform
-    void introLogoMover.offsetWidth;
     introSplash.classList.add('is-leaving');
-    introLogoMover.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(${scale})`;
+    introLogoMover.classList.add('is-gliding');
+
+    const GLIDE_MS = 1000;
+    const startTs = performance.now();
+    const easeOut = (t) => 1 - Math.pow(1 - t, 4);
+
+    // Target is re-read every frame, so layout shifts (scrollbar appearing, resize) never misplace the logo
+    const step = (now) => {
+      const t = Math.min((now - startTs) / GLIDE_MS, 1);
+      const e = easeOut(t);
+      const toRect = navLogoSvg.getBoundingClientRect();
+      const dx = (toRect.left + toRect.width / 2) - fromCx;
+      const dy = (toRect.top + toRect.height / 2) - fromCy;
+      const scale = 1 + (toRect.width / fromRect.width - 1) * e;
+      introLogoMover.style.transform = `translate3d(${dx * e}px, ${dy * e}px, 0) scale(${scale})`;
+      if (t < 1) {
+        requestAnimationFrame(step);
+      } else {
+        document.body.classList.add('logo-docked');
+        introSplash.classList.add('is-done');
+      }
+    };
+    requestAnimationFrame(step);
 
     // Begin staggered hero text & iPhone reveal as backdrop dissolves
     setTimeout(() => {
@@ -254,15 +275,11 @@
       document.body.style.overflow = '';
       runHeroCountUp();
     }, 180);
-
-    // Dock logo cleanly into navbar exactly 1 second after the 3s intro
-    setTimeout(() => {
-      document.body.classList.add('logo-docked');
-      introSplash.classList.add('is-done');
-    }, 1000);
   }
 
   if (introSplash && !reducedMotion) {
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
     document.body.style.overflow = 'hidden';
     introTimer = setTimeout(glideLogoAndRevealPage, 3000);
     introSkipBtn?.addEventListener('click', glideLogoAndRevealPage);
