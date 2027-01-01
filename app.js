@@ -532,7 +532,7 @@
       title: 'Cómo descargar en iOS (16 o superior)',
       subtitle: 'Guía para Safari, Google Chrome u otros navegadores en iOS:',
       fileName: 'TechCoreX.V1.1.ipa',
-      sizeText: '2.1 MB',
+      sizeText: '2.4 MB',
       url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.ipa',
       steps: [
         'En <strong>Safari</strong> o <strong>Google Chrome</strong>, espera 3 segundos y toca <strong>Descargar</strong> para guardar <strong>TechCoreX.V1.1.ipa</strong> en la app <strong>Archivos</strong>.',
