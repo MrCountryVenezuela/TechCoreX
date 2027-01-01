@@ -183,7 +183,95 @@
   });
 
   // =========================================================================
-  // Scroll Reveal + Count-Up Metrics
+  // 3-Second Welcome Intro & FLIP Logo Glide to Navbar
+  // =========================================================================
+  function runHeroCountUp() {
+    document.querySelectorAll('[data-count-to]').forEach((el) => {
+      const target = parseInt(el.getAttribute('data-count-to'), 10);
+      const start = performance.now();
+      const duration = 950;
+      const tick = (now) => {
+        const p = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(eased * target);
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+
+  const introSplash = document.getElementById('intro-splash');
+  const introLogoMover = document.getElementById('intro-logo-mover');
+  const navLogoSvg = document.getElementById('nav-logo-svg');
+  const introSkipBtn = document.getElementById('intro-skip');
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let introFinished = false;
+  let introTimer = null;
+
+  function finishIntroImmediately() {
+    if (introFinished) return;
+    introFinished = true;
+    clearTimeout(introTimer);
+    document.body.classList.remove('intro-active');
+    document.body.classList.add('intro-done', 'logo-docked');
+    document.body.style.overflow = '';
+    introSplash?.classList.add('is-done');
+    runHeroCountUp();
+  }
+
+  function glideLogoAndRevealPage() {
+    if (introFinished) return;
+    introFinished = true;
+    clearTimeout(introTimer);
+
+    if (!introSplash || !introLogoMover || !navLogoSvg) {
+      document.body.classList.remove('intro-active');
+      document.body.classList.add('intro-done', 'logo-docked');
+      document.body.style.overflow = '';
+      runHeroCountUp();
+      return;
+    }
+
+    // Measure exact FLIP coordinates from centered intro logo to navbar logo
+    const fromRect = introLogoMover.getBoundingClientRect();
+    const toRect = navLogoSvg.getBoundingClientRect();
+    const dx = (toRect.left + toRect.width / 2) - (fromRect.left + fromRect.width / 2);
+    const dy = (toRect.top + toRect.height / 2) - (fromRect.top + fromRect.height / 2);
+    const scale = toRect.width / fromRect.width;
+
+    // Trigger glide transition and backdrop fade
+    introLogoMover.classList.add('is-gliding');
+    // Force reflow before setting target transform
+    void introLogoMover.offsetWidth;
+    introSplash.classList.add('is-leaving');
+    introLogoMover.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(${scale})`;
+
+    // Begin staggered hero text & iPhone reveal as backdrop dissolves
+    setTimeout(() => {
+      document.body.classList.remove('intro-active');
+      document.body.classList.add('intro-done');
+      document.body.style.overflow = '';
+      runHeroCountUp();
+    }, 180);
+
+    // Dock logo cleanly into navbar and remove overlay right as glide lands
+    setTimeout(() => {
+      document.body.classList.add('logo-docked');
+      introSplash.classList.add('is-done');
+    }, 860);
+  }
+
+  if (introSplash && !reducedMotion) {
+    document.body.style.overflow = 'hidden';
+    introTimer = setTimeout(glideLogoAndRevealPage, 3000);
+    introSkipBtn?.addEventListener('click', glideLogoAndRevealPage);
+  } else {
+    finishIntroImmediately();
+  }
+
+  // =========================================================================
+  // Scroll Reveal
   // =========================================================================
   const reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
@@ -199,19 +287,6 @@
   } else {
     reveals.forEach((el) => el.classList.add('is-visible'));
   }
-
-  document.querySelectorAll('[data-count-to]').forEach((el) => {
-    const target = parseInt(el.getAttribute('data-count-to'), 10);
-    const start = performance.now();
-    const duration = 950;
-    const tick = (now) => {
-      const p = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(eased * target);
-      if (p < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  });
 
   // =========================================================================
   // Phone Elastic Tab Bar & Simulated Hardware Telemetry
