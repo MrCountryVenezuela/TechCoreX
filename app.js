@@ -500,11 +500,24 @@
   });
 
   // =========================================================================
-  // OS Download Selector Modal & Live Latest Release Check
+  // OS Download Selector, Instant Download & Install Tutorials
   // =========================================================================
   const downloadModal = document.getElementById('download-modal');
   const closeModalBtn = document.getElementById('download-modal-close');
-  const osLinks = {
+  const modalTitle = document.getElementById('download-modal-title');
+  const modalSubtitle = document.getElementById('download-modal-subtitle');
+  const stepSelect = document.getElementById('modal-step-select');
+  const stepGuide = document.getElementById('modal-step-guide');
+  const statusLabel = document.getElementById('download-status-label');
+  const statusFile = document.getElementById('download-status-file');
+  const statusHint = document.getElementById('download-status-hint');
+  const progressFill = document.getElementById('download-progress-fill');
+  const tutorialList = document.getElementById('tutorial-steps-list');
+  const retryDownloadLink = document.getElementById('guide-retry-download');
+  const retryDownloadLabel = document.getElementById('guide-retry-label');
+  const guideBackBtn = document.getElementById('guide-back-btn');
+
+  const osButtons = {
     android: document.getElementById('os-download-android'),
     ios: document.getElementById('os-download-ios'),
     windows: document.getElementById('os-download-windows')
@@ -515,6 +528,53 @@
     windows: document.getElementById('os-meta-windows')
   };
 
+  const osPackages = {
+    android: {
+      title: 'Instalación en Android (11 o superior)',
+      subtitle: 'Tu descarga comenzó automáticamente. Sigue estos 3 pasos:',
+      fileName: 'TechCoreX.V1.1.apk',
+      sizeText: '6.4 MB',
+      url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.apk',
+      directDownload: true,
+      retryText: 'Descargar APK de nuevo',
+      steps: [
+        'Abre el archivo <strong>TechCoreX.V1.1.apk</strong> desde la barra de notificaciones o tu carpeta de <strong>Descargas</strong>.',
+        'Si Android muestra un aviso de seguridad, pulsa <strong>Configuración</strong> y activa <strong>"Permitir desde esta fuente / Apps desconocidas"</strong>.',
+        'Pulsa <strong>Instalar</strong>, abre <strong>TechCore X</strong> y calibra tu país para activar el Radar 4G/5G.'
+      ]
+    },
+    ios: {
+      title: 'Instalación en iOS (16 o superior)',
+      subtitle: 'Tu descarga comenzó automáticamente. Sigue estos 3 pasos:',
+      fileName: 'TechCoreX.V1.1.ipa',
+      sizeText: '2.1 MB',
+      url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.ipa',
+      directDownload: true,
+      retryText: 'Descargar IPA de nuevo',
+      steps: [
+        'Guarda el archivo <strong>TechCoreX.V1.1.ipa</strong> en la app <strong>Archivos</strong> de tu iPhone/iPad o en tu computadora.',
+        'Instala el paquete <strong>.ipa</strong> usando <strong>AltStore</strong>, <strong>SideStore</strong> o <strong>Sideloadly</strong> (compatible con iOS 16 o superior).',
+        'Ve a <strong>Ajustes → General → VPN y gestión de dispositivos</strong> (y activa <em>Modo de desarrollador</em> si se solicita) para confiar en la app y abrirla.'
+      ]
+    },
+    windows: {
+      title: 'Instalación en Windows 10 / 11',
+      subtitle: 'Sigue estos pasos para instalar y usar TechCore X en tu PC:',
+      fileName: 'GitHub Releases (Windows / APK)',
+      sizeText: 'Oficial',
+      url: RELEASES_URL,
+      directDownload: false,
+      retryText: 'Abrir GitHub Releases',
+      steps: [
+        'Descarga el paquete oficial para Windows desde <strong>GitHub Releases</strong> (o descarga <strong>TechCoreX.V1.1.apk</strong> si usas <strong>WSA</strong>, <strong>BlueStacks</strong> o <strong>LDPlayer</strong>).',
+        'Si ejecutas el instalador en Windows 10/11 y aparece <em>SmartScreen</em>, haz clic en <strong>Más información → Ejecutar de todas formas</strong>; si usas APK, ábrelo en tu entorno Android.',
+        'Abre <strong>TechCore X</strong>, selecciona tu idioma y elige entre el tema <strong>Liquid Glass</strong> o <strong>Material 3</strong>.'
+      ]
+    }
+  };
+
+  let progressTimer = null;
+
   function detectUserOS() {
     const ua = (navigator.userAgent || '').toLowerCase();
     if (/android/.test(ua)) return 'android';
@@ -524,13 +584,91 @@
   }
 
   const detectedOs = detectUserOS();
-  if (detectedOs && osLinks[detectedOs]) {
-    osLinks[detectedOs].classList.add('is-detected');
+  if (detectedOs && osButtons[detectedOs]) {
+    osButtons[detectedOs].classList.add('is-detected');
+  }
+
+  function triggerFileDownload(url, fileName) {
+    const a = document.createElement('a');
+    a.href = url;
+    a.setAttribute('download', fileName || '');
+    a.rel = 'noopener noreferrer';
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+
+  function showOsSelectStep() {
+    clearTimeout(progressTimer);
+    stepGuide?.classList.add('hidden');
+    stepSelect?.classList.remove('hidden');
+    if (modalTitle) modalTitle.textContent = '¿Qué sistema operativo estás usando?';
+    if (modalSubtitle) modalSubtitle.textContent = 'Elige tu plataforma para iniciar la descarga y ver la guía.';
+  }
+
+  function showOsGuideStep(osKey, shouldDownload) {
+    const pkg = osPackages[osKey];
+    if (!pkg) return;
+
+    clearTimeout(progressTimer);
+    stepSelect?.classList.add('hidden');
+    stepGuide?.classList.remove('hidden');
+
+    if (modalTitle) modalTitle.textContent = pkg.title;
+    if (modalSubtitle) modalSubtitle.textContent = pkg.subtitle;
+    if (statusFile) statusFile.textContent = `${pkg.fileName}${pkg.sizeText ? ` · ${pkg.sizeText}` : ''}`;
+
+    document.querySelectorAll('[data-guide-tab]').forEach((tab) => {
+      tab.classList.toggle('active', tab.getAttribute('data-guide-tab') === osKey);
+    });
+
+    if (tutorialList) {
+      tutorialList.innerHTML = pkg.steps.map((text, idx) => `
+        <div class="tutorial-step">
+          <span class="tutorial-num">0${idx + 1}</span>
+          <div class="tutorial-text">${text}</div>
+        </div>
+      `).join('');
+    }
+
+    if (retryDownloadLink) {
+      retryDownloadLink.setAttribute('href', pkg.url);
+      if (pkg.directDownload) {
+        retryDownloadLink.setAttribute('download', pkg.fileName);
+        retryDownloadLink.removeAttribute('target');
+      } else {
+        retryDownloadLink.removeAttribute('download');
+        retryDownloadLink.setAttribute('target', '_blank');
+      }
+    }
+    if (retryDownloadLabel) retryDownloadLabel.textContent = pkg.retryText;
+
+    if (progressFill) progressFill.classList.remove('is-done');
+
+    if (pkg.directDownload && shouldDownload) {
+      if (statusLabel) statusLabel.textContent = `Descargando ${pkg.fileName}…`;
+      if (statusHint) statusHint.textContent = 'La descarga se inició en tu navegador. Si no comienza en 3 segundos, pulsa el botón de abajo.';
+      triggerFileDownload(pkg.url, pkg.fileName);
+      progressTimer = setTimeout(() => {
+        if (progressFill) progressFill.classList.add('is-done');
+        if (statusLabel) statusLabel.textContent = `Descarga iniciada · ${pkg.fileName}`;
+      }, 1800);
+    } else if (pkg.directDownload) {
+      if (progressFill) progressFill.classList.add('is-done');
+      if (statusLabel) statusLabel.textContent = `Listo para descargar · ${pkg.fileName}`;
+      if (statusHint) statusHint.textContent = 'Pulsa el botón inferior para iniciar la descarga directa.';
+    } else {
+      if (progressFill) progressFill.classList.add('is-done');
+      if (statusLabel) statusLabel.textContent = 'Paquete para Windows 10 / 11';
+      if (statusHint) statusHint.textContent = 'Abre GitHub Releases para obtener el instalador disponible o sigue los pasos de instalación.';
+    }
   }
 
   function openDownloadModal(e) {
     if (!downloadModal) return;
     e.preventDefault();
+    showOsSelectStep();
     downloadModal.classList.add('is-open');
     downloadModal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -538,6 +676,7 @@
 
   function closeDownloadModal() {
     if (!downloadModal) return;
+    clearTimeout(progressTimer);
     downloadModal.classList.remove('is-open');
     downloadModal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
@@ -547,6 +686,21 @@
     btn.addEventListener('click', openDownloadModal);
   });
 
+  document.querySelectorAll('[data-select-os]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const osKey = btn.getAttribute('data-select-os');
+      showOsGuideStep(osKey, true);
+    });
+  });
+
+  document.querySelectorAll('[data-guide-tab]').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const osKey = tab.getAttribute('data-guide-tab');
+      showOsGuideStep(osKey, false);
+    });
+  });
+
+  guideBackBtn?.addEventListener('click', showOsSelectStep);
   closeModalBtn?.addEventListener('click', closeDownloadModal);
   downloadModal?.addEventListener('click', (e) => {
     if (e.target === downloadModal) closeDownloadModal();
@@ -573,25 +727,33 @@
       const win = assets.find((a) => /\.(exe|msi|msix|zip)$/i.test(a.name) && /win|windows|x64|setup|techcore/i.test(a.name));
 
       if (apk) {
-        const sizeMb = (apk.size / (1024 * 1024)).toFixed(1);
+        const sizeMb = `${(apk.size / (1024 * 1024)).toFixed(1)} MB`;
         const metaEl = document.getElementById('release-apk-meta');
-        if (metaEl) metaEl.textContent = `Compatible para Android (11 o superior), iOS (16 o superior) y Windows 10/11 · ${apk.name} (${sizeMb} MB)`;
-        if (osLinks.android) osLinks.android.setAttribute('href', apk.browser_download_url);
-        if (osMeta.android) osMeta.android.textContent = `${apk.name} · ${sizeMb} MB · Android 11+`;
+        if (metaEl) metaEl.textContent = `Compatible para Android (11 o superior), iOS (16 o superior) y Windows 10/11 · ${apk.name} (${sizeMb})`;
+        osPackages.android.fileName = apk.name;
+        osPackages.android.sizeText = sizeMb;
+        osPackages.android.url = apk.browser_download_url;
+        if (osMeta.android) osMeta.android.textContent = `${apk.name} · ${sizeMb} · Android 11+`;
       }
       if (ipa) {
-        const sizeMb = (ipa.size / (1024 * 1024)).toFixed(1);
-        if (osLinks.ios) osLinks.ios.setAttribute('href', ipa.browser_download_url);
-        if (osMeta.ios) osMeta.ios.textContent = `${ipa.name} · ${sizeMb} MB · iOS 16+`;
+        const sizeMb = `${(ipa.size / (1024 * 1024)).toFixed(1)} MB`;
+        osPackages.ios.fileName = ipa.name;
+        osPackages.ios.sizeText = sizeMb;
+        osPackages.ios.url = ipa.browser_download_url;
+        if (osMeta.ios) osMeta.ios.textContent = `${ipa.name} · ${sizeMb} · iOS 16+`;
       }
       if (win) {
-        const sizeMb = (win.size / (1024 * 1024)).toFixed(1);
-        if (osLinks.windows) osLinks.windows.setAttribute('href', win.browser_download_url);
-        if (osMeta.windows) osMeta.windows.textContent = `${win.name} · ${sizeMb} MB · Windows 10/11`;
+        const sizeMb = `${(win.size / (1024 * 1024)).toFixed(1)} MB`;
+        osPackages.windows.fileName = win.name;
+        osPackages.windows.sizeText = sizeMb;
+        osPackages.windows.url = win.browser_download_url;
+        osPackages.windows.directDownload = true;
+        osPackages.windows.retryText = 'Descargar instalador de nuevo';
+        if (osMeta.windows) osMeta.windows.textContent = `${win.name} · ${sizeMb} · Windows 10/11`;
       }
     })
     .catch(() => {
-      // Fallbacks in HTML point cleanly to v1.1 APK/IPA and GitHub Releases
+      // Fallbacks point cleanly to v1.1 APK/IPA and GitHub Releases
     });
 
   // Ensure all release links point cleanly to official releases URL
