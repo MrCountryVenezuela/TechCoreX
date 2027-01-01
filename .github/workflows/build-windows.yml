@@ -1,0 +1,67 @@
+name: Build TechCore X Windows Installer
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    name: Build Custom Liquid Glass Windows Installer
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+          cache: 'gradle'
+
+      - name: Verify Inno Setup 6 SFX Compiler (ISCC.exe)
+        shell: pwsh
+        run: |
+          $isccPaths = @(
+            "C:\Program Files (x86)\Inno Setup 6\ISCC.exe",
+            "C:\Program Files\Inno Setup 6\ISCC.exe",
+            "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe"
+          )
+          $found = $isccPaths | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $found -and -not (Get-Command ISCC.exe -ErrorAction SilentlyContinue)) {
+            winget install --id JRSoftware.InnoSetup -e --silent --accept-package-agreements --accept-source-agreements
+          } else {
+            Write-Host "Using Inno Setup compiler: $found"
+          }
+
+      - name: Build single-file TechCoreX V1.1.exe
+        shell: pwsh
+        run: .\gradlew.bat buildWindowsInstaller --no-daemon
+
+      - name: Verify generated installer
+        shell: pwsh
+        run: |
+          Get-Item "build\installer\TechCoreX V1.1.exe" | Select-Object FullName, Length
+
+      - name: Upload Windows installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TechCoreX-V1.1-Windows-Installer
+          path: build/installer/TechCoreX V1.1.exe
+          if-no-files-found: error
+
+      - name: Attach installer to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            build/installer/TechCoreX V1.1.exe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
