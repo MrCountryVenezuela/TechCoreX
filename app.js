@@ -718,8 +718,6 @@
 
       if (apk) {
         const sizeMb = `${(apk.size / (1024 * 1024)).toFixed(1)} MB`;
-        const metaEl = document.getElementById('release-apk-meta');
-        if (metaEl) metaEl.textContent = `Compatible para Android (11 o superior), iOS (16 o superior) y Windows 10/11 · ${apk.name} (${sizeMb})`;
         osPackages.android.fileName = apk.name;
         osPackages.android.sizeText = sizeMb;
         osPackages.android.url = apk.browser_download_url;
