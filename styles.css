@@ -376,35 +376,88 @@ button {
   align-items: center;
 }
 
+/* Authentic iPhone 16 Pro Max Hardware Silhouette */
 .phone-frame {
+  position: relative;
   width: 100%;
-  max-width: 344px;
-  border-radius: 44px;
-  padding: 16px 16px 12px;
-  transition: all 0.45s var(--ease-out);
+  max-width: 306px;
+  border-radius: 52px;
+  padding: 10px;
+  background: linear-gradient(145deg, #3c404a 0%, #1c1e24 38%, #101216 68%, #2e323b 100%);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(255, 255, 255, 0.16),
+    inset 0 0 0 3px rgba(0, 0, 0, 0.7),
+    0 32px 70px -22px rgba(0, 0, 0, 0.65);
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s ease;
   animation: gentleFloat 6.5s ease-in-out infinite;
 }
 
-[data-ui-style="liquid"] .phone-frame {
-  background: var(--glass-bg);
-  backdrop-filter: blur(26px) saturate(165%);
-  -webkit-backdrop-filter: blur(26px) saturate(165%);
-  border: 1.5px solid var(--glass-border);
-  box-shadow: inset 0 1px 0 var(--glass-highlight), var(--shadow-lg);
+/* Left Side Hardware Buttons: Action + Volume Up + Volume Down */
+.iphone-btn-action,
+.iphone-btn-vol-up,
+.iphone-btn-vol-down,
+.iphone-btn-power {
+  position: absolute;
+  width: 3.5px;
+  background: linear-gradient(180deg, #525763, #23262e, #484d58);
+  pointer-events: none;
 }
 
-[data-ui-style="material"] .phone-frame {
+.iphone-btn-action {
+  left: -3.5px;
+  top: 92px;
+  height: 24px;
+  border-radius: 3px 0 0 3px;
+}
+
+.iphone-btn-vol-up {
+  left: -3.5px;
+  top: 132px;
+  height: 46px;
+  border-radius: 3px 0 0 3px;
+}
+
+.iphone-btn-vol-down {
+  left: -3.5px;
+  top: 188px;
+  height: 46px;
+  border-radius: 3px 0 0 3px;
+}
+
+/* Right Side Hardware Button: Power */
+.iphone-btn-power {
+  right: -3.5px;
+  top: 148px;
+  height: 74px;
+  border-radius: 0 3px 3px 0;
+}
+
+/* Inner Glass Display Screen */
+.iphone-display {
+  border-radius: 42px;
+  padding: 12px 14px 10px;
+  min-height: 552px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+[data-ui-style="liquid"] .iphone-display {
+  background: color-mix(in srgb, var(--bg-elevated) 92%, #000 8%);
+  box-shadow: inset 0 1px 0 var(--glass-highlight);
+}
+
+[data-ui-style="material"] .iphone-display {
   background: var(--bg-elevated);
-  border: 1.5px solid var(--border-strong);
-  border-radius: 40px;
-  box-shadow: var(--shadow-sm);
 }
 
 .phone-statusbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 8px 16px;
+  padding: 0 6px 18px;
   font-family: var(--font-mono);
   font-size: 11px;
   color: var(--text-muted);
@@ -413,18 +466,18 @@ button {
 /* iPhone Dynamic Island */
 .phone-notch {
   position: relative;
-  width: 92px;
+  width: 88px;
   height: 24px;
   border-radius: 999px;
-  background: #050608;
+  background: #040507;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.8);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.85);
 }
 
 .phone-notch::after {
   content: "";
   position: absolute;
-  right: 9px;
+  right: 8px;
   top: 50%;
   transform: translateY(-50%);
   width: 9px;
@@ -435,20 +488,20 @@ button {
 }
 
 .phone-home-bar {
-  width: 112px;
+  width: 108px;
   height: 4px;
   border-radius: 999px;
   background: var(--border-strong);
-  margin: 12px auto 0;
+  margin: 14px auto 2px;
 }
 
 .phone-screen {
-  min-height: 360px;
+  flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 0 4px;
-  font-size: calc(13px * var(--demo-scale));
+  padding: 2px 2px 0;
+  font-size: calc(12.5px * var(--demo-scale));
 }
 
 .phone-view {
@@ -1269,9 +1322,14 @@ button {
   }
 
   .phone-frame {
-    max-width: 100%;
-    padding: 14px;
-    border-radius: 30px;
+    max-width: 300px;
+    padding: 9px;
+    border-radius: 48px;
+  }
+
+  .iphone-display {
+    border-radius: 39px;
+    min-height: 520px;
   }
 
   .explorer-toolbar {

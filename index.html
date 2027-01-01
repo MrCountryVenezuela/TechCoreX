@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=4" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 </head>
 <body data-ui-style="liquid">
 
@@ -142,13 +142,26 @@
         <!-- Interactive iPhone Mockup -->
         <div class="phone-stage reveal delay-2 is-visible">
           <div class="phone-frame">
-            <div class="phone-statusbar">
-              <span style="color:var(--text);font-weight:600">9:41</span>
-              <div class="phone-notch" aria-hidden="true"></div>
-              <span style="color:var(--text);font-weight:600">120 Hz</span>
-            </div>
+            <span class="iphone-btn-action" aria-hidden="true"></span>
+            <span class="iphone-btn-vol-up" aria-hidden="true"></span>
+            <span class="iphone-btn-vol-down" aria-hidden="true"></span>
+            <span class="iphone-btn-power" aria-hidden="true"></span>
 
-            <div class="phone-screen">
+            <div class="iphone-display">
+              <div class="phone-statusbar">
+                <span style="color:var(--text);font-weight:600">9:41</span>
+                <div class="phone-notch" aria-hidden="true"></div>
+                <span style="display:inline-flex;align-items:center;gap:5px;color:var(--text);font-weight:600">
+                  <span>5G</span>
+                  <svg width="20" height="10" viewBox="0 0 24 12" fill="none" aria-hidden="true">
+                    <rect x="0.75" y="1" width="19.5" height="10" rx="2.6" stroke="currentColor" stroke-width="1.3" stroke-opacity="0.55" />
+                    <rect x="2.5" y="2.8" width="14" height="6.4" rx="1.4" fill="currentColor" />
+                    <path d="M22 4.2V7.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.55" />
+                  </svg>
+                </span>
+              </div>
+
+              <div class="phone-screen">
               <!-- Tab 0: Ficha -->
               <div id="phone-view-catalog" class="phone-view">
                 <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px">
@@ -261,6 +274,7 @@
                 <button type="button" data-phone-tab="2" class="phone-tab-btn">Hardware</button>
               </div>
               <div class="phone-home-bar" aria-hidden="true"></div>
+              </div>
             </div>
           </div>
 
