@@ -1392,8 +1392,15 @@ button {
 }
 
 /* ==========================================================================
-   Redesigned 3-Second Animated Welcome Intro & 1-Second Logo Glide
+   3-Second Welcome Intro: ink curtain + bracketed core + per-letter type,
+   followed by a 1-second logo glide to the navbar
    ========================================================================== */
+@property --n {
+  syntax: '<integer>';
+  inherits: true;
+  initial-value: 0;
+}
+
 .intro-splash {
   position: fixed;
   inset: 0;
@@ -1404,39 +1411,41 @@ button {
   padding: 24px;
   pointer-events: auto;
   overflow: hidden;
+  color: var(--bg);
 }
 
-.intro-backdrop {
+/* Two ink halves that split open like a curtain */
+.intro-panel {
   position: absolute;
-  inset: 0;
-  background: var(--bg);
-  transition: opacity 0.85s var(--ease-out);
+  left: 0;
+  right: 0;
+  height: 50.5%;
+  background: var(--text);
+  transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
 }
 
-.intro-orb {
+.intro-panel-top { top: 0; }
+.intro-panel-bottom { bottom: 0; }
+
+.intro-hud {
   position: absolute;
-  border-radius: 50%;
-  pointer-events: none;
+  top: 22px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
   opacity: 0;
-  filter: blur(56px);
-  transition: opacity 0.7s var(--ease-out), transform 0.8s var(--ease-out);
+  animation: introFade 0.6s ease 0.2s forwards;
+  transition: opacity 0.4s ease;
 }
 
-.intro-orb-a {
-  width: min(440px, 82vw);
-  height: min(440px, 82vw);
-  background: radial-gradient(circle, var(--accent-soft) 0%, transparent 72%);
-  transform: translate(-18%, -12%) scale(0.8);
-  animation: introOrbDriftA 3.2s var(--ease-out) forwards;
-}
-
-.intro-orb-b {
-  width: min(360px, 70vw);
-  height: min(360px, 70vw);
-  background: radial-gradient(circle, color-mix(in srgb, var(--text) 7%, transparent) 0%, transparent 72%);
-  transform: translate(22%, 18%) scale(0.8);
-  animation: introOrbDriftB 3.2s var(--ease-out) forwards;
-}
+.intro-hud-tag { opacity: 0.6; }
+.intro-hud-ver { margin-right: 86px; }
 
 .intro-stage {
   position: relative;
@@ -1445,68 +1454,61 @@ button {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  max-width: 560px;
+  gap: 30px;
 }
 
-.intro-emblem-field {
+/* Bracketed core that frames the logo */
+.intro-core {
   position: relative;
-  width: 196px;
-  height: 196px;
+  width: 138px;
+  height: 138px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 18px;
+  transition: opacity 0.35s ease, transform 0.6s var(--ease-out);
 }
 
-.intro-rings-svg {
+.intro-corner {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  color: var(--text);
-  pointer-events: none;
-  transition: opacity 0.55s var(--ease-out), transform 0.75s var(--ease-out);
-}
-
-.intro-ring-outer {
-  stroke-dashoffset: 604;
-  transform-origin: center;
-  animation:
-    introRingDraw 1.6s var(--ease-out) 0.1s forwards,
-    slowOrbit 26s linear 0.1s infinite;
-}
-
-.intro-ring-spin-rev {
-  transform-origin: center;
+  width: 22px;
+  height: 22px;
+  border: 0 solid currentColor;
   opacity: 0;
-  animation:
-    introFadeSimple 0.9s ease 0.25s forwards,
-    slowOrbitRev 20s linear infinite;
+  animation: introCorner 0.7s var(--ease-out) forwards;
 }
 
-.intro-ring-node {
-  transform-origin: 110px 110px;
+.intro-corner-tl { top: 0; left: 0; border-width: 1.5px 0 0 1.5px; --cx: 14px; --cy: 14px; animation-delay: 0.1s; }
+.intro-corner-tr { top: 0; right: 0; border-width: 1.5px 1.5px 0 0; --cx: -14px; --cy: 14px; animation-delay: 0.18s; }
+.intro-corner-br { bottom: 0; right: 0; border-width: 0 1.5px 1.5px 0; --cx: -14px; --cy: -14px; animation-delay: 0.26s; }
+.intro-corner-bl { bottom: 0; left: 0; border-width: 0 0 1.5px 1.5px; --cx: 14px; --cy: -14px; animation-delay: 0.34s; }
+
+.intro-scan {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  top: 14px;
+  height: 1px;
+  background: var(--accent);
+  box-shadow: 0 0 14px 1px var(--accent);
   opacity: 0;
-  animation:
-    introFadeSimple 0.6s ease 0.6s forwards,
-    slowOrbit 8s linear 0.6s infinite;
+  animation: introScan 1.05s cubic-bezier(0.65, 0, 0.35, 1) 0.45s forwards;
 }
 
 .intro-logo-mover {
   position: relative;
-  width: 88px;
-  height: 88px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--text);
+  width: 84px;
+  height: 84px;
+  color: inherit;
   will-change: transform;
-  animation: introLogoArrive 0.95s var(--ease-spring) forwards;
+  opacity: 0;
+  animation: introLogoIn 0.9s var(--ease-spring) 0.25s forwards;
 }
 
 .intro-logo-mover.is-gliding {
   animation: none;
-  transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 1;
+  color: var(--text);
+  transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1), color 0.7s ease 0.1s;
 }
 
 .intro-logo-mover svg {
@@ -1515,134 +1517,142 @@ button {
   display: block;
 }
 
-.intro-copy {
+/* Per-letter typography */
+.intro-title {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
-  transition: opacity 0.5s var(--ease-out), transform 0.55s var(--ease-out), filter 0.5s ease;
-}
-
-.intro-hairline {
-  width: 0;
-  height: 1px;
-  background: var(--border-strong);
-  animation: introHairlineExpand 0.9s var(--ease-out) 0.25s forwards;
-}
-
-.intro-mask {
-  overflow: hidden;
-  display: block;
-}
-
-.intro-eyebrow {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.34em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  display: inline-block;
-  transform: translateY(115%);
-  opacity: 0;
-  animation: introEyebrowSettle 0.95s var(--ease-out) 0.32s forwards;
-}
-
-.intro-title {
+  gap: 6px;
   font-family: var(--font-display);
-  font-size: clamp(1.65rem, 5vw, 2.7rem);
   font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1.15;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+  transition: opacity 0.45s var(--ease-out), transform 0.6s var(--ease-out), filter 0.45s ease;
+}
+
+.intro-line {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 0.28em;
-}
-
-.intro-word-mask {
   overflow: hidden;
-  display: inline-block;
-  padding-bottom: 4px;
+  padding: 0.06em 0.04em 0.12em;
+  white-space: pre;
 }
 
-.intro-word {
+.intro-line-1 { font-size: clamp(1.95rem, 8.6vw, 4.9rem); }
+.intro-line-2 { font-size: clamp(1.1rem, 4.4vw, 2.2rem); color: color-mix(in srgb, var(--bg) 72%, transparent); }
+
+.il {
   display: inline-block;
   opacity: 0;
-  transform: translateY(115%) rotate(1.5deg);
-  filter: blur(5px);
+  transform: translateY(112%) rotate(7deg);
+  transform-origin: 0 100%;
+  filter: blur(6px);
+  animation: introLetter 0.8s var(--ease-out) var(--d, 0s) forwards;
 }
 
-.intro-word-1 {
-  animation: introWordRise 0.85s var(--ease-out) 0.5s forwards;
+.il-space { display: inline-block; width: 0.28em; }
+.il-x { color: var(--accent); }
+
+/* Telemetry counters */
+.intro-stats {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 26px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  transition: opacity 0.4s ease, transform 0.5s var(--ease-out);
 }
 
-.intro-word-2 {
-  animation: introWordRise 0.85s var(--ease-out) 0.64s forwards;
-}
-
-.intro-word-3 {
-  animation: introWordRise 0.9s var(--ease-out) 0.78s forwards;
-}
-
-.intro-word-brand {
-  color: var(--text);
-}
-
-.intro-sub {
-  font-size: clamp(0.9rem, 2.4vw, 1.02rem);
-  color: var(--text-muted);
-  display: inline-block;
-  transform: translateY(115%);
+.intro-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
   opacity: 0;
-  animation: introMaskUp 0.85s var(--ease-out) 1.05s forwards;
+  animation: introFade 0.6s ease forwards;
 }
+
+.intro-stat:nth-child(1) { animation-delay: 1.45s; }
+.intro-stat:nth-child(2) { animation-delay: 1.6s; }
+.intro-stat:nth-child(3) { animation-delay: 1.75s; }
+
+.intro-stat b {
+  font-size: clamp(1.15rem, 3.4vw, 1.6rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.intro-stat em {
+  font-style: normal;
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.55;
+}
+
+.intro-num::after {
+  counter-reset: n var(--n);
+  content: counter(n);
+}
+
+.intro-num-a { animation: introCountA 1s cubic-bezier(0.22, 1, 0.36, 1) 1.45s forwards; }
+.intro-num-b { animation: introCountB 1s cubic-bezier(0.22, 1, 0.36, 1) 1.6s forwards; }
+.intro-num-c { animation: introCountC 0.8s cubic-bezier(0.22, 1, 0.36, 1) 1.75s forwards; }
 
 .intro-skip {
   position: fixed;
-  top: 20px;
-  right: 22px;
+  top: 14px;
+  right: 18px;
   z-index: 210;
   padding: 6px 13px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: 1px solid color-mix(in srgb, var(--bg) 28%, transparent);
   font-family: var(--font-mono);
   font-size: 11px;
-  color: var(--text-muted);
-  background: var(--bg-elevated);
+  color: var(--bg);
+  background: transparent;
   opacity: 0;
-  animation: introFadeSimple 0.5s ease 0.8s forwards;
-  transition: color 0.2s ease, border-color 0.2s ease, opacity 0.3s ease;
+  animation: introFade 0.5s ease 0.7s forwards;
+  transition: background 0.2s ease, opacity 0.3s ease;
 }
 
 .intro-skip:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
+  background: color-mix(in srgb, var(--bg) 14%, transparent);
 }
 
-/* Leaving state (at 3.0s): rings expand & fade, copy lifts out, logo glides 1.0s to navbar */
+/* Leaving state (at 3.0s): curtain splits, content lifts out, logo glides 1.0s to navbar */
 .intro-splash.is-leaving {
   pointer-events: none;
 }
 
-.intro-splash.is-leaving .intro-backdrop {
-  opacity: 0;
-}
+.intro-splash.is-leaving .intro-panel-top { transform: translateY(-101%); }
+.intro-splash.is-leaving .intro-panel-bottom { transform: translateY(101%); }
 
-.intro-splash.is-leaving .intro-orb {
-  opacity: 0 !important;
-  transform: scale(1.25);
-}
-
-.intro-splash.is-leaving .intro-rings-svg {
-  opacity: 0 !important;
-  transform: scale(1.28);
-}
-
-.intro-splash.is-leaving .intro-copy,
+.intro-splash.is-leaving .intro-hud,
 .intro-splash.is-leaving .intro-skip {
   opacity: 0 !important;
-  transform: translateY(-16px);
-  filter: blur(5px);
+  animation: none;
+}
+
+.intro-splash.is-leaving .intro-core .intro-corner,
+.intro-splash.is-leaving .intro-core .intro-scan {
+  opacity: 0 !important;
+  animation: none;
+  transition: opacity 0.3s ease;
+}
+
+.intro-splash.is-leaving .intro-title {
+  opacity: 0;
+  transform: translateY(-18px);
+  filter: blur(6px);
+}
+
+.intro-splash.is-leaving .intro-stats {
+  opacity: 0;
+  transform: translateY(16px);
 }
 
 .intro-splash.is-done {
@@ -1683,57 +1693,36 @@ body.intro-done .hero-enter-4 { transition-delay: 0.4s; }
 body.intro-done .hero-enter-5 { transition-delay: 0.5s; }
 body.intro-done .hero-enter-6 { transition-delay: 0.28s; }
 
-@keyframes introLogoArrive {
-  0% { opacity: 0; transform: scale(0.55) rotate(-24deg); }
+@keyframes introLogoIn {
+  0% { opacity: 0; transform: scale(0.5) rotate(-30deg); }
   100% { opacity: 1; transform: scale(1) rotate(0deg); }
 }
 
-@keyframes introRingDraw {
-  from { stroke-dashoffset: 604; }
-  to { stroke-dashoffset: 0; }
+@keyframes introCorner {
+  0% { opacity: 0; transform: translate(var(--cx), var(--cy)); }
+  100% { opacity: 0.85; transform: translate(0, 0); }
 }
 
-@keyframes slowOrbitRev {
-  from { transform: rotate(360deg); }
-  to { transform: rotate(0deg); }
+@keyframes introScan {
+  0% { opacity: 0; top: 14px; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { opacity: 0; top: calc(100% - 15px); }
 }
 
-@keyframes introOrbDriftA {
-  0% { opacity: 0; transform: translate(-20%, -14%) scale(0.75); }
-  35% { opacity: 1; }
-  100% { opacity: 0.9; transform: translate(-8%, -4%) scale(1.06); }
-}
-
-@keyframes introOrbDriftB {
-  0% { opacity: 0; transform: translate(22%, 18%) scale(0.75); }
-  40% { opacity: 0.9; }
-  100% { opacity: 0.75; transform: translate(10%, 6%) scale(1.08); }
-}
-
-@keyframes introHairlineExpand {
-  from { width: 0; opacity: 0; }
-  to { width: 48px; opacity: 1; }
-}
-
-@keyframes introEyebrowSettle {
-  0% { opacity: 0; transform: translateY(115%); letter-spacing: 0.34em; }
-  100% { opacity: 1; transform: translateY(0); letter-spacing: 0.18em; }
-}
-
-@keyframes introWordRise {
-  0% { opacity: 0; transform: translateY(115%) rotate(1.5deg); filter: blur(5px); }
+@keyframes introLetter {
+  0% { opacity: 0; transform: translateY(112%) rotate(7deg); filter: blur(6px); }
   100% { opacity: 1; transform: translateY(0) rotate(0deg); filter: blur(0); }
 }
 
-@keyframes introMaskUp {
-  0% { opacity: 0; transform: translateY(115%); filter: blur(4px); }
-  100% { opacity: 1; transform: translateY(0); filter: blur(0); }
-}
-
-@keyframes introFadeSimple {
+@keyframes introFade {
   from { opacity: 0; }
   to { opacity: 1; }
 }
+
+@keyframes introCountA { from { --n: 0; } to { --n: 38; } }
+@keyframes introCountB { from { --n: 0; } to { --n: 56; } }
+@keyframes introCountC { from { --n: 0; } to { --n: 3; } }
 
 @media (prefers-reduced-motion: reduce) {
   .intro-splash { display: none !important; }
