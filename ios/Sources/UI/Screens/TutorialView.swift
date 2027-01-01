@@ -37,7 +37,7 @@ struct TutorialView: View {
                         .foregroundColor(palette.accent)
                         .padding(.horizontal, 12)
                         .padding(.vertical, 6)
-                        .background(Capsule().fill(.ultraThinMaterial))
+                        .authenticLiquidGlass(in: Capsule(), interactive: false)
 
                     Spacer()
 
@@ -47,8 +47,9 @@ struct TutorialView: View {
                         Text(L10n.tr("tutorial_skip"))
                             .font(.subheadline.weight(.semibold))
                             .foregroundColor(palette.textSecondary)
-                            .padding(.horizontal, 12)
-                            .padding(.vertical, 6)
+                            .padding(.horizontal, 14)
+                            .padding(.vertical, 7)
+                            .authenticLiquidGlass(in: Capsule(), interactive: true)
                     }
                     .buttonStyle(LiquidGlassPressStyle(accent: palette.accent))
                 }
@@ -128,34 +129,36 @@ struct TutorialView: View {
                 }
 
                 // Bottom Controls
-                HStack(spacing: 12) {
-                    if currentPage > 0 {
-                        LiquidGlassPillButton(
-                            title: L10n.tr("tutorial_back"),
-                            systemImage: "arrow.left",
-                            accent: palette.accent,
-                            secondaryAccent: palette.secondaryAccent,
-                            isProminent: false
-                        ) {
-                            withAnimation(.spring(response: 0.35, dampingFraction: 0.78)) {
-                                currentPage = max(0, currentPage - 1)
+                LiquidGlassGroup(spacing: 12) {
+                    HStack(spacing: 12) {
+                        if currentPage > 0 {
+                            LiquidGlassPillButton(
+                                title: L10n.tr("tutorial_back"),
+                                systemImage: "arrow.left",
+                                accent: palette.accent,
+                                secondaryAccent: palette.secondaryAccent,
+                                isProminent: false
+                            ) {
+                                withAnimation(.interactiveSpring(response: 0.34, dampingFraction: 0.72, blendDuration: 0.22)) {
+                                    currentPage = max(0, currentPage - 1)
+                                }
                             }
                         }
-                    }
 
-                    LiquidGlassPillButton(
-                        title: currentPage == steps.count - 1 ? L10n.tr("tutorial_finish") : L10n.tr("tutorial_next"),
-                        systemImage: currentPage == steps.count - 1 ? "checkmark" : "arrow.right",
-                        accent: palette.accent,
-                        secondaryAccent: palette.secondaryAccent,
-                        fullWidth: true
-                    ) {
-                        if currentPage < steps.count - 1 {
-                            withAnimation(.spring(response: 0.35, dampingFraction: 0.78)) {
-                                currentPage += 1
+                        LiquidGlassPillButton(
+                            title: currentPage == steps.count - 1 ? L10n.tr("tutorial_finish") : L10n.tr("tutorial_next"),
+                            systemImage: currentPage == steps.count - 1 ? "checkmark" : "arrow.right",
+                            accent: palette.accent,
+                            secondaryAccent: palette.secondaryAccent,
+                            fullWidth: true
+                        ) {
+                            if currentPage < steps.count - 1 {
+                                withAnimation(.interactiveSpring(response: 0.34, dampingFraction: 0.72, blendDuration: 0.22)) {
+                                    currentPage += 1
+                                }
+                            } else {
+                                onFinish()
                             }
-                        } else {
-                            onFinish()
                         }
                     }
                 }

@@ -172,28 +172,30 @@ struct SmartphonesView: View {
 
     private func latestContent(palette: TechCorePalette) -> some View {
         VStack(spacing: 10) {
-            HStack(spacing: 10) {
-                LiquidGlassSegmentedControl(
-                    items: DeviceTypeFilter.allCases,
-                    selection: $typeFilter,
-                    accent: palette.accent,
-                    secondaryAccent: palette.secondaryAccent,
-                    labelProvider: { filter in
-                        switch filter {
-                        case .all: return L10n.tr("filter_all")
-                        case .phone: return L10n.tr("filter_phones")
-                        case .tablet: return L10n.tr("filter_tablets")
+            LiquidGlassGroup(spacing: 10) {
+                HStack(spacing: 10) {
+                    LiquidGlassSegmentedControl(
+                        items: DeviceTypeFilter.allCases,
+                        selection: $typeFilter,
+                        accent: palette.accent,
+                        secondaryAccent: palette.secondaryAccent,
+                        labelProvider: { filter in
+                            switch filter {
+                            case .all: return L10n.tr("filter_all")
+                            case .phone: return L10n.tr("filter_phones")
+                            case .tablet: return L10n.tr("filter_tablets")
+                            }
                         }
-                    }
-                )
+                    )
 
-                LiquidGlassIconButton(
-                    systemImage: "arrow.clockwise",
-                    accent: palette.accent,
-                    size: 40,
-                    isActive: appState.isLoadingLatest
-                ) {
-                    Task { await appState.loadLatest(filter: typeFilter, force: true) }
+                    LiquidGlassIconButton(
+                        systemImage: "arrow.clockwise",
+                        accent: palette.accent,
+                        size: 42,
+                        isActive: appState.isLoadingLatest
+                    ) {
+                        Task { await appState.loadLatest(filter: typeFilter, force: true) }
+                    }
                 }
             }
             .padding(.horizontal, 16)
@@ -303,10 +305,7 @@ struct SmartphonesView: View {
                     .foregroundColor(palette.accent)
                     .padding(.horizontal, 12)
                     .padding(.vertical, 7)
-                    .background(Capsule().fill(.ultraThinMaterial))
-                    .overlay {
-                        Capsule().strokeBorder(palette.accent.opacity(0.4), lineWidth: 1)
-                    }
+                    .authenticLiquidGlass(in: Capsule(), interactive: true, tint: palette.accent.opacity(0.12))
                 }
             }
             .padding(.horizontal, 16)

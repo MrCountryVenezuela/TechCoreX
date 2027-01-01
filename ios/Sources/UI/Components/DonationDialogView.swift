@@ -49,28 +49,31 @@ struct DonationDialogView: View {
                         .foregroundColor(palette.textSecondary)
                         .fixedSize(horizontal: false, vertical: true)
 
-                    HStack(spacing: 10) {
-                        Spacer()
+                    LiquidGlassGroup(spacing: 10) {
+                        HStack(spacing: 10) {
+                            Spacer()
 
-                        Button {
-                            onDismiss()
-                        } label: {
-                            Text(L10n.tr("donation_no_thanks"))
-                                .font(.subheadline.weight(.medium))
-                                .foregroundColor(palette.textSecondary)
-                                .padding(.horizontal, 14)
-                                .padding(.vertical, 10)
-                        }
-                        .buttonStyle(LiquidGlassPressStyle(accent: palette.accent))
+                            Button {
+                                onDismiss()
+                            } label: {
+                                Text(L10n.tr("donation_no_thanks"))
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundColor(palette.textSecondary)
+                                    .padding(.horizontal, 14)
+                                    .padding(.vertical, 10)
+                                    .authenticLiquidGlass(in: Capsule(), interactive: true)
+                            }
+                            .buttonStyle(LiquidGlassPressStyle(accent: palette.accent))
 
-                        LiquidGlassPillButton(
-                            title: L10n.tr("donation_donate"),
-                            systemImage: "heart.fill",
-                            accent: palette.accent,
-                            secondaryAccent: palette.secondaryAccent
-                        ) {
-                            openURL(AppLinks.donationURL)
-                            onDismiss()
+                            LiquidGlassPillButton(
+                                title: L10n.tr("donation_donate"),
+                                systemImage: "heart.fill",
+                                accent: palette.accent,
+                                secondaryAccent: palette.secondaryAccent
+                            ) {
+                                openURL(AppLinks.donationURL)
+                                onDismiss()
+                            }
                         }
                     }
                 }

@@ -123,41 +123,51 @@ struct DeviceDetailView: View {
                             .frame(maxWidth: .infinity)
                         }
 
-                        // Elastic Category Filter Chips (matchedGeometryEffect)
+                        // Interactive Liquid Glass Category Filter Chips (matchedGeometryEffect)
                         ScrollView(.horizontal, showsIndicators: false) {
-                            HStack(spacing: 8) {
-                                ForEach(SpecCategoryChip.allCases) { chip in
-                                    let active = selectedChip == chip
-                                    Button {
-                                        withAnimation(.spring(response: 0.34, dampingFraction: 0.74)) {
-                                            selectedChip = chip
-                                        }
-                                    } label: {
-                                        Text(L10n.tr(chip.labelKey))
-                                            .font(.caption.weight(.bold))
-                                            .foregroundColor(active ? .white : palette.textSecondary)
-                                            .padding(.horizontal, 14)
-                                            .padding(.vertical, 8)
-                                            .background {
-                                                if active {
-                                                    Capsule()
-                                                        .fill(
-                                                            LinearGradient(
-                                                                colors: [palette.accent, palette.secondaryAccent],
-                                                                startPoint: .leading,
-                                                                endPoint: .trailing
-                                                            )
-                                                        )
-                                                        .matchedGeometryEffect(id: "detailChipCapsule", in: chipNamespace)
-                                                } else {
-                                                    Capsule().fill(.ultraThinMaterial)
-                                                }
+                            LiquidGlassGroup(spacing: 8) {
+                                HStack(spacing: 8) {
+                                    ForEach(SpecCategoryChip.allCases) { chip in
+                                        let active = selectedChip == chip
+                                        Button {
+                                            withAnimation(.interactiveSpring(response: 0.34, dampingFraction: 0.70, blendDuration: 0.22)) {
+                                                selectedChip = chip
                                             }
+                                        } label: {
+                                            Text(L10n.tr(chip.labelKey))
+                                                .font(.caption.weight(.bold))
+                                                .foregroundColor(active ? .white : palette.textSecondary)
+                                                .padding(.horizontal, 14)
+                                                .padding(.vertical, 8)
+                                                .background {
+                                                    if active {
+                                                        Capsule()
+                                                            .fill(
+                                                                LinearGradient(
+                                                                    colors: [palette.accent.opacity(0.90), palette.secondaryAccent.opacity(0.86)],
+                                                                    startPoint: .leading,
+                                                                    endPoint: .trailing
+                                                                )
+                                                            )
+                                                            .authenticLiquidGlass(
+                                                                in: Capsule(),
+                                                                interactive: true,
+                                                                tint: palette.accent.opacity(0.28)
+                                                            )
+                                                            .matchedGeometryEffect(id: "detailChipCapsule", in: chipNamespace)
+                                                    } else {
+                                                        Capsule()
+                                                            .fill(Color.clear)
+                                                            .authenticLiquidGlass(in: Capsule(), interactive: true)
+                                                    }
+                                                }
+                                        }
+                                        .buttonStyle(LiquidGlassPressStyle(accent: palette.accent))
                                     }
-                                    .buttonStyle(LiquidGlassPressStyle(accent: palette.accent))
                                 }
+                                .padding(.horizontal, 4)
+                                .padding(.vertical, 4)
                             }
-                            .padding(.horizontal, 2)
                         }
 
                         if isLoadingSpecs {

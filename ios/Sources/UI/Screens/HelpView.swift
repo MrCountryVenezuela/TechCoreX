@@ -36,10 +36,7 @@ struct HelpView: View {
                         }
                         .padding(.horizontal, 12)
                         .padding(.vertical, 7)
-                        .background(Capsule().fill(.ultraThinMaterial))
-                        .overlay {
-                            Capsule().strokeBorder(whatsappGreen.opacity(0.45), lineWidth: 1)
-                        }
+                        .authenticLiquidGlass(in: Capsule(), interactive: false, tint: whatsappGreen.opacity(0.14))
 
                         Spacer()
 
@@ -121,27 +118,31 @@ struct HelpView: View {
                             }
                             .padding(.top, 2)
 
-                            LiquidGlassPillButton(
-                                title: L10n.tr("help_whatsapp_button"),
-                                systemImage: "message.fill",
-                                accent: whatsappGreen,
-                                secondaryAccent: Color(hex: 0x128C7E),
-                                fullWidth: true
-                            ) {
-                                openURL(AppLinks.whatsappHelpURL)
+                            LiquidGlassGroup(spacing: 10) {
+                                VStack(spacing: 10) {
+                                    LiquidGlassPillButton(
+                                        title: L10n.tr("help_whatsapp_button"),
+                                        systemImage: "message.fill",
+                                        accent: whatsappGreen,
+                                        secondaryAccent: Color(hex: 0x128C7E),
+                                        fullWidth: true
+                                    ) {
+                                        openURL(AppLinks.whatsappHelpURL)
+                                    }
+
+                                    LiquidGlassPillButton(
+                                        title: L10n.tr("official_website_title"),
+                                        systemImage: "safari.fill",
+                                        accent: palette.accent,
+                                        secondaryAccent: palette.secondaryAccent,
+                                        isProminent: false,
+                                        fullWidth: true
+                                    ) {
+                                        openURL(AppLinks.officialWebsiteURL)
+                                    }
+                                }
                             }
                             .padding(.top, 6)
-
-                            LiquidGlassPillButton(
-                                title: L10n.tr("official_website_title"),
-                                systemImage: "safari.fill",
-                                accent: palette.accent,
-                                secondaryAccent: palette.secondaryAccent,
-                                isProminent: false,
-                                fullWidth: true
-                            ) {
-                                openURL(AppLinks.officialWebsiteURL)
-                            }
                         }
                     }
                 }

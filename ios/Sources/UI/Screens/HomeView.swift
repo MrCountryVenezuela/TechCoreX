@@ -244,7 +244,7 @@ struct HomeView: View {
                                 .foregroundColor(palette.accent)
                                 .padding(.horizontal, 12)
                                 .padding(.vertical, 6)
-                                .background(Capsule().fill(.ultraThinMaterial))
+                                .authenticLiquidGlass(in: Capsule(), interactive: true, tint: palette.accent.opacity(0.10))
                             }
                             .buttonStyle(LiquidGlassPressStyle(accent: palette.accent))
                         }
@@ -429,7 +429,11 @@ struct DeviceRowCard: View {
                             .font(.system(size: 16, weight: .semibold))
                             .foregroundColor(isFav ? palette.favoriteRed : palette.textSecondary)
                             .frame(width: 34, height: 34)
-                            .background(Circle().fill(.ultraThinMaterial))
+                            .authenticLiquidGlass(
+                                in: Circle(),
+                                interactive: true,
+                                tint: isFav ? palette.favoriteRed.opacity(0.18) : nil
+                            )
                     }
                     .buttonStyle(LiquidGlassPressStyle(accent: palette.favoriteRed))
 

@@ -33,7 +33,7 @@ struct ComparatorView: View {
                                 .foregroundColor(palette.favoriteRed)
                                 .padding(.horizontal, 12)
                                 .padding(.vertical, 6)
-                                .background(Capsule().fill(palette.favoriteRed.opacity(0.14)))
+                                .authenticLiquidGlass(in: Capsule(), interactive: true, tint: palette.favoriteRed.opacity(0.16))
                         }
                         .buttonStyle(LiquidGlassPressStyle(accent: palette.favoriteRed))
                     }
