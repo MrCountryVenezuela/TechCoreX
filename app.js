@@ -500,8 +500,63 @@
   });
 
   // =========================================================================
-  // Live Latest Release Check (Graceful Fallback to v1.1)
+  // OS Download Selector Modal & Live Latest Release Check
   // =========================================================================
+  const downloadModal = document.getElementById('download-modal');
+  const closeModalBtn = document.getElementById('download-modal-close');
+  const osLinks = {
+    android: document.getElementById('os-download-android'),
+    ios: document.getElementById('os-download-ios'),
+    windows: document.getElementById('os-download-windows')
+  };
+  const osMeta = {
+    android: document.getElementById('os-meta-android'),
+    ios: document.getElementById('os-meta-ios'),
+    windows: document.getElementById('os-meta-windows')
+  };
+
+  function detectUserOS() {
+    const ua = (navigator.userAgent || '').toLowerCase();
+    if (/android/.test(ua)) return 'android';
+    if (/iphone|ipad|ipod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios';
+    if (/win/.test(ua)) return 'windows';
+    return null;
+  }
+
+  const detectedOs = detectUserOS();
+  if (detectedOs && osLinks[detectedOs]) {
+    osLinks[detectedOs].classList.add('is-detected');
+  }
+
+  function openDownloadModal(e) {
+    if (!downloadModal) return;
+    e.preventDefault();
+    downloadModal.classList.add('is-open');
+    downloadModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDownloadModal() {
+    if (!downloadModal) return;
+    downloadModal.classList.remove('is-open');
+    downloadModal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-open-download-modal]').forEach((btn) => {
+    btn.addEventListener('click', openDownloadModal);
+  });
+
+  closeModalBtn?.addEventListener('click', closeDownloadModal);
+  downloadModal?.addEventListener('click', (e) => {
+    if (e.target === downloadModal) closeDownloadModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && downloadModal?.classList.contains('is-open')) {
+      closeDownloadModal();
+    }
+  });
+
   fetch('https://api.github.com/repos/MrCountryVenezuela/TechCoreX/releases/latest', {
     headers: { Accept: 'application/vnd.github+json' }
   })
@@ -511,15 +566,32 @@
       document.querySelectorAll('[data-release-tag]').forEach((el) => {
         el.textContent = data.tag_name;
       });
-      const apk = Array.isArray(data.assets) ? data.assets.find((a) => a.name.endsWith('.apk')) : null;
+
+      const assets = Array.isArray(data.assets) ? data.assets : [];
+      const apk = assets.find((a) => /\.apk$/i.test(a.name));
+      const ipa = assets.find((a) => /\.ipa$/i.test(a.name));
+      const win = assets.find((a) => /\.(exe|msi|msix|zip)$/i.test(a.name) && /win|windows|x64|setup|techcore/i.test(a.name));
+
       if (apk) {
         const sizeMb = (apk.size / (1024 * 1024)).toFixed(1);
         const metaEl = document.getElementById('release-apk-meta');
         if (metaEl) metaEl.textContent = `Compatible para Android (11 o superior), iOS (16 o superior) y Windows 10/11 · ${apk.name} (${sizeMb} MB)`;
+        if (osLinks.android) osLinks.android.setAttribute('href', apk.browser_download_url);
+        if (osMeta.android) osMeta.android.textContent = `${apk.name} · ${sizeMb} MB · Android 11+`;
+      }
+      if (ipa) {
+        const sizeMb = (ipa.size / (1024 * 1024)).toFixed(1);
+        if (osLinks.ios) osLinks.ios.setAttribute('href', ipa.browser_download_url);
+        if (osMeta.ios) osMeta.ios.textContent = `${ipa.name} · ${sizeMb} MB · iOS 16+`;
+      }
+      if (win) {
+        const sizeMb = (win.size / (1024 * 1024)).toFixed(1);
+        if (osLinks.windows) osLinks.windows.setAttribute('href', win.browser_download_url);
+        if (osMeta.windows) osMeta.windows.textContent = `${win.name} · ${sizeMb} MB · Windows 10/11`;
       }
     })
     .catch(() => {
-      // Fallback remains v1.1 gracefully
+      // Fallbacks in HTML point cleanly to v1.1 APK/IPA and GitHub Releases
     });
 
   // Ensure all release links point cleanly to official releases URL
