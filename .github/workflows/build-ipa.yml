@@ -42,17 +42,13 @@ jobs:
           cp -r build/Build/Products/Release-iphoneos/TechCoreX.app Payload/
           zip -r "../TechCoreX V1.1.ipa" Payload
 
-      - name: Subir .ipa como Artefacto
-        uses: actions/upload-artifact@v5
-        with:
-          name: TechCoreX-IPA
-          path: TechCoreX V1.1.ipa
-
-      - name: Adjuntar .ipa al Release en GitHub
-        if: startsWith(github.ref, 'refs/tags/')
+      - name: Publicar .ipa directamente en GitHub Releases
         working-directory: .
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG_NAME="${GITHUB_REF#refs/tags/}"
+          if [[ "$GITHUB_REF" != refs/tags/* ]]; then
+            TAG_NAME="v1.1"
+          fi
           gh release upload "$TAG_NAME" "TechCoreX V1.1.ipa" --clobber
