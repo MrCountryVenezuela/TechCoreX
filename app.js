@@ -288,6 +288,42 @@
   }
 
   // =========================================================================
+  // Navbar Active Section Selection (Negro-Azulejo pill)
+  // =========================================================================
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+  if (navLinks.length) {
+    const setActiveNav = (hash) => {
+      navLinks.forEach((a) => {
+        a.classList.toggle('active', a.getAttribute('href') === hash);
+      });
+    };
+
+    navLinks.forEach((a) => {
+      a.addEventListener('click', () => {
+        setActiveNav(a.getAttribute('href'));
+      });
+    });
+
+    const sections = navLinks
+      .map((a) => document.querySelector(a.getAttribute('href')))
+      .filter(Boolean);
+
+    const syncActiveNavOnScroll = () => {
+      const y = window.scrollY + 140;
+      let currentHash = '';
+      for (const sec of sections) {
+        if (sec.offsetTop <= y) {
+          currentHash = `#${sec.id}`;
+        }
+      }
+      setActiveNav(currentHash);
+    };
+
+    window.addEventListener('scroll', syncActiveNavOnScroll, { passive: true });
+    syncActiveNavOnScroll();
+  }
+
+  // =========================================================================
   // Scroll Reveal
   // =========================================================================
   const reveals = document.querySelectorAll('.reveal');
