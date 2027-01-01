@@ -500,127 +500,103 @@
   });
 
   // =========================================================================
-  // OS Download Selector, Instant Download & Install Tutorials
+  // Direct Tutorial Modal + 3-Second Same-Page Download (No GitHub Redirect)
   // =========================================================================
   const downloadModal = document.getElementById('download-modal');
   const closeModalBtn = document.getElementById('download-modal-close');
   const modalTitle = document.getElementById('download-modal-title');
   const modalSubtitle = document.getElementById('download-modal-subtitle');
-  const stepSelect = document.getElementById('modal-step-select');
-  const stepGuide = document.getElementById('modal-step-guide');
   const statusLabel = document.getElementById('download-status-label');
   const statusFile = document.getElementById('download-status-file');
   const statusHint = document.getElementById('download-status-hint');
   const progressFill = document.getElementById('download-progress-fill');
   const tutorialList = document.getElementById('tutorial-steps-list');
-  const retryDownloadLink = document.getElementById('guide-retry-download');
+  const retryDownloadBtn = document.getElementById('guide-retry-download');
   const retryDownloadLabel = document.getElementById('guide-retry-label');
-  const guideBackBtn = document.getElementById('guide-back-btn');
-
-  const osButtons = {
-    android: document.getElementById('os-download-android'),
-    ios: document.getElementById('os-download-ios'),
-    windows: document.getElementById('os-download-windows')
-  };
-  const osMeta = {
-    android: document.getElementById('os-meta-android'),
-    ios: document.getElementById('os-meta-ios'),
-    windows: document.getElementById('os-meta-windows')
-  };
+  const downloadFrame = document.getElementById('direct-download-frame');
 
   const osPackages = {
     android: {
-      title: 'Instalación en Android (11 o superior)',
-      subtitle: 'Tu descarga comenzó automáticamente. Sigue estos 3 pasos:',
+      title: 'Cómo descargar en Android (11 o superior)',
+      subtitle: 'Guía para Google Chrome u otros navegadores en Android:',
       fileName: 'TechCoreX.V1.1.apk',
       sizeText: '6.4 MB',
       url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.apk',
-      directDownload: true,
-      retryText: 'Descargar APK de nuevo',
       steps: [
-        'Abre el archivo <strong>TechCoreX.V1.1.apk</strong> desde la barra de notificaciones o tu carpeta de <strong>Descargas</strong>.',
-        'Si Android muestra un aviso de seguridad, pulsa <strong>Configuración</strong> y activa <strong>"Permitir desde esta fuente / Apps desconocidas"</strong>.',
-        'Pulsa <strong>Instalar</strong>, abre <strong>TechCore X</strong> y calibra tu país para activar el Radar 4G/5G.'
+        'En <strong>Google Chrome</strong> (u otro navegador), espera 3 segundos y confirma <strong>"Descargar de todos modos"</strong> si aparece el aviso de archivo <code>.apk</code>.',
+        'Pulsa <strong>Abrir</strong> en la barra inferior del navegador o busca <strong>TechCoreX.V1.1.apk</strong> en el menú <strong>Descargas</strong>.',
+        'Si Android lo solicita, activa <strong>"Permitir desde esta fuente"</strong> y pulsa <strong>Instalar</strong> para abrir TechCore X.'
       ]
     },
     ios: {
-      title: 'Instalación en iOS (16 o superior)',
-      subtitle: 'Tu descarga comenzó automáticamente. Sigue estos 3 pasos:',
+      title: 'Cómo descargar en iOS (16 o superior)',
+      subtitle: 'Guía para Safari, Google Chrome u otros navegadores en iOS:',
       fileName: 'TechCoreX.V1.1.ipa',
       sizeText: '2.1 MB',
       url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.ipa',
-      directDownload: true,
-      retryText: 'Descargar IPA de nuevo',
       steps: [
-        'Guarda el archivo <strong>TechCoreX.V1.1.ipa</strong> en la app <strong>Archivos</strong> de tu iPhone/iPad o en tu computadora.',
-        'Instala el paquete <strong>.ipa</strong> usando <strong>AltStore</strong>, <strong>SideStore</strong> o <strong>Sideloadly</strong> (compatible con iOS 16 o superior).',
-        'Ve a <strong>Ajustes → General → VPN y gestión de dispositivos</strong> (y activa <em>Modo de desarrollador</em> si se solicita) para confiar en la app y abrirla.'
+        'En <strong>Safari</strong> o <strong>Google Chrome</strong>, espera 3 segundos y toca <strong>Descargar</strong> para guardar <strong>TechCoreX.V1.1.ipa</strong> en la app <strong>Archivos</strong>.',
+        'Instala el paquete <code>.ipa</code> con <strong>AltStore</strong>, <strong>SideStore</strong> o <strong>Sideloadly</strong> (compatible con iOS 16 o superior).',
+        'Ve a <strong>Ajustes → General → VPN y gestión de dispositivos</strong> para confiar en el perfil y abrir TechCore X.'
       ]
     },
     windows: {
-      title: 'Instalación en Windows 10 / 11',
-      subtitle: 'Sigue estos pasos para instalar y usar TechCore X en tu PC:',
-      fileName: 'GitHub Releases (Windows / APK)',
-      sizeText: 'Oficial',
-      url: RELEASES_URL,
-      directDownload: false,
-      retryText: 'Abrir GitHub Releases',
+      title: 'Cómo descargar en Windows 10 / 11',
+      subtitle: 'Guía para Google Chrome, Edge, Firefox u otros navegadores:',
+      fileName: 'TechCoreX.V1.1.apk',
+      sizeText: '6.4 MB',
+      url: 'https://github.com/MrCountryVenezuela/TechCoreX/releases/download/v1.1/TechCoreX.V1.1.apk',
       steps: [
-        'Descarga el paquete oficial para Windows desde <strong>GitHub Releases</strong> (o descarga <strong>TechCoreX.V1.1.apk</strong> si usas <strong>WSA</strong>, <strong>BlueStacks</strong> o <strong>LDPlayer</strong>).',
-        'Si ejecutas el instalador en Windows 10/11 y aparece <em>SmartScreen</em>, haz clic en <strong>Más información → Ejecutar de todas formas</strong>; si usas APK, ábrelo en tu entorno Android.',
-        'Abre <strong>TechCore X</strong>, selecciona tu idioma y elige entre el tema <strong>Liquid Glass</strong> o <strong>Material 3</strong>.'
+        'En <strong>Google Chrome</strong> (u otro navegador en Windows), espera 3 segundos y revisa la descarga en la esquina superior derecha (<strong>Ctrl + J</strong>).',
+        'Si el navegador muestra un aviso de archivo poco común, selecciona <strong>Conservar</strong> para finalizar la descarga en tu PC.',
+        'Abre el archivo descargado (si es instalador Windows y aparece <em>SmartScreen</em>, pulsa <strong>Más información → Ejecutar de todas formas</strong>; si es <code>.apk</code>, ábrelo en <strong>WSA</strong> o <strong>BlueStacks</strong>).'
       ]
     }
   };
 
-  let progressTimer = null;
+  let activeOsKey = 'android';
+  let countdownInterval = null;
 
   function detectUserOS() {
     const ua = (navigator.userAgent || '').toLowerCase();
     if (/android/.test(ua)) return 'android';
     if (/iphone|ipad|ipod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios';
     if (/win/.test(ua)) return 'windows';
-    return null;
+    return 'android';
   }
 
-  const detectedOs = detectUserOS();
-  if (detectedOs && osButtons[detectedOs]) {
-    osButtons[detectedOs].classList.add('is-detected');
+  function clearCountdown() {
+    if (countdownInterval) {
+      clearInterval(countdownInterval);
+      countdownInterval = null;
+    }
   }
 
-  function triggerFileDownload(url, fileName) {
-    const a = document.createElement('a');
-    a.href = url;
-    a.setAttribute('download', fileName || '');
-    a.rel = 'noopener noreferrer';
-    a.style.display = 'none';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
+  function triggerSamePageDownload(url) {
+    // Hidden iframe triggers native browser download directly on this page without navigating to GitHub
+    if (downloadFrame) {
+      downloadFrame.src = 'about:blank';
+      setTimeout(() => {
+        downloadFrame.src = url;
+      }, 40);
+    } else {
+      window.location.assign(url);
+    }
   }
 
-  function showOsSelectStep() {
-    clearTimeout(progressTimer);
-    stepGuide?.classList.add('hidden');
-    stepSelect?.classList.remove('hidden');
-    if (modalTitle) modalTitle.textContent = '¿Qué sistema operativo estás usando?';
-    if (modalSubtitle) modalSubtitle.textContent = 'Elige tu plataforma para iniciar la descarga y ver la guía.';
-  }
-
-  function showOsGuideStep(osKey, shouldDownload) {
-    const pkg = osPackages[osKey];
-    if (!pkg) return;
-
-    clearTimeout(progressTimer);
-    stepSelect?.classList.add('hidden');
-    stepGuide?.classList.remove('hidden');
+  function renderTutorialAndCountdown(osKey, autoStart) {
+    const pkg = osPackages[osKey] || osPackages.android;
+    activeOsKey = osKey;
+    clearCountdown();
 
     if (modalTitle) modalTitle.textContent = pkg.title;
     if (modalSubtitle) modalSubtitle.textContent = pkg.subtitle;
-    if (statusFile) statusFile.textContent = `${pkg.fileName}${pkg.sizeText ? ` · ${pkg.sizeText}` : ''}`;
+    if (statusFile) statusFile.textContent = `${pkg.fileName} · ${pkg.sizeText}`;
 
     document.querySelectorAll('[data-guide-tab]').forEach((tab) => {
-      tab.classList.toggle('active', tab.getAttribute('data-guide-tab') === osKey);
+      const isSelected = tab.getAttribute('data-guide-tab') === osKey;
+      tab.classList.toggle('active', isSelected);
+      tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
     });
 
     if (tutorialList) {
@@ -632,51 +608,61 @@
       `).join('');
     }
 
-    if (retryDownloadLink) {
-      retryDownloadLink.setAttribute('href', pkg.url);
-      if (pkg.directDownload) {
-        retryDownloadLink.setAttribute('download', pkg.fileName);
-        retryDownloadLink.removeAttribute('target');
-      } else {
-        retryDownloadLink.removeAttribute('download');
-        retryDownloadLink.setAttribute('target', '_blank');
-      }
+    if (progressFill) {
+      progressFill.classList.remove('is-done');
+      progressFill.style.width = '0%';
     }
-    if (retryDownloadLabel) retryDownloadLabel.textContent = pkg.retryText;
 
-    if (progressFill) progressFill.classList.remove('is-done');
+    if (autoStart) {
+      let remaining = 3;
+      if (statusLabel) statusLabel.textContent = `Descargando en ${remaining}s…`;
+      if (statusHint) statusHint.textContent = 'La descarga comenzará automáticamente en esta misma página sin abrir GitHub.';
+      if (retryDownloadLabel) retryDownloadLabel.textContent = `Descargar ${pkg.fileName} ahora`;
 
-    if (pkg.directDownload && shouldDownload) {
-      if (statusLabel) statusLabel.textContent = `Descargando ${pkg.fileName}…`;
-      if (statusHint) statusHint.textContent = 'La descarga se inició en tu navegador. Si no comienza en 3 segundos, pulsa el botón de abajo.';
-      triggerFileDownload(pkg.url, pkg.fileName);
-      progressTimer = setTimeout(() => {
-        if (progressFill) progressFill.classList.add('is-done');
-        if (statusLabel) statusLabel.textContent = `Descarga iniciada · ${pkg.fileName}`;
-      }, 1800);
-    } else if (pkg.directDownload) {
-      if (progressFill) progressFill.classList.add('is-done');
-      if (statusLabel) statusLabel.textContent = `Listo para descargar · ${pkg.fileName}`;
-      if (statusHint) statusHint.textContent = 'Pulsa el botón inferior para iniciar la descarga directa.';
+      // Animate smooth 3-second countdown
+      let elapsedMs = 0;
+      const totalMs = 3000;
+      countdownInterval = setInterval(() => {
+        elapsedMs += 100;
+        const pct = Math.min(100, Math.round((elapsedMs / totalMs) * 100));
+        if (progressFill) progressFill.style.width = `${pct}%`;
+
+        const secsLeft = Math.ceil((totalMs - elapsedMs) / 1000);
+        if (secsLeft > 0) {
+          if (statusLabel) statusLabel.textContent = `Descargando en ${secsLeft}s…`;
+        } else {
+          clearCountdown();
+          if (progressFill) progressFill.classList.add('is-done');
+          if (statusLabel) statusLabel.textContent = `Descargando ${pkg.fileName}…`;
+          if (statusHint) statusHint.textContent = 'Descarga iniciada directamente en tu navegador. Si no comenzó, pulsa el botón de abajo.';
+          if (retryDownloadLabel) retryDownloadLabel.textContent = `Descargar ${pkg.fileName} de nuevo`;
+          triggerSamePageDownload(pkg.url);
+        }
+      }, 100);
     } else {
-      if (progressFill) progressFill.classList.add('is-done');
-      if (statusLabel) statusLabel.textContent = 'Paquete para Windows 10 / 11';
-      if (statusHint) statusHint.textContent = 'Abre GitHub Releases para obtener el instalador disponible o sigue los pasos de instalación.';
+      if (progressFill) {
+        progressFill.classList.add('is-done');
+        progressFill.style.width = '100%';
+      }
+      if (statusLabel) statusLabel.textContent = `Listo para descargar · ${pkg.fileName}`;
+      if (statusHint) statusHint.textContent = 'Pulsa el botón inferior para descargar directamente desde esta página.';
+      if (retryDownloadLabel) retryDownloadLabel.textContent = `Descargar ${pkg.fileName}`;
     }
   }
 
   function openDownloadModal(e) {
     if (!downloadModal) return;
     e.preventDefault();
-    showOsSelectStep();
+    const osKey = detectUserOS();
     downloadModal.classList.add('is-open');
     downloadModal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    renderTutorialAndCountdown(osKey, true);
   }
 
   function closeDownloadModal() {
     if (!downloadModal) return;
-    clearTimeout(progressTimer);
+    clearCountdown();
     downloadModal.classList.remove('is-open');
     downloadModal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
@@ -686,21 +672,25 @@
     btn.addEventListener('click', openDownloadModal);
   });
 
-  document.querySelectorAll('[data-select-os]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const osKey = btn.getAttribute('data-select-os');
-      showOsGuideStep(osKey, true);
-    });
-  });
-
   document.querySelectorAll('[data-guide-tab]').forEach((tab) => {
     tab.addEventListener('click', () => {
       const osKey = tab.getAttribute('data-guide-tab');
-      showOsGuideStep(osKey, false);
+      renderTutorialAndCountdown(osKey, true);
     });
   });
 
-  guideBackBtn?.addEventListener('click', showOsSelectStep);
+  retryDownloadBtn?.addEventListener('click', () => {
+    const pkg = osPackages[activeOsKey] || osPackages.android;
+    clearCountdown();
+    if (progressFill) {
+      progressFill.classList.add('is-done');
+      progressFill.style.width = '100%';
+    }
+    if (statusLabel) statusLabel.textContent = `Descargando ${pkg.fileName}…`;
+    if (statusHint) statusHint.textContent = 'Descarga iniciada directamente en tu navegador sin salir de esta página.';
+    triggerSamePageDownload(pkg.url);
+  });
+
   closeModalBtn?.addEventListener('click', closeDownloadModal);
   downloadModal?.addEventListener('click', (e) => {
     if (e.target === downloadModal) closeDownloadModal();
@@ -733,31 +723,31 @@
         osPackages.android.fileName = apk.name;
         osPackages.android.sizeText = sizeMb;
         osPackages.android.url = apk.browser_download_url;
-        if (osMeta.android) osMeta.android.textContent = `${apk.name} · ${sizeMb} · Android 11+`;
+        if (!win) {
+          osPackages.windows.fileName = apk.name;
+          osPackages.windows.sizeText = sizeMb;
+          osPackages.windows.url = apk.browser_download_url;
+        }
       }
       if (ipa) {
         const sizeMb = `${(ipa.size / (1024 * 1024)).toFixed(1)} MB`;
         osPackages.ios.fileName = ipa.name;
         osPackages.ios.sizeText = sizeMb;
         osPackages.ios.url = ipa.browser_download_url;
-        if (osMeta.ios) osMeta.ios.textContent = `${ipa.name} · ${sizeMb} · iOS 16+`;
       }
       if (win) {
         const sizeMb = `${(win.size / (1024 * 1024)).toFixed(1)} MB`;
         osPackages.windows.fileName = win.name;
         osPackages.windows.sizeText = sizeMb;
         osPackages.windows.url = win.browser_download_url;
-        osPackages.windows.directDownload = true;
-        osPackages.windows.retryText = 'Descargar instalador de nuevo';
-        if (osMeta.windows) osMeta.windows.textContent = `${win.name} · ${sizeMb} · Windows 10/11`;
       }
     })
     .catch(() => {
-      // Fallbacks point cleanly to v1.1 APK/IPA and GitHub Releases
+      // Fallbacks remain v1.1 APK/IPA
     });
 
-  // Ensure all release links point cleanly to official releases URL
-  document.querySelectorAll('[data-download-link]').forEach((a) => {
+  // Ensure release links in footer stay valid
+  document.querySelectorAll('[data-download-link]:not([data-open-download-modal])').forEach((a) => {
     a.setAttribute('href', RELEASES_URL);
   });
 })();

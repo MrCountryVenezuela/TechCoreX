@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
 </head>
 <body data-ui-style="liquid">
 
@@ -687,16 +687,16 @@
     </div>
   </footer>
 
-  <!-- OS Download Selector & Install Tutorial Modal -->
+  <!-- Direct Download & Browser Install Tutorial Modal -->
   <div id="download-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="download-modal-title" aria-hidden="true">
     <div class="modal-dialog">
       <div class="modal-header">
         <div>
           <p class="eyebrow" style="margin-bottom:6px">TechCore X · <span data-release-tag>v1.1</span></p>
-          <h2 id="download-modal-title" class="title-md" style="font-size:1.28rem">¿Qué sistema operativo estás usando?</h2>
-          <p id="download-modal-subtitle" style="font-size:13px;color:var(--text-muted);margin-top:4px">Elige tu plataforma para iniciar la descarga y ver la guía.</p>
+          <h2 id="download-modal-title" class="title-md" style="font-size:1.25rem">Cómo descargar e instalar</h2>
+          <p id="download-modal-subtitle" style="font-size:13px;color:var(--text-muted);margin-top:4px">Tu descarga comenzará automáticamente en 3 segundos desde esta misma página.</p>
         </div>
-        <button id="download-modal-close" type="button" class="modal-close" aria-label="Cerrar selector de descarga">
+        <button id="download-modal-close" type="button" class="modal-close" aria-label="Cerrar tutorial de descarga">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18" />
             <line x1="6" y1="6" x2="18" y2="18" />
@@ -704,124 +704,48 @@
         </button>
       </div>
 
-      <!-- Step 1: Select OS -->
-      <div id="modal-step-select" class="modal-step">
-        <div class="os-list">
-          <!-- Android -->
-          <button id="os-download-android" type="button" data-select-os="android" class="os-option" style="width:100%;text-align:left">
-            <div class="os-option-left">
-              <div class="icon-box" style="margin-bottom:0;flex-shrink:0">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="5" y="9" width="14" height="10" rx="2" />
-                  <path d="M8 9V7a4 4 0 0 1 8 0v2" />
-                  <line x1="9" y1="4" x2="7.5" y2="2" />
-                  <line x1="15" y1="4" x2="16.5" y2="2" />
-                  <circle cx="10" cy="6.8" r="0.6" fill="currentColor" />
-                  <circle cx="14" cy="6.8" r="0.6" fill="currentColor" />
-                </svg>
-              </div>
-              <div style="min-width:0">
-                <div class="title-md">Android <span class="os-badge-detected">Detectado</span></div>
-                <div id="os-meta-android" class="mono" style="font-size:11.5px;color:var(--text-muted)">TechCoreX.V1.1.apk · 6.4 MB · Android 11+</div>
-              </div>
-            </div>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--text-muted)" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-          </button>
+      <div class="modal-os-tabs" id="modal-guide-tabs" role="tablist" aria-label="Sistema operativo">
+        <button type="button" class="tab-chip" data-guide-tab="android" role="tab">Android (Chrome)</button>
+        <button type="button" class="tab-chip" data-guide-tab="ios" role="tab">iOS (Safari / Chrome)</button>
+        <button type="button" class="tab-chip" data-guide-tab="windows" role="tab">Windows (Chrome)</button>
+      </div>
 
-          <!-- iOS -->
-          <button id="os-download-ios" type="button" data-select-os="ios" class="os-option" style="width:100%;text-align:left">
-            <div class="os-option-left">
-              <div class="icon-box" style="margin-bottom:0;flex-shrink:0">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="6" y="2" width="12" height="20" rx="3" />
-                  <line x1="10" y1="5" x2="14" y2="5" />
-                  <line x1="11" y1="19" x2="13" y2="19" />
-                </svg>
-              </div>
-              <div style="min-width:0">
-                <div class="title-md">iOS <span class="os-badge-detected">Detectado</span></div>
-                <div id="os-meta-ios" class="mono" style="font-size:11.5px;color:var(--text-muted)">TechCoreX.V1.1.ipa · 2.1 MB · iOS 16+</div>
-              </div>
-            </div>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--text-muted)" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-          </button>
-
-          <!-- Windows 10 / 11 -->
-          <button id="os-download-windows" type="button" data-select-os="windows" class="os-option" style="width:100%;text-align:left">
-            <div class="os-option-left">
-              <div class="icon-box" style="margin-bottom:0;flex-shrink:0">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="3" width="8" height="8" rx="1" />
-                  <rect x="13" y="3" width="8" height="8" rx="1" />
-                  <rect x="3" y="13" width="8" height="8" rx="1" />
-                  <rect x="13" y="13" width="8" height="8" rx="1" />
-                </svg>
-              </div>
-              <div style="min-width:0">
-                <div class="title-md">Windows 10 / 11 <span class="os-badge-detected">Detectado</span></div>
-                <div id="os-meta-windows" class="mono" style="font-size:11.5px;color:var(--text-muted)">Guía de instalación y descarga oficial</div>
-              </div>
-            </div>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--text-muted)" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-          </button>
+      <div class="download-status-card">
+        <div class="download-status-head">
+          <span id="download-status-label">Iniciando descarga en 3s…</span>
+          <span id="download-status-file" class="mono" style="font-size:11px;color:var(--text-muted)">TechCoreX.V1.1.apk</span>
+        </div>
+        <div class="download-progress-track">
+          <div id="download-progress-fill" class="download-progress-fill"></div>
+        </div>
+        <div id="download-status-hint" style="font-size:12px;color:var(--text-muted)">
+          Descarga directa sin salir de esta página.
         </div>
       </div>
 
-      <!-- Step 2: Instant Downloading + OS Install Tutorial -->
-      <div id="modal-step-guide" class="modal-step hidden">
-        <div class="modal-os-tabs" id="modal-guide-tabs">
-          <button type="button" class="tab-chip" data-guide-tab="android">Android</button>
-          <button type="button" class="tab-chip" data-guide-tab="ios">iOS</button>
-          <button type="button" class="tab-chip" data-guide-tab="windows">Windows 10/11</button>
-        </div>
+      <div id="tutorial-steps-list" class="tutorial-steps"></div>
 
-        <div class="download-status-card">
-          <div class="download-status-head">
-            <span id="download-status-label">Iniciando descarga…</span>
-            <span id="download-status-file" class="mono" style="font-size:11px;color:var(--text-muted)"></span>
-          </div>
-          <div class="download-progress-track">
-            <div id="download-progress-fill" class="download-progress-fill"></div>
-          </div>
-          <div id="download-status-hint" style="font-size:12px;color:var(--text-muted)"></div>
-        </div>
-
-        <div id="tutorial-steps-list" class="tutorial-steps"></div>
-
-        <div class="modal-guide-actions">
-          <a id="guide-retry-download" href="https://github.com/MrCountryVenezuela/TechCoreX/releases/" target="_blank" rel="noopener noreferrer" class="btn-download">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-            <span id="guide-retry-label">Descargar de nuevo</span>
-          </a>
-          <button id="guide-back-btn" type="button" class="btn-secondary">← Cambiar sistema</button>
-        </div>
+      <div class="modal-guide-actions">
+        <button id="guide-retry-download" type="button" class="btn-download" style="width:100%">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span id="guide-retry-label">Descargar ahora</span>
+        </button>
       </div>
 
       <div class="modal-footer">
-        <span>Descarga directa oficial</span>
-        <a href="https://github.com/MrCountryVenezuela/TechCoreX/releases/" target="_blank" rel="noopener noreferrer">
-          Ver todos los Releases ↗
-        </a>
+        <span>Descarga directa en esta página</span>
+        <span class="mono" style="font-size:11px">Sin anuncios · 0% rastreo</span>
       </div>
     </div>
   </div>
 
-  <script src="/app.js" defer></script>
+  <!-- Hidden iframe to trigger direct file download without leaving the page -->
+  <iframe id="direct-download-frame" title="Descarga directa" style="display:none;width:0;height:0;border:0" aria-hidden="true"></iframe>
+
+  <script src="/app.js?v=3" defer></script>
 </body>
 </html>
