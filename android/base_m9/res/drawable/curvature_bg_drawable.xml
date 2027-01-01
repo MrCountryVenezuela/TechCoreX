@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/shortcut_item_background" />
+    <corners android:radius="@dimen/magic_corner_radius_popwindow" />
+    <hnRoundType>1</hnRoundType>
+</shape>

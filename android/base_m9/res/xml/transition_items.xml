@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<transitions
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <item launcher:icon="@drawable/default_effect_button" launcher:title="@string/default_effect" launcher:type="TRANS_TYPE_NORMAL" />
+    <item launcher:icon="@drawable/perspective_effect_button" launcher:title="@string/perspective_effect" launcher:type="TRANS_TYPE_DEPTH" />
+    <item launcher:icon="@drawable/squeeze_effect_button" launcher:title="@string/squeeze_effect" launcher:type="TRANS_TYPE_PUSH" />
+    <item launcher:icon="@drawable/box_effect_button" launcher:title="@string/box_effect" launcher:type="TRANS_TYPE_BOX" />
+    <item launcher:icon="@drawable/flipover_effect_button" launcher:title="@string/flipOver_effect" launcher:type="TRANS_TYPE_FLIPOVER" />
+    <item launcher:icon="@drawable/rotation_effect_button" launcher:title="@string/rotation_effect" launcher:type="TRANS_TYPE_ROTATION" />
+    <item launcher:icon="@drawable/page_effect_button" launcher:title="@string/page_effect" launcher:type="TRANS_TYPE_PAGE" />
+    <item launcher:icon="@drawable/windwill_effect_button" launcher:title="@string/windwill_effect" launcher:type="TRANS_TYPE_WINDMILL" />
+</transitions>

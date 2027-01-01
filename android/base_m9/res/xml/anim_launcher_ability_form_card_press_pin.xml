@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="abilityFormCard">
+            <animator name="pressNail">
+                <parameter name="duration" val="250" />
+                <parameter name="stiffness" val="228" />
+                <parameter name="damping" val="30" />
+                <parameter name="momentCoeffi" val="500" />
+                <parameter name="maxDegreeSizeXS" val="6" />
+                <parameter name="maxDegreeSizeS" val="4.5" />
+                <parameter name="maxDegreeSizeM" val="1.5" />
+                <parameter name="maxDegreeSizeL" val="1" />
+            </animator>
+        </target>
+    </level>
+</scene>

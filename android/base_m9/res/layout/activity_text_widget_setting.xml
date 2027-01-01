@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.uikit.phone.hwbottomsheet.widget.HwBottomSheet android:gravity="bottom" android:id="@id/bottomSheet_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:hwDragContentView="@id/content_layout" app:hwDragView="@id/content_dragView" app:hwEnableAnchor="false" app:hwEnableColumn="true" app:hwEnableKeyboardListen="false" app:hwEnableMinibar="false" app:hwEnableSafeBottom="false" app:hwEnableSafeHorizontal="false" app:hwInitialState="expanded" app:hwScrollableView="@id/scroll_view" app:hwUseHiddenToolbar="true" app:hwUsedInLauncher="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fragment_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:orientation="vertical" android:id="@id/content_dragView" android:focusable="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/content_bg_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include layout="@layout/text_widget_setting_layout" />
+    </FrameLayout>
+</com.hihonor.uikit.phone.hwbottomsheet.widget.HwBottomSheet>

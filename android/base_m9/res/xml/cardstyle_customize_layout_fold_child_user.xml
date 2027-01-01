@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cards>
+    <item>
+        <componentName size="2"> com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.honorimmersion.HonorImmersionProvider </componentName>
+        <componentName size="1"> com.hihonor.contacts/com.android.contacts.cardwidget.SmallCardWidgetProvider </componentName>
+    </item>
+    <item>
+        <componentName size="1"> com.hihonor.calendar/com.hihonor.calendar.widget.event.small.SmallEventWidgetProvider </componentName>
+        <componentName size="1"> com.hihonor.photos/com.hihonor.gallery.app.widgetWonderful.card.CardProviderS </componentName>
+        <componentName size="1"> com.hihonor.deskclock/com.android.deskclock.card.SmallCardAppWidgetProvider </componentName>
+    </item>
+    <item>
+        <componentName size="2"> com.hihonor.android.totemweather/com.hihonor.android.totemweather.card.medium.MediumCardWeatherProvider </componentName>
+        <componentName size="1"> com.hihonor.notepad/com.example.android.notepad.widget.NoteSmallCardProvider </componentName>
+    </item>
+    <item>
+        <componentName size="1"> com.hihonor.tips/com.hihonor.tips.detail.provider.SmallTipsAppWidgetProvider </componentName>
+        <componentName size="1"> com.hihonor.filemanager/com.hihonor.honorcloud.view.widget.card.FileManagerCardProvider </componentName>
+    </item>
+</cards>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_home_mode">Редаг. гол. стор.</string>
+    <string name="home_wallpaper">Фон. мал-к гол. екр.</string>
+    <string name="lock_screen_wallpaper">Мал-к екрана блок.</string>
+</resources>

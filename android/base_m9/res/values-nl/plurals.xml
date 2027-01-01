@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d app gevonden</item>
+        <item quantity="other">%1$d apps gevonden</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d toepassing toegevoegd aan %2$s.</item>
+        <item quantity="other">%1$d applicaties toegevoegd aan %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d app wordt versleept</item>
+        <item quantity="other">%d apps worden versleept</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d app op startscherm geplaatst</item>
+        <item quantity="other">%d apps op startscherm geplaatst</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s geplaatst op startscherm %2$d in %3$s, %4$s</item>
+        <item quantity="other">%1$s geplaatst op startscherm %2$d in %3$s, %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d melding</item>
+        <item quantity="other">%1$d meldingen</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d melding</item>
+        <item quantity="other">%1$s, %2$s, %3$d meldingen</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Kolom %d</item>
+        <item quantity="other">Kolom %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Rij %d</item>
+        <item quantity="other">Rij %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Sleep %1$s naar positie %2$d in het dock.</item>
+        <item quantity="other">Sleep %1$s naar positie %2$d in het dock.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d melding</item>
+        <item quantity="other">%1$s, %2$d meldingen</item>
+    </plurals>
+</resources>

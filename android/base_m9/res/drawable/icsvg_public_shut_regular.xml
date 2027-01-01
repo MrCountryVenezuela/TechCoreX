@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:height="@dimen/svg_regular_size" android:width="@dimen/svg_regular_size" android:viewportWidth="96.0" android:viewportHeight="96.0" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="firstLayer">
+        <path android:name="firstPath" android:fillColor="@color/ic_layer_01" android:pathData="m30,13.2 l1.9,3.8c0.2,0.4 0.1,1 -0.3,1.3l-0.1,0.1c-10.7,5.8 -17.5,17.1 -17.5,29.6 0,18.8 15.2,34 34,34s34,-15.2 34,-34c0,-12.4 -6.6,-23.5 -17.1,-29.5l-0.4,-0.2c-0.5,-0.3 -0.6,-0.8 -0.4,-1.3l1.8,-3.4c0.3,-0.6 1,-0.8 1.6,-0.5 12.5,6.9 20.5,20.2 20.5,34.9 0,22.1 -17.9,40 -40,40s-40,-17.9 -40,-40c0,-14.7 8,-27.9 20.5,-34.9l0.4,-0.2c0.4,-0.3 0.9,-0.1 1.1,0.3zM49.5,8c0.8,0 1.5,0.7 1.5,1.5v37c0,0.8 -0.7,1.5 -1.5,1.5h-3c-0.8,0 -1.5,-0.7 -1.5,-1.5v-37c0,-0.8 0.7,-1.5 1.5,-1.5z" />
+    </group>
+</drawable>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="56.0dp" android:width="56.0dp" />
+    <solid android:color="@color/magic_grayblue_100_translucent" />
+    <corners android:radius="@dimen/custom_fastscroll_lable_new_radius" />
+</shape>

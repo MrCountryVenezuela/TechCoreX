@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/magic_card_bg_2" />
+    <corners android:radius="?androidhnext:defaultCornerRadiusL" />
+    <size android:height="@dimen/outside_app_recommend_height" android:width="@dimen/outside_app_recommend_width" />
+</shape>

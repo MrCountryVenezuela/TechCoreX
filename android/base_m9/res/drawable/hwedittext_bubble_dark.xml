@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/magicui_hovered_dark" />
+    <item>
+        <selector>
+            <item android:state_pressed="true" android:drawable="@drawable/hwedittext_default_bubble_press_magic_dark" />
+            <item android:state_focused="true" android:state_window_focused="true" android:drawable="@drawable/hwedittext_default_bubble_magic_dark" />
+            <item android:state_enabled="false" android:drawable="@drawable/hwedittext_default_bubble_magic_dark" />
+            <item android:drawable="@drawable/hwedittext_default_bubble_magic_dark" />
+        </selector>
+    </item>
+</layer-list>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="@dimen/hnseekbar_bg_height_activate" />
+            <corners android:radius="@dimen/hnseekbar_bg_height_activate" />
+            <solid android:color="@color/color_common_white" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="@dimen/hnseekbar_bg_height_activate" />
+            <corners android:radius="@dimen/hnseekbar_bg_height_activate" />
+            <gradient android:angle="0.0" android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="@dimen/hnseekbar_bg_height_activate" />
+            <corners android:radius="@dimen/hnseekbar_bg_height_activate" />
+            <stroke android:width="1.0dp" android:color="@color/alpha_black10" />
+        </shape>
+    </item>
+</layer-list>

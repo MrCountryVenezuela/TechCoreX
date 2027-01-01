@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.BubbleTextView android:layout_gravity="center|top" android:id="@id/folderaddedapp" android:paddingTop="@dimen/folderadd_item_paddingTop" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/folderadd_item_height" style="@style/WorkspaceIcon.FolderAddDailog"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto" />

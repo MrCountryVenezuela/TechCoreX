@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.manualstack.view.ManualStackGroup android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/manual_stack_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.android.launcher.manualstack.view.ManualStack android:id="@id/manual_stack_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <com.hihonor.uikit.hnmanualstackview.widget.HnStackViewIndicator android:id="@id/manual_stack_indicator" android:visibility="gone" android:layout_width="@dimen/manual_stack_indicator_width" android:layout_height="match_parent" android:layout_alignParentEnd="true" />
+    <com.hihonor.uikit.hnmanualstackview.widget.HnStackViewMoveAnimationIndicator android:id="@id/manual_stack_move_indicator" android:visibility="gone" android:layout_width="@dimen/manual_stack_indicator_width" android:layout_height="match_parent" android:layout_alignParentEnd="true" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body3" android:textColor="?android:textColorPrimary" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/manual_stack_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/manual_stack_container" android:layout_alignParentBottom="true" />
+</com.hihonor.android.launcher.manualstack.view.ManualStackGroup>

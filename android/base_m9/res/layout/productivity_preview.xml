@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.productivity.preview.ProductivityPreview android:orientation="vertical" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/productivity_main_preview" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="end|center" android:id="@id/preview_button_pre_area" android:clipChildren="false" android:clipToPadding="false" android:layout_width="32.0dp" android:layout_height="match_parent" android:paddingEnd="2.0dp">
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/preview_button_pre" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+        </LinearLayout>
+        <com.hihonor.android.launcher.productivity.preview.ProductivityHorizontalScrollView android:id="@id/productivity_scroll_preview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/productivity_preview" android:paddingTop="24.0dp" android:paddingBottom="16.0dp" android:focusable="true" android:focusableInTouchMode="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.hihonor.android.launcher.productivity.preview.ProductivityHorizontalScrollView>
+        <LinearLayout android:gravity="start|center" android:id="@id/preview_button_next_area" android:clipChildren="false" android:clipToPadding="false" android:layout_width="32.0dp" android:layout_height="match_parent" android:paddingStart="2.0dp">
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/preview_button_next" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</com.hihonor.android.launcher.productivity.preview.ProductivityPreview>

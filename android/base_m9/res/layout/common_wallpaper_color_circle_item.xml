@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:id="@id/wallpaper_picker_color_item_root" android:layout_width="@dimen/dimens_44dp" android:layout_height="@dimen/dimens_44dp">
+        <View android:layout_gravity="center" android:background="@drawable/bg_desktop_wallpaper_fixed_single_color_item_white_bg" android:layout_width="@dimen/dimens_36dp" android:layout_height="@dimen/dimens_36dp" />
+        <View android:layout_gravity="center" android:id="@id/wallpaper_picker_color_item" android:background="@drawable/bg_desktop_wallpaper_fixed_single_color_item_inner" android:layout_width="@dimen/dimens_36dp" android:layout_height="@dimen/dimens_36dp" />
+        <View android:layout_gravity="center" android:background="@drawable/bg_wallpaper_fill_color_item_mask_stroke" android:layout_width="@dimen/dimens_36dp" android:layout_height="@dimen/dimens_36dp" />
+        <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/wallpaper_imageview_item_smart_color_water_droplet" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_water_droplet" />
+    </FrameLayout>
+</FrameLayout>

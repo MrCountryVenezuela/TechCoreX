@@ -1,0 +1,14 @@
+.class public final synthetic Lcom/android/launcher3/taskbar/TaskbarDragController$6$$ExternalSyntheticApiModelOutline3;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+
+# direct methods
+.method public static bridge synthetic m(Landroid/window/SurfaceSyncGroup;)V
+    .locals 0
+
+    .line 0
+    invoke-virtual {p0}, Landroid/window/SurfaceSyncGroup;->markSyncReady()V
+
+    return-void
+.end method

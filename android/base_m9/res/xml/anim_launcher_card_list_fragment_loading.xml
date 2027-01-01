@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="cardListFragment">
+            <animator name="loading">
+                <parameter name="duration" val="200" />
+                <parameter name="fromAlpha" val="0" />
+                <parameter name="toAlpha" val="1" />
+                <parameter name="delay" val="120" />
+                <parameter name="interpolator" val="0x2080004" />
+            </animator>
+        </target>
+    </level>
+</scene>

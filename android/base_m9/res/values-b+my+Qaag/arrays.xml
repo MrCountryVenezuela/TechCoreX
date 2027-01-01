@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>တနဂၤေႏြေန႔</item>
+        <item>တနလၤာေန႔</item>
+        <item>အဂၤါေန႔</item>
+        <item>ဗုဒၶဟူးေန႔</item>
+        <item>ၾကာသပေတးေန႔</item>
+        <item>ေသာၾကာေန႔</item>
+        <item>စေနေန႔</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>မူလမ်က္ႏွာျပင္ေနာက္ခံပံုအျဖစ္သံုးမည္</item>
+        <item>အျခားေနာက္ခံပံုမ်ားကို သံုးမည္</item>
+    </string-array>
+</resources>

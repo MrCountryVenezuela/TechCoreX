@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_popup_layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/bubble_arrow" android:background="@drawable/right_second_bubble_arrow_dark" android:layout_width="16.0dp" android:layout_height="8.0dp" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody2" android:textColor="?android:colorForegroundInverse" android:gravity="center" android:id="@id/bubble_tips_text" android:background="@drawable/right_second_bubble_tips_light" android:paddingTop="?androidhnext:elementsMarginVerticalM" android:paddingBottom="?androidhnext:elementsMarginVerticalM" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/long_click_card_bubble_tips" android:fontFamily="?androidhnext:textFontFamilyRegular" android:paddingStart="?androidhnext:elementsMarginVerticalL" android:paddingEnd="?androidhnext:elementsMarginVerticalL" />
+</LinearLayout>

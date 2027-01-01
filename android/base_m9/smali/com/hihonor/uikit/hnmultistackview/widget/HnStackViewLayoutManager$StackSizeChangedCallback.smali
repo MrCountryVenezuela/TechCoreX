@@ -1,0 +1,28 @@
+.class public interface abstract Lcom/hihonor/uikit/hnmultistackview/widget/HnStackViewLayoutManager$StackSizeChangedCallback;
+.super Ljava/lang/Object;
+.source "HnStackViewLayoutManager.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/hihonor/uikit/hnmultistackview/widget/HnStackViewLayoutManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "StackSizeChangedCallback"
+.end annotation
+
+
+# virtual methods
+.method public abstract onAnimationEnd(I)V
+.end method
+
+.method public abstract onAnimationStart(I)V
+.end method
+
+.method public abstract onInsert()V
+.end method
+
+.method public abstract onRemoved()V
+.end method

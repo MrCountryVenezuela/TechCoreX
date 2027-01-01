@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="alphaindexer_listview_bottom_gap">0.0dp</dimen>
+</resources>

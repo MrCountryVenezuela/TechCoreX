@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hnswitch_bg_alpha">0.3</dimen>
+    <dimen name="hnswitch_bg_alpha_off">0.3</dimen>
+    <dimen name="hnswitch_thumb_alpha">0.3</dimen>
+    <dimen name="magic_divider_alpha">0.1</dimen>
+    <dimen name="magic_highlight_bg_alpha">0.38</dimen>
+    <dimen name="magic_listcard_highlight_bg_alpha">0.2</dimen>
+    <dimen name="magic_normal_bg_alpha">0.2</dimen>
+    <dimen name="magic_primary_content_alpha">0.86</dimen>
+    <dimen name="magic_quaternary_content_alpha">0.3</dimen>
+    <dimen name="magic_tips_bg_alpha">0.2</dimen>
+</resources>

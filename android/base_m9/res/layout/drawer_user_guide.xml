@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.drawer.DrawerUserGuideFlipper android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_gravity="center|bottom" android:id="@id/guide_flipper_view" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/search_and_navigation_view" />
+    <com.hihonor.android.launcher.drawer.UserGuideArrowView android:layout_gravity="center|bottom" android:id="@id/ugav_user_guide_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/user_guide_arrow_gap" />
+    <com.hihonor.android.launcher.drawer.UserGuideArrowView android:layout_gravity="center|bottom" android:id="@id/ugav2_user_guide_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/user_guide_arrow_gap" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody3" android:textColor="@color/magic_text_primary_inverse" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_user_guide_tips" android:tag="UserGuideTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/user_guide_arrow_gap" android:text="@string/all_apps_swipe_up_tips" android:alpha="?android:primaryContentAlpha" />
+</com.hihonor.android.launcher.drawer.DrawerUserGuideFlipper>

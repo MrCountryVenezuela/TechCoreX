@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <color name="actionbar_icon">#ff039BE5</color>
+    <color name="actionbar_icon_pressed">#FF0277BD</color>
+
+    <color name="sub_tab_title_selected_pressed_magic">#ffffff</color>
+    <color name="sub_tab_entity_magic">#039BE5</color>
+    <color name="sub_tab_border_magic">#039BE5</color>
+    <color name="sub_tab_title_normal_magic">#000000</color>
+
+    <color name="accent_magic">#039BE5</color>
+    <color name="accent_magic_dark">#ffffff</color>
+    <color name="accent_magic_pressed">#0277BD</color>
+
+    <color name="accent_on_disable_magic">#4D039BE5</color>
+    <color name="accent_on_disable_dark_magic">#4D039BE5</color>
+    <color name="accent_magic_text_hightlight">#039BE5</color>
+    <color name="accent_on_dark_magic">#039BE5</color>
+
+    <color name="switch_on_disable_dark_magic">#4D039BE5</color>
+
+    <color name="searchview_cursor_color_magic">#039BE5</color>
+    <color name="searchview_cursor_color_magic_dark">#039BE5</color>
+    <color name="magic_accent">#5965E1</color>
+</resources>
+

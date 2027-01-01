@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.outsidelauncher.OutsideWorkspaceCellLayout android:id="@id/outside_workspace_screen" android:layout_width="312.0dp" android:layout_height="342.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/badge_layout" android:visibility="gone" android:layout_width="@dimen/badge_layout_dimen" android:layout_height="@dimen/badge_layout_dimen" android:layoutDirection="ltr">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/img_card_remove" android:visibility="gone" android:layout_width="@dimen/badge_dimen" android:layout_height="@dimen/badge_dimen" android:src="@drawable/ic_outside_app_remove" android:layout_centerInParent="true" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/img_card_add" android:visibility="gone" android:layout_width="@dimen/badge_dimen" android:layout_height="@dimen/badge_dimen" android:src="@drawable/ic_outside_app_add" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</com.hihonor.android.launcher.outsidelauncher.OutsideWorkspaceCellLayout>

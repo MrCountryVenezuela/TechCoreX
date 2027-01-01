@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Jumapili</item>
+        <item>Jumatatu</item>
+        <item>Jumanne</item>
+        <item>Jumatano</item>
+        <item>Alhamisi</item>
+        <item>Ijumaa</item>
+        <item>Jumamosi</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Tumia pazia ya skrini ya mwanzo</item>
+        <item>Tumia pazia zingine</item>
+    </string-array>
+</resources>

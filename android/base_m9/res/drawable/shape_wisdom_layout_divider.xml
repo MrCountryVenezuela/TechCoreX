@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/wisdom_layout_divider_radius" />
+    <solid android:color="@color/magic_color_divider_horizontal" />
+</shape>

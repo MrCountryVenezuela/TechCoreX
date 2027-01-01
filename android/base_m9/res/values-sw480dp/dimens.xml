@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="add_app_grid_padding">20.0dp</dimen>
+    <dimen name="alphaindexer_marginBottom">100.0dp</dimen>
+    <dimen name="alphaindexer_marginTop">68.0dp</dimen>
+    <dimen name="button_bar_width_left_padding">@androidhnext:dimen/padding_l</dimen>
+    <dimen name="button_bar_width_right_padding">@androidhnext:dimen/padding_l</dimen>
+    <dimen name="celllayout_vertical_padding_bottom">12.0dp</dimen>
+    <dimen name="clock_dynamic_icon_size">12.0dp</dimen>
+    <dimen name="delete_zone_height">32.0dp</dimen>
+    <dimen name="folderadd_item_height">245.0px</dimen>
+    <dimen name="hotseat_cell_width">100.0dp</dimen>
+    <dimen name="transitions_cellWidth">118.29999dp</dimen>
+</resources>

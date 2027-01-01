@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<favorites
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <favorite launcher:className="com.hihonor.mmitest.MMITestManuNormal" launcher:icontype="0" launcher:packageName="com.hihonor.mmitest" launcher:screen="1" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="2" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.android.projectmenu.ProjectMenuActivity" launcher:icontype="0" launcher:packageName="com.hihonor.android.projectmenu" launcher:screen="1" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="3" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.android.projectmenu.entry.SoftwareUpgradeEntry" launcher:icontype="0" launcher:packageName="com.hihonor.android.projectmenu" launcher:screen="1" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="1" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestAutoSimple" launcher:icontype="0" launcher:packageName="com.hihonor.mmitest" launcher:screen="1" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="0" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestAudioSimple" launcher:icontype="0" launcher:packageName="com.hihonor.mmitest" launcher:screen="1" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="1" launcher:y="3" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestFactoryExtend" launcher:icontype="0" launcher:packageName="com.hihonor.mmitest" launcher:screen="2" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="1" launcher:y="3" />
+    <favorite launcher:className="com.hihonor.runningtestii.RunningTestII" launcher:icontype="0" launcher:packageName="com.hihonor.runningtestii" launcher:screen="2" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="1" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.android.launcher.drawer.DrawerActivity" launcher:container="-101" launcher:iconPackage="com.hihonor.android.launcher" launcher:iconResource="com.hihonor.android.launcher:drawable/ic_allapps" launcher:icontype="0" launcher:packageName="com.hihonor.android.launcher" launcher:screen="2" launcher:shortcut="true" launcher:translatetitle="1" launcher:x="2" launcher:y="0" />
+</favorites>

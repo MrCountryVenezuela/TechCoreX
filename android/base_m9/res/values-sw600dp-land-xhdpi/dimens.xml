@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="apps_customize_pageLayoutPaddingLeft">29.0dp</dimen>
+    <dimen name="apps_customize_pageLayoutPaddingRight">29.0dp</dimen>
+    <dimen name="button_bar_width_left_padding">52.0dp</dimen>
+    <dimen name="button_bar_width_right_padding">52.0dp</dimen>
+    <dimen name="celllayout_horizon_padding">52.0dp</dimen>
+    <dimen name="delete_zone_height">52.0dp</dimen>
+    <dimen name="floating_icons_panel_height">110.0dp</dimen>
+    <dimen name="folderadd_item_height">108.0dp</dimen>
+    <dimen name="hotseat_cell_height">104.0dp</dimen>
+    <dimen name="hotseat_cell_width">145.0dp</dimen>
+    <dimen name="overview_panel_buttonSpacing">45.0dp</dimen>
+    <dimen name="overview_panel_height">102.0dp</dimen>
+    <dimen name="overview_panel_padding">70.0dp</dimen>
+    <dimen name="small_wallpaper_height">188.0dp</dimen>
+    <dimen name="small_wallpaper_width">332.0dp</dimen>
+    <dimen name="sping_loaded_translate_y">66.0dp</dimen>
+    <dimen name="transitions_buttonSpacing">132.0dp</dimen>
+</resources>

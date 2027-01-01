@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>ਐਤਵਾਰ</item>
+        <item>ਸੋਮਵਾਰ</item>
+        <item>ਮੰਗਲਵਾਰ</item>
+        <item>ਬੁੱਧਵਾਰ</item>
+        <item>ਵੀਰਵਾਰ</item>
+        <item>ਸ਼ੁੱਕਰਵਾਰ</item>
+        <item>ਸ਼ਨਿੱਚਰਵਾਰ</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>ਘਰ ਸਕਰੀਨ ਵਾਲਪੇਪਰ ਦੀ ਵਰਤੋਂ ਕਰੋ</item>
+        <item>ਦੂਜੇ ਵਾਲਪੇਪਰਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ</item>
+    </string-array>
+</resources>

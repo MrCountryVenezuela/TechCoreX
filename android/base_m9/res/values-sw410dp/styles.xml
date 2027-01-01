@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="default_screen_home_style">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@androidhnext:dimen/margin_s</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+</resources>

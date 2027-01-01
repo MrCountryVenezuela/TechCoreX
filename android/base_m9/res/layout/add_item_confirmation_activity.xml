@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.widget.ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:theme="@style/WidgetContainerTheme" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.hihonor.android.launcher.widget.WidgetCell android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/widget_cell" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <include layout="@layout/widget_cell_content" />
+            </com.hihonor.android.launcher.widget.WidgetCell>
+        </FrameLayout>
+    </com.hihonor.android.widget.ScrollView>
+</LinearLayout>

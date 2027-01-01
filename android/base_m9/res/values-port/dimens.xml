@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="apps_customize_pageLayoutPaddingTop">5.0dp</dimen>
+    <dimen name="bar_height">43.0dp</dimen>
+    <dimen name="bar_height_inset">37.0dp</dimen>
+    <dimen name="max_hotseat_distance_folder_creation_factor">0.30000007px</dimen>
+    <dimen name="workspace_bottom_padding">0.0dp</dimen>
+    <dimen name="workspace_left_padding">0.0dp</dimen>
+    <dimen name="workspace_page_spacing">-1.0dp</dimen>
+    <dimen name="workspace_right_padding">0.0dp</dimen>
+    <dimen name="workspace_top_padding">6.0dp</dimen>
+</resources>

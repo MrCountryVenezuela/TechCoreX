@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.drawer.AllAppsContainerView android:orientation="vertical" android:id="@id/apps_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <include android:layout_gravity="center" android:id="@id/all_apps_container" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/all_apps_container" />
+    </FrameLayout>
+</com.hihonor.android.launcher.drawer.AllAppsContainerView>

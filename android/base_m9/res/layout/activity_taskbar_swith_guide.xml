@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/magic_color_bg_cardview" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:id="@id/toolbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.android.widget.HwToolbar android:id="@id/hw_toolbar" android:background="@color/magic_color_bg_cardview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <com.hihonor.uikit.hwscrollview.widget.HwScrollView android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/motion_scenes_ll" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/view_pager_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.hihonor.android.launcher.extension.hntaskbar.switchguide.CustomViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <com.hihonor.uikit.hwdotspageindicator.widget.HwDotsPageIndicator android:id="@id/dots_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_middle" app:hwIsAutoPlay="false" app:hwIsShowAsDot="true" app:hwSelectedDotColor="@color/lottie_switch_blue" app:hwUnselectedDotColor="@color/lottie_switch_grey" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/linearLayout" android:background="@drawable/bg_cardview_border" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_large" android:baselineAligned="false" android:layout_marginStart="@dimen/magic_dimens_element_horizontal_middle_2" android:layout_marginEnd="@dimen/magic_dimens_element_horizontal_middle_2">
+                <include layout="@layout/hwlistpattern_singleline_with_right_switch" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_warn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/magic_dimens_max_end" android:layout_marginEnd="@dimen/magic_dimens_max_start">
+                <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body2" android:textColor="@color/magic_color_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_middle" android:text="@string/taskbar_dock_switch_fold_state_warn" android:fontFamily="@string/magic_text_font_family_regular" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.hihonor.uikit.hwscrollview.widget.HwScrollView>
+</LinearLayout>

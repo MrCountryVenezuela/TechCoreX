@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/custom_transparent_seekbar_height" />
+    <corners android:topLeftRadius="@dimen/custom_transparent_seekbar_corner_radius" android:bottomLeftRadius="@dimen/custom_transparent_seekbar_corner_radius" />
+    <solid android:color="@color/magic_accent" />
+</shape>

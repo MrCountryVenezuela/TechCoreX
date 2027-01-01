@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d aplikazio aurkitu da</item>
+        <item quantity="other">%1$d aplikazio aurkitu dira</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d aplikazio gehitu da %2$s-(e)n.</item>
+        <item quantity="other">%1$d aplikazio gehitu dira %2$s-(e)n.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d aplikazio arrastatzen</item>
+        <item quantity="other">%d aplikazio arrastatzen</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d aplikazio jarri da hasierako pantailan</item>
+        <item quantity="other">%d aplikazio jarri dira hasierako pantailan</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s %2$d hasierako pantailan jarri da, %3$s %4$s</item>
+        <item quantity="other">%1$s %2$d hasierako pantailan jarri da, %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplikazio</item>
+        <item quantity="other">%1$d aplikazio</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d jakinarazpen</item>
+        <item quantity="other">%1$d jakinarazpen</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d jakinarazpen</item>
+        <item quantity="other">%1$s, %2$s, %3$d jakinarazpen</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">%d zutabea</item>
+        <item quantity="other">%d zutabea</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">%d errenkada</item>
+        <item quantity="other">%d errenkada</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Arrastatu %1$s behealdeko %2$d. posiziora.</item>
+        <item quantity="other">Arrastatu %1$s behealdeko %2$d. posiziora.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d jakinarazpen berri</item>
+        <item quantity="other">%d jakinarazpen berri</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d jakinarazpen</item>
+        <item quantity="other">%1$s, %2$d jakinarazpen</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/custom_dock_bg_dialog_item_radius" />
+    <stroke android:width="@dimen/custom_dock_bg_dialog_item_frame_width" android:color="@color/color_dock_bg_dialog_item_frame" />
+    <hnRoundType />
+</shape>

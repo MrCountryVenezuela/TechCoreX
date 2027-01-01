@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.widget.textwidget.WisdomTextWidgetView android:textColor="?android:textColorPrimaryInverse" android:ellipsize="end" android:id="@id/wisdom_text_widget_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:layout_centerInParent="true" android:lineSpacingMultiplier="1.05"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

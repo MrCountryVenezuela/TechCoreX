@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/deep_shortcut_item_background" android:focusable="true" android:layout_width="match_parent" android:layout_height="@dimen/bg_popup_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_action_icon_content" android:layout_width="@dimen/deep_shortcut_icon_size" android:layout_height="@dimen/deep_shortcut_icon_size" android:layout_centerVertical="true" android:layout_marginStart="@dimen/popup_padding_start" android:layout_marginEnd="@dimen/bg_popup_image_margin_end" android:layout_alignParentStart="true">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/action_icon" android:focusable="false" android:layout_width="@dimen/bg_popup_header_icon_size" android:layout_height="@dimen/bg_popup_header_icon_size" />
+    </LinearLayout>
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody1" android:textColor="@color/deep_shortcut_text_primary_color" android:ellipsize="end" android:gravity="start|center" android:id="@id/action_name" android:maxLines="2" android:layout_centerVertical="true" android:fontFamily="?androidhnext:textFontFamilyRegular" android:layout_marginEnd="?androidhnext:elementsMarginHorizontalL" android:layout_toEndOf="@id/ll_action_icon_content" style="@style/drop_action_item" />
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/action_extend_icon" android:focusable="false" android:layout_width="wrap_content" android:layout_height="@dimen/bg_popup_header_icon_size" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <View android:layout_gravity="bottom" android:id="@id/divider" android:background="@color/popup_list_divider_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/popup_item_divider_height" android:layout_marginEnd="@dimen/bg_popup_header_margin_end" android:layout_toEndOf="@id/ll_action_icon_content" />
+</RelativeLayout>

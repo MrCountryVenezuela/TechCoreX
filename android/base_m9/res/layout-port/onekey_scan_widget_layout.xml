@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/onekey_scan_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.launcher.widget.WidgetProgressView android:id="@id/widget_progressview" android:focusable="true" style="@style/WorkspaceIcon.Portrait" />
+    <com.hihonor.android.launcher.widget.WidgetProgressViewExtra android:layout_gravity="center" android:id="@id/widget_progressviewextra" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/widget_title_size" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/widget_name" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/widget_margin_top" android:maxWidth="80.0dp" android:text="@string/widget_clean_title" android:singleLine="true" android:layout_below="@id/widget_progressviewextra" android:layout_centerHorizontal="true" style="@style/onekeycleanwidget_text_style" />
+</RelativeLayout>

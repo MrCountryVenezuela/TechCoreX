@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.launcher.widget.WidgetCellPreview android:id="@id/widget_preview_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:layout_marginVertical="8.0dp">
+        <com.hihonor.android.launcher.widget.WidgetImageView android:id="@id/widget_preview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+    </com.hihonor.android.launcher.widget.WidgetCellPreview>
+    <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/widget_preview_label_vertical_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/widget_preview_label_horizontal_padding" android:paddingEnd="@dimen/widget_preview_label_horizontal_padding">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody1" android:textColor="@color/magic_color_text_primary" android:ellipsize="end" android:gravity="start" android:layout_gravity="center_horizontal" android:id="@id/widget_name" android:fadingEdge="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody2" android:textColor="@color/magic_color_text_secondary" android:layout_gravity="center_horizontal" android:id="@id/widget_dims" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.5" />
+    </LinearLayout>
+</merge>

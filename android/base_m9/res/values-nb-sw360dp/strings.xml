@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folder_top_apps">Mest populære apper</string>
+    <string name="home_wallpaper">Bakgrunn på startsiden</string>
+    <string name="lock_screen_wallpaper">Bakgrunn på låseskjermen</string>
+</resources>

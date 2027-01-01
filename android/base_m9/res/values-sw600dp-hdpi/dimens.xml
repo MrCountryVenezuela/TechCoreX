@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="folder_name_layout_marginLeft">30.0dp</dimen>
+    <dimen name="folder_name_layout_marginRight">30.0dp</dimen>
+    <dimen name="folder_qucik_navigation_height">16.0dp</dimen>
+    <dimen name="popup_window_text_size">14.0dp</dimen>
+    <dimen name="transitions_cellWidth">84.0dp</dimen>
+</resources>

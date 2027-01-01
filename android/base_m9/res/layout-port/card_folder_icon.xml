@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.cardstyle.cardfolder.CardFolderIcon android:orientation="horizontal" android:background="@drawable/focusable_view_bg" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/WorkspaceIcon.Portrait.Folder"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

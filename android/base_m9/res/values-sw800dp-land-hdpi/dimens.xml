@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="apps_customize_pageLayoutPaddingBottom">13.0dp</dimen>
+    <dimen name="celllayout_horizon_padding">68.0dp</dimen>
+    <dimen name="hotseat_cell_width">190.0dp</dimen>
+    <dimen name="overview_panel_height">102.0dp</dimen>
+    <dimen name="small_wallpaper_height">220.0dp</dimen>
+    <dimen name="small_wallpaper_width">352.0dp</dimen>
+    <dimen name="sping_loaded_translate_y">65.0dp</dimen>
+    <dimen name="transitions_buttonSpacing">200.0dp</dimen>
+</resources>

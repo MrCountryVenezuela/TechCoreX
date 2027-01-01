@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_home_mode">C.sửa m.hình chính</string>
+    <string name="home_style_simple">M.hình chính đơn giản</string>
+    <string name="home_wallpaper">H.nền m.hình chính</string>
+    <string name="lock_screen_wallpaper">H.nền m.hình khóa</string>
+</resources>

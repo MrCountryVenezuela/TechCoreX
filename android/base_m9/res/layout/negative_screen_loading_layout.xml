@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/loading_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwprogressbar.widget.HwProgressBar android:layout_gravity="center" android:id="@id/loading_icon" android:layout_width="@dimen/negative_layout_loading_icon_size" android:layout_height="@dimen/negative_layout_loading_icon_size" style="@style/CustomProgressBar" />
+</FrameLayout>

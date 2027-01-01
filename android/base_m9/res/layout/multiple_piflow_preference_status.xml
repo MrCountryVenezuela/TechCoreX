@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/preference_status_item_height" android:paddingStart="@dimen/wallpaper_setting_padding_start" android:paddingEnd="@dimen/wallpaper_setting_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody1" android:textColor="?android:textColorPrimary" android:ellipsize="end" android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/layout_description_length" android:singleLine="true" android:fontFamily="@string/magic_text_font_family_medium" android:layout_marginEnd="@dimen/layout_piflow_end" />
+    <LinearLayout android:gravity="center_vertical" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/layout_piflow_end">
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textColor="?android:textColorSecondary" android:ellipsize="end" android:id="@android:id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/layout_piflow_description_length" android:text="@string/hn_smart_assistant_content" android:maxLines="@integer/piflow_content_maxlines" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textColor="?android:textColorSecondary" android:gravity="end" android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="@integer/piflow_summary_maxlines" android:fontFamily="@string/magic_text_font_family_regular" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end|center" android:layout_gravity="end" android:orientation="vertical" android:id="@android:id/widget_frame" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:gravity="center" android:id="@id/hwlistpattern_arrow_widget" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

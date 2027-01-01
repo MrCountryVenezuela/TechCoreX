@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Nedelja</item>
+        <item>Ponedeljak</item>
+        <item>Utorak</item>
+        <item>Sreda</item>
+        <item>Četvrtak</item>
+        <item>Petak</item>
+        <item>Subota</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Koristite poz. početnog. ekr.</item>
+        <item>Koristite druge pozadine</item>
+    </string-array>
+</resources>

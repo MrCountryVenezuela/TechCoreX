@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="launcher_globalsearch">
+            <animator name="launcher_globalsearcht_param">
+                <parameter name="preload_search_distance" val="10" />
+                <parameter name="enter_search_distance" val="30" />
+                <parameter name="drag_layer_follow_distance" val="60" />
+                <parameter name="stiffness" val="300" />
+                <parameter name="damping" val="32" />
+                <parameter name="use_space_hierarchy_anim" val="false" />
+            </animator>
+        </target>
+    </level>
+</scene>

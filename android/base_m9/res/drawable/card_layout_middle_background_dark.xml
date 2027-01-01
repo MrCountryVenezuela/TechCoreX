@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/card_background" android:start="@dimen/magic_dimens_listcard_padding_start" android:end="@dimen/magic_dimens_listcard_padding_start">
+        <shape android:tint="@color/card_background_color_selector_dark" android:shape="rectangle" android:tintMode="src_over">
+            <solid android:color="@color/magic_listcard_bg_dark" />
+            <hnRoundType />
+            <hnUseGraphicsG2 />
+        </shape>
+    </item>
+    <item android:gravity="bottom" android:id="@id/card_divider" android:drawable="@drawable/magic_horizontal_divider_nopadding_dark" android:start="@dimen/magic_dimens_max_start" android:end="@dimen/magic_dimens_max_end" />
+</layer-list>

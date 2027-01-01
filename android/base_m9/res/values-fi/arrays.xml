@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Sunnuntai</item>
+        <item>Maanantai</item>
+        <item>Tiistai</item>
+        <item>Keskiviikko</item>
+        <item>Torstai</item>
+        <item>Perjantai</item>
+        <item>Lauantai</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Käytä aloitusnäytön taustakuvaa</item>
+        <item>Käytä muita taustakuvia</item>
+    </string-array>
+</resources>

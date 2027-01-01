@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="previewIconOne">
+            <animator name="translate">
+                <parameter name="duration" val="250" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="alpha">
+                <parameter name="duration" val="250" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="scale">
+                <parameter name="duration" val="250" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+        </target>
+        <target name="previewIconTwo">
+            <animator name="translate">
+                <parameter name="duration" val="250" />
+                <parameter name="startOffset" val="50" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="alpha">
+                <parameter name="duration" val="250" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="scale">
+                <parameter name="duration" val="250" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+        </target>
+        <target name="previewIconThree">
+            <animator name="translate">
+                <parameter name="duration" val="300" />
+                <parameter name="startOffset" val="100" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="alpha">
+                <parameter name="duration" val="300" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="scale">
+                <parameter name="duration" val="300" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+        </target>
+        <target name="previewIcon">
+            <animator name="animatorSet">
+                <parameter name="duration" val="500" />
+            </animator>
+        </target>
+    </level>
+</scene>

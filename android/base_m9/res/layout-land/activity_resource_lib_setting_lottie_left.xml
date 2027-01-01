@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurBasePattern android:id="@id/hn_blur_pattern" android:layout_width="match_parent" android:layout_height="match_parent" app:hnAvoidSplitBar="true" app:hnBlurEnabled="true" app:hnTopCornerRadius="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurTopContainer android:id="@id/hn_blur_top_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.android.widget.HwToolbar android:id="@id/blur_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurTopContainer>
+    <com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout android:orientation="horizontal" android:id="@id/hn_blur_content_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:id="@id/ll_left_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/magic_dimens_element_vertical_xxlarge" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_large" android:layout_weight="1.0">
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/resource_library_lottie" android:layout_width="wrap_content" android:layout_height="wrap_content" app:lottie_autoPlay="true" app:lottie_cacheComposition="false" app:lottie_loop="true" app:lottie_renderMode="hardware" app:lottie_repeatMode="restart" />
+        </LinearLayout>
+        <com.hihonor.android.widget.ListView android:id="@android:id/list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+    </com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout>
+    <com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurBottomContainer android:id="@id/hn_blur_bottom_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurBasePattern>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.powersavemode.PowerSaveBubbleTextView android:layout_gravity="center_horizontal" android:id="@id/power_save_bubble_textview" android:paddingTop="@dimen/power_save_add_app_padding_top" android:focusable="true" android:layout_width="@dimen/power_save_add_app_cell_width" android:layout_height="wrap_content" android:singleLine="true" android:drawablePadding="@dimen/power_save_add_bubble_drawable_padding" android:paddingStart="@dimen/simple_folder_icon_padding_left" android:paddingEnd="@dimen/simple_folder_icon_padding_left"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

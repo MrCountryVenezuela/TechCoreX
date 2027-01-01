@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="78.0dp" android:width="38.0dp" android:viewportWidth="38.0" android:viewportHeight="78.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$wisdom_layout_background_phone__0" android:pathData="M6.41,-0L31.59,0C33.819,-0 34.627,0.232 35.442,0.668C36.257,1.104 36.896,1.743 37.332,2.558C37.768,3.373 38,4.181 38,6.41L38,71.59C38,73.819 37.768,74.627 37.332,75.442C36.896,76.257 36.257,76.896 35.442,77.332C34.627,77.768 33.819,78 31.59,78L6.41,78C4.181,78 3.373,77.768 2.558,77.332C1.743,76.896 1.104,76.257 0.668,75.442C0.232,74.627 -0,73.819 0,71.59L0,6.41C-0,4.181 0.232,3.373 0.668,2.558C1.104,1.743 1.743,1.104 2.558,0.668C3.373,0.232 4.181,0 6.41,-0Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

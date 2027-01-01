@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/theme_preview_layout" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/custom_magic_cube_top_panel_height">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_subtitle1" android:textColor="@color/magic_primary_inverse" android:ellipsize="end" android:gravity="center" android:id="@id/main_top_panel_page" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/magiccube_theme" android:layout_centerInParent="true" android:fontFamily="@string/magic_text_font_family_medium" app:hwAutoSizeMinTextSize="@dimen/magic_text_size_subtitle3" app:hwAutoSizeStepGranularity="@dimen/custom_magic_cube_theme_recommend_title_size_granularity_sp" app:hwAutoSizeTextType="changeSizeFirst" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/custom_dimen_8dp" android:layout_toEndOf="@id/main_top_panel_page">
+            <com.hihonor.uikit.phone.hwbutton.widget.HwButton android:textSize="@dimen/custom_dimen_14dp" android:textColor="@color/hwbutton_selector_text_emphasize_magic_translucent" android:ellipsize="end" android:layout_gravity="end|center" android:id="@id/theme_top_panel_apply" android:background="@drawable/selector_main_top_apply_bg" android:layout_width="wrap_content" android:layout_height="@dimen/custom_magic_cube_top_panel_btn_height" android:text="@string/main_top_panel_done" android:maxLines="1" android:layout_marginStart="@dimen/custom_dimen_8dp" android:layout_marginEnd="@dimen/magic_dimens_max_end" app:hwAutoSizeMinTextSize="@dimen/custom_magic_cube_theme_recommend_title_small_size" app:hwAutoSizeStepGranularity="@dimen/custom_magic_cube_theme_recommend_title_size_granularity" app:hwButtonWaitIconColor="@color/magic_color_fg_inverse_disable_translucent" app:hwFocusedPathColor="@color/hwbutton_focused_path_color_translucent" />
+        </FrameLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.hihonor.uikit.hwrecyclerview.widget.HwRecyclerView android:orientation="horizontal" android:id="@id/theme_preview_list" android:layout_width="wrap_content" android:layout_height="match_parent" />
+    </LinearLayout>
+</LinearLayout>

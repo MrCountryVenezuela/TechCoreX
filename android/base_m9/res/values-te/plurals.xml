@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d అనువర్తనం కనుగొనబడింది</item>
+        <item quantity="other">%1$d అనువర్తనాలు కనుగొనబడ్డాయి</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d అప్లికేషన్ %2$sకి జోడించబడింది.</item>
+        <item quantity="other">%1$d అప్లికేషన్‌లు %2$sకి జోడించబడింది.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d అప్లికేషన్‌ను లాగుతోంది</item>
+        <item quantity="other">%d అప్లికేషన్‌లను లాగుతోంది</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d అప్లికేషన్, హోమ్ స్క్రీన్‌లో ఉంచబడింది</item>
+        <item quantity="other">%d అప్లికేషన్‌లు, హోమ్ స్క్రీన్‌లో ఉంచబడ్డాయి</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s, %2$d హోమ్ స్క్రీన్‌లో %3$s %4$s వద్ద ఉంచబడింది</item>
+        <item quantity="other">%1$s, %2$d హోమ్ స్క్రీన్‌లో %3$s %4$s వద్ద ఉంచబడింది</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d అప్లికేషన్</item>
+        <item quantity="other">%1$d అప్లికేషన్‌లు</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d నోటిఫికేషన్</item>
+        <item quantity="other">%1$d నోటిఫికేషన్‌లు</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d నోటిఫికేషన్</item>
+        <item quantity="other">%1$s, %2$s, %3$d నోటిఫికేషన్‌లు</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">నిలువు వరుస %d</item>
+        <item quantity="other">నిలువు వరుస %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">అడ్డు వరుస %d</item>
+        <item quantity="other">అడ్డు వరుస %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">%1$sను డాక్‌లోని %2$d స్థానానికి లాగండి.</item>
+        <item quantity="other">%1$sను డాక్‌లోని %2$d స్థానానికి లాగండి.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d కొత్త నోటిఫికేషన్</item>
+        <item quantity="other">%d కొత్త నోటిఫికేషన్‌లు</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d నోటిఫికేషన్</item>
+        <item quantity="other">%1$s, %2$d నోటిఫికేషన్‌లు</item>
+    </plurals>
+</resources>

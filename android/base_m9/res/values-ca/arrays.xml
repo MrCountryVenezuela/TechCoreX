@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Diumenge</item>
+        <item>Dilluns</item>
+        <item>Dimarts</item>
+        <item>Dimecres</item>
+        <item>Dijous</item>
+        <item>Divendres</item>
+        <item>Dissabte</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Utilitza empaperat de la pantalla inicial</item>
+        <item>Utilitza altres empaperats</item>
+    </string-array>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/wisdom_text_widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/padding_s"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.launcher.widget.textwidget.WisdomTextWidgetView android:textSize="@dimen/magic_text_size_headline5" android:textStyle="bold" android:ellipsize="end" android:id="@id/wisdom_text_widget_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerInParent="true" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.views.TaskView android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/recents_task_view_header" />
+    <com.android.quickstep.views.TaskThumbnailView android:id="@id/snapshot" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/recents_task_view_header_height" />
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/add_task" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_add_card" android:contentDescription="@string/add_apps" />
+</com.android.quickstep.views.TaskView>

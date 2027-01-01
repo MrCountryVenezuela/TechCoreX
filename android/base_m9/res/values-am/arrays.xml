@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>እሁድ</item>
+        <item>ሰኞ</item>
+        <item>ማክሰኞ</item>
+        <item>እሮብ</item>
+        <item>ሐሙስ</item>
+        <item>አርብ</item>
+        <item>ቅዳሜ</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>የመነሻ ገጽ ልጣፍ ተጠቀም</item>
+        <item>ሌላ ልጣፎች ተጠቀም</item>
+    </string-array>
+</resources>

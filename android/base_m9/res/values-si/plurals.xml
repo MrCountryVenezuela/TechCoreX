@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d යෙදුමක් සොයා ගැනිණ</item>
+        <item quantity="other">යෙදුම් %1$dක් සොයා ගැනිණ.</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d යෙදවුම %2$s වෙත එක් කරන්න.</item>
+        <item quantity="other">යෙදුම් %1$d ක් %2$s වෙත එක් කෙරිණි.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d යෙදුමක් ඇදගෙන යයි</item>
+        <item quantity="other">යෙදුම් %d ක් ඇදගෙන යයි</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d යෙදුමක් මුල් තිරය මත තබන ලදී</item>
+        <item quantity="other">යෙදුම් %d ක් මුල් තිරය මත තබන ලදී</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s මුල් තිරය %2$d %3$s %4$s හි තබන ලදී</item>
+        <item quantity="other">%1$s මුල් තිරය %2$d %3$s %4$s හි තබන ලදී</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d යෙදුමක්</item>
+        <item quantity="other">යෙදුම් %1$d ක්</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d දැනුම්දීමක්</item>
+        <item quantity="other">දැනුම්දීම් %1$d ක්</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d දැනුම්දීමක්</item>
+        <item quantity="other">%1$s, %2$s, දැනුම්දීම් %3$d ක්</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">%d වන තීරුව</item>
+        <item quantity="other">%d වන තීරුව</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">%d වන පේළිය</item>
+        <item quantity="other">%d වන පේළිය</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">%1$s තටාකයේ %2$d පිහිටීමට ඇදගෙන යන්න.</item>
+        <item quantity="other">%1$s තටාකයේ %2$d පිහිටීමට ඇදගෙන යන්න.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">නව දැනුම්දීම් %dක්</item>
+        <item quantity="other">නව දැනුම්දීම් %dක්</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, දැනුම්දීම් %2$d</item>
+        <item quantity="other">%1$s, දැනුම්දීම් %2$d</item>
+    </plurals>
+</resources>

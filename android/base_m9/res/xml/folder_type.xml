@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<foldertype
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <type name="com.***.android.vr.application.mode" title="folder_vronly_apps" value="vr_only" />
+</foldertype>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:paddingBottom="16.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.cardstyle.view.HnShadowLayoutImpl android:id="@id/item2_card_shadowlayout1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentStart="true">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/item2_card_imageview1" android:background="@color/preview_card_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" />
+    </com.hihonor.android.launcher.cardstyle.view.HnShadowLayoutImpl>
+    <com.hihonor.android.launcher.cardstyle.view.HnShadowLayoutImpl android:id="@id/item2_card_shadowlayout2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/item2_card_imageview2" android:background="@color/preview_card_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" />
+    </com.hihonor.android.launcher.cardstyle.view.HnShadowLayoutImpl>
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody2" android:textColor="@color/custom_card_text_color" android:gravity="center" android:id="@id/item2_card_title1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/app_card_customize_text_padding" android:layout_below="@id/item2_card_shadowlayout1" android:fontFamily="?androidhnext:textFontFamilyRegular" android:layout_alignParentStart="true" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody2" android:textColor="@color/custom_card_text_color" android:gravity="center" android:id="@id/item2_card_title2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/app_card_customize_text_padding" android:layout_below="@id/item2_card_shadowlayout2" android:fontFamily="?androidhnext:textFontFamilyRegular" android:layout_alignParentEnd="true" />
+</RelativeLayout>

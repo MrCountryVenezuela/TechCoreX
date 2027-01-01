@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="zero">%1$d ngā taupānga i kitea</item>
+        <item quantity="one">%1$d te taupānga i kitea</item>
+        <item quantity="two">%1$d ngā taupānga i kitea</item>
+        <item quantity="few">%1$d ngā taupānga i kitea</item>
+        <item quantity="many">%1$d ngā taupānga i kitea</item>
+        <item quantity="other">%1$d ngā taupānga i kitea</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="zero">%1$d ngā taupānga kua tāpirihia ki te %2$s.</item>
+        <item quantity="one">%1$d te taupā kua tāpirihia ki te %2$s.</item>
+        <item quantity="two">%1$d ngā taupānga kua tāpirihia ki te %2$s.</item>
+        <item quantity="many">%1$d ngā taupānga kua tāpirihia ki te %2$s.</item>
+        <item quantity="other">%1$d ngā taupānga kua tāpirihia ki te %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="zero">Tō ana i ngā taupānga e %d</item>
+        <item quantity="one">Tō ana i te taupānga %d</item>
+        <item quantity="two">Tō ana i ngā taupānga e %d</item>
+        <item quantity="few">Tō ana i ngā taupānga e %d</item>
+        <item quantity="many">Tō ana i ngā taupānga e %d</item>
+        <item quantity="other">Tō ana i ngā taupānga e %d</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="zero">E %d ngā taupānga kua raua ki te mata kāinga</item>
+        <item quantity="one">%d te taupānga kua raua ki te mata kāinga</item>
+        <item quantity="two">E %d ngā taupānga kua raua ki te mata kāinga</item>
+        <item quantity="few">E %d ngā taupānga kua raua ki te mata kāinga</item>
+        <item quantity="many">E %d ngā taupānga kua raua ki te mata kāinga</item>
+        <item quantity="other">E %d ngā taupānga kua raua ki te mata kāinga</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="zero">Kua raua te %1$s ki te mata kāinga %2$d i %3$s %4$s</item>
+        <item quantity="one">Kua raua te %1$s ki te mata kāinga %2$d i %3$s %4$s</item>
+        <item quantity="two">Kua raua te %1$s ki te mata kāinga %2$d i %3$s %4$s</item>
+        <item quantity="few">Kua raua te %1$s ki te mata kāinga %2$d i %3$s %4$s</item>
+        <item quantity="many">Kua raua te %1$s ki te mata kāinga %2$d i %3$s %4$s</item>
+        <item quantity="other">Kua raua te %1$s ki te mata kāinga %2$d i %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="zero">%1$d taupānga</item>
+        <item quantity="one">%1$d taupānga</item>
+        <item quantity="two">%1$d taupānga</item>
+        <item quantity="few">%1$d taupānga</item>
+        <item quantity="many">%1$d taupānga</item>
+        <item quantity="other">%1$d taupānga</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="zero">%1$d whakamōhiotanga</item>
+        <item quantity="one">%1$d whakamōhiotanga</item>
+        <item quantity="two">%1$d whakamōhiotanga</item>
+        <item quantity="few">%1$d whakamōhiotanga</item>
+        <item quantity="many">%1$d whakamōhiotanga</item>
+        <item quantity="other">%1$d whakamōhiotanga</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="zero">%1$s, %2$s, %3$d whakamōhiotanga</item>
+        <item quantity="one">%1$s, %2$s, %3$d whakamōhiotanga</item>
+        <item quantity="two">%1$s, %2$s, %3$d whakamōhiotanga</item>
+        <item quantity="few">%1$s, %2$s, %3$d whakamōhiotanga</item>
+        <item quantity="many">%1$s, %2$s, %3$d whakamōhiotanga</item>
+        <item quantity="other">%1$s, %2$s, %3$d whakamōhiotanga</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="zero">Tīwae %d</item>
+        <item quantity="one">Tīwae %d</item>
+        <item quantity="two">Tīwae %d</item>
+        <item quantity="few">Tīwae %d</item>
+        <item quantity="many">Tīwae %d</item>
+        <item quantity="other">Tīwae %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="zero">Haupae %d</item>
+        <item quantity="one">Haupae %d</item>
+        <item quantity="two">Haupae %d</item>
+        <item quantity="few">Haupae %d</item>
+        <item quantity="many">Haupae %d</item>
+        <item quantity="other">Haupae %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="zero">Tōia te %1$s ki te wāhi %2$d i roto i te tāmau.</item>
+        <item quantity="one">Tōia te %1$s ki te wāhi %2$d i roto i te tāmau.</item>
+        <item quantity="two">Tōia te %1$s ki te wāhi %2$d i roto i te tāmau.</item>
+        <item quantity="few">Tōia te %1$s ki te wāhi %2$d i roto i te tāmau.</item>
+        <item quantity="many">Tōia te %1$s ki te wāhi %2$d i roto i te tāmau.</item>
+        <item quantity="other">Tōia te %1$s ki te wāhi %2$d i roto i te tāmau.</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="zero">%1$s, %2$d ngā whakamōhiotanga</item>
+        <item quantity="one">%1$s, %2$d whakamōhiotanga</item>
+        <item quantity="two">%1$s, %2$d ngā whakamōhiotanga</item>
+        <item quantity="few">%1$s, %2$d ngā whakamōhiotanga</item>
+        <item quantity="many">%1$s, %2$d ngā whakamōhiotanga</item>
+        <item quantity="other">%1$s, %2$d ngā whakamōhiotanga</item>
+    </plurals>
+</resources>

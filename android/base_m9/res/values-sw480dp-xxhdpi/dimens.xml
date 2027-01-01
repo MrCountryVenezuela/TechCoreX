@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="calendar_date_text_size">32.0px</dimen>
+    <dimen name="calendar_week_text_size">10.0px</dimen>
+    <dimen name="folder_preview_icon_gap">2.0dp</dimen>
+    <dimen name="folderadd_item_height">285.0px</dimen>
+    <dimen name="home_marginTop">7.399994dp</dimen>
+    <dimen name="wallpaper_setting_padding_start">@androidhnext:dimen/padding_l</dimen>
+</resources>

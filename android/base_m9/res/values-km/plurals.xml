@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">រកឃើញ %1$d កម្មវិធី</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="other">កម្មវិធី%1$d បានបន្ថែមទៅ%2$s។</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">កំពុងចុចអូស​កម្មវិធី %d</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">បានដាក់​កម្មវិធី %d នៅលើ​អេក្រង់ទំព័រដើម</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">បានដាក់ %1$s នៅលើ​អេក្រង់ទំព័រដើម %2$d នៅ %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">កម្មវិធី %1$d</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">ការជូនដំណឹង %1$d</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">%1$s, %2$s, ការជូនដំណឹង %3$d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">ជួរឈរទី %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">ជួរដេកទី %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">ចុចអូស %1$s ទៅទីតាំង %2$d នៅក្នុងដក់។</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">ការជូនដំណឹងថ្មី %d</item>
+        <item quantity="other">ការជូនដំណឹងថ្មី %d</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s, ការជូនដំណឹង %2$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/ic_layout_7_5_select_pad_port" />
+    <item android:drawable="@drawable/ic_layout_7_5_unselect_pad_port" />
+</selector>

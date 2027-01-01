@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center" android:layout_gravity="center" android:id="@id/icon_color_item_root" android:background="@drawable/icon_color_one_cell_item_no_selected_bg" android:layout_width="@dimen/dimens_44dp" android:layout_height="@dimen/dimens_44dp">
+        <View android:layout_gravity="center" android:id="@id/icon_color_item_view" android:background="@drawable/icon_color_one_cell_item_fg" android:layout_width="@dimen/dimens_36dp" android:layout_height="@dimen/dimens_36dp" />
+    </FrameLayout>
+</FrameLayout>

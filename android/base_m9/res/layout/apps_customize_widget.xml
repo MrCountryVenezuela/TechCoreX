@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.PagedViewWidget android:orientation="vertical" android:background="@drawable/focusable_view_bg" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent" launcher:blurColor="#ff6b8cf0" launcher:outlineColor="#ff8cd2ff"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.PagedViewWidgetImageView android:id="@id/widget_preview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:scaleType="centerInside" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/widget_name" style="@style/WidgetText.WidgetName" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/widget_dims" style="@style/WidgetText.WidgetDims" />
+    </LinearLayout>
+</com.hihonor.android.launcher.PagedViewWidget>

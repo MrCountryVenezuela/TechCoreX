@@ -1,0 +1,20 @@
+.class public interface abstract Lcom/hihonor/android/launcher/model/nano/LauncherDumpProto$DumpTarget$Type;
+.super Ljava/lang/Object;
+.source "LauncherDumpProto.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/hihonor/android/launcher/model/nano/LauncherDumpProto$DumpTarget;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "Type"
+.end annotation
+
+
+# static fields
+.field public static final CONTAINER:I = 0x2
+
+.field public static final ITEM:I = 0x1

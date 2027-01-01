@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle" android:useLevel="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/wallpaper_button_select_corner_radius" />
+    <solid android:color="@color/magic_cube_wallpaper_bt_masking_layer_color" />
+</shape>

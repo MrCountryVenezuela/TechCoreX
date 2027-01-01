@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Znaleziono %1$d aplikację</item>
+        <item quantity="few">Znaleziono %1$d aplikacje</item>
+        <item quantity="many">Znaleziono %1$d aplikacji</item>
+        <item quantity="other">Znaleziono %1$d aplikacji</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d aplikacja dodana do folderu %2$s.</item>
+        <item quantity="few">%1$d aplikacji dodano do %2$s.</item>
+        <item quantity="many">%1$d aplikacji dodano do %2$s.</item>
+        <item quantity="other">%1$d aplikacji dodano do %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Przeciąganie %d aplikacji</item>
+        <item quantity="few">Przeciąganie %d aplikacji</item>
+        <item quantity="many">Przeciąganie %d aplikacji</item>
+        <item quantity="other">Przeciąganie %d aplikacji</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d aplikacja została umieszczona na ekranie głównym</item>
+        <item quantity="few">%d aplikacje zostały umieszczone na ekranie głównym</item>
+        <item quantity="many">%d aplikacji zostało umieszczonych na ekranie głównym</item>
+        <item quantity="other">%d aplikacji zostało umieszczone na ekranie głównym</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">Aplikacja %1$s została umieszczona na ekranie głównym numer %2$d na pozycji %3$s %4$s</item>
+        <item quantity="few">Aplikacja %1$s została umieszczona na ekranie głównym numer %2$d na pozycji %3$s %4$s</item>
+        <item quantity="many">Aplikacja %1$s została umieszczona na ekranie głównym numer %2$d na pozycji %3$s %4$s</item>
+        <item quantity="other">Aplikacja %1$s została umieszczona na ekranie głównym numer %2$d na pozycji %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplikacja</item>
+        <item quantity="few">%1$d aplikacje</item>
+        <item quantity="many">%1$d aplikacji</item>
+        <item quantity="other">%1$d aplikacji</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d powiadomienie</item>
+        <item quantity="few">%1$d powiadomienia</item>
+        <item quantity="many">%1$d powiadomień</item>
+        <item quantity="other">%1$d powiadomienia</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d powiadomienie</item>
+        <item quantity="few">%1$s, %2$s, %3$d powiadomienia</item>
+        <item quantity="many">%1$s, %2$s, %3$d powiadomienia</item>
+        <item quantity="other">%1$s, %2$s, %3$d powiadomienia</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">kolumna %d</item>
+        <item quantity="few">kolumna %d</item>
+        <item quantity="many">kolumna %d</item>
+        <item quantity="other">kolumna %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">wiersz %d</item>
+        <item quantity="few">wiersz %d</item>
+        <item quantity="many">wiersz %d</item>
+        <item quantity="other">wiersz %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Przeciągnij %1$s na pozycję numer %2$d w doku.</item>
+        <item quantity="few">Przeciągnij %1$s na pozycję numer %2$d w doku.</item>
+        <item quantity="many">Przeciągnij %1$s na pozycję numer %2$d w doku.</item>
+        <item quantity="other">Przeciągnij %1$s na pozycję numer %2$d w doku.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nowe powiadomienie</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+        <item quantity="other">%d nowego powiadomienia</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d powiadomienie</item>
+        <item quantity="few">%1$s, %2$d powiadomienia</item>
+        <item quantity="many">%1$s, %2$d powiadomień</item>
+        <item quantity="other">%1$s, powiadomienia: %2$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>ඉරිදා</item>
+        <item>සඳුදා</item>
+        <item>අඟහරුවාදා</item>
+        <item>බදාදා</item>
+        <item>බ්‍රහස්පතින්දා</item>
+        <item>සිකුරාදා</item>
+        <item>සෙනසුරාදා</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>මුල් තිර වෝල්පේපරය භාවිත කරන්න</item>
+        <item>වෙනත් වෝල්පේපර භාවිත කරන්න</item>
+    </string-array>
+</resources>

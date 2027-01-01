@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/icon_card_panel_item_view_bg" android:layout_width="84.0dp" android:layout_height="84.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_horizontal" android:id="@id/icon" android:layout_width="@dimen/icon_preview_width" android:layout_height="@dimen/icon_preview_width" android:layout_marginTop="@dimen/magic_dimens_element_vertical_middle_2" android:minHeight="@dimen/icon_preview_width" />
+    <com.hihonor.android.widget.HwTextView android:textSize="12.0dp" android:textColor="@color/selector_text_color" android:ellipsize="end" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_small" android:layout_marginBottom="4.0dp" android:maxLines="2" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0dp" android:autoSizeMinTextSize="9.0dp" android:layout_marginHorizontal="6.0dp" android:textFontWeight="500" />
+</LinearLayout>

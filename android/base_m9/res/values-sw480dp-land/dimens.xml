@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_icon_drawable_padding">1.0dp</dimen>
+    <dimen name="apps_customize_pageLayoutPaddingLeft">20.0dp</dimen>
+    <dimen name="button_bar_height_bottom_padding">15.0dp</dimen>
+    <dimen name="delete_zone_height">32.0dp</dimen>
+    <dimen name="hotseat_cell_height">92.0dp</dimen>
+    <dimen name="transitions_buttonSpacing">39.0dp</dimen>
+    <dimen name="transitions_cellWidth">76.0dp</dimen>
+</resources>

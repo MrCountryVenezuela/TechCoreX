@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Yakshanba</item>
+        <item>Dushanba</item>
+        <item>Seshanba</item>
+        <item>Chorshanba</item>
+        <item>Payshanba</item>
+        <item>Juma</item>
+        <item>Shanba</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Bosh ekran fon rasmidan foydalanish</item>
+        <item>Boshqa fon rasmlaridan foydalanish</item>
+    </string-array>
+</resources>

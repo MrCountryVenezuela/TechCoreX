@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.quickstep.views.RecentHandoffTipsView android:gravity="center_vertical" android:id="@id/recent_handoff_tips_app" android:layout_width="wrap_content" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/recent_handoff_tips_label_image" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="@dimen/magic_dimens_element_vertical_small" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_small" android:layout_marginStart="@dimen/custom_recent_handoff_mirror_language_margin_start">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/recent_handoff_tips_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/recent_handoff_tips_capsule" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/ic_handoff_tips_badge_bg" android:layout_alignTop="@id/recent_handoff_tips_icon" android:layout_alignEnd="@id/recent_handoff_tips_icon" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/recent_handoff_tips_badge" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_margin="3.0dp" android:layout_alignTop="@id/recent_handoff_tips_icon" android:layout_alignEnd="@id/recent_handoff_tips_icon" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/recent_handoff_tips_text" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginStart="@dimen/custom_recent_handoff_tips_text_margin_start" android:layout_marginEnd="@dimen/custom_recent_handoff_tips_text_margin_end">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/custom_recent_handoff_tips_app_name_text_size" android:textColor="@color/custom_recent_handoff_tips_app_name_text_color" android:ellipsize="end" android:id="@id/recent_handoff_tips_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/custom_recent_handoff_tips_device_name_text_size" android:textColor="@color/custom_recent_handoff_tips_device_name_text_color" android:ellipsize="end" android:id="@id/recent_handoff_tips_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/recent_handoff_tips_app_name" />
+    </LinearLayout>
+</com.hihonor.android.launcher.quickstep.views.RecentHandoffTipsView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Rātapu</item>
+        <item>Rāhina</item>
+        <item>Rātū</item>
+        <item>Rāapa</item>
+        <item>Rāpare</item>
+        <item>Rāmere</item>
+        <item>Rāhoroi</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Whakamahia te pepapātū mata kāinga</item>
+        <item>Whakamahia ētahi atu pepapātū</item>
+    </string-array>
+</resources>

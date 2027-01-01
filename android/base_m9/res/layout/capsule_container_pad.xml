@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/capsulebg" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/stackitem" />
+    <include android:layout_gravity="center_horizontal" android:id="@id/whole_capsule" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="120.0dp" layout="@layout/stackview_capsule" />
+</FrameLayout>

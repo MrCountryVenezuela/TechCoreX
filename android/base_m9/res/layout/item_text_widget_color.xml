@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/color_layout" android:background="@drawable/text_widget_color_selected_bg" android:layout_width="@dimen/wisdom_text_weight_color_layout_size" android:layout_height="@dimen/wisdom_text_weight_color_layout_size" android:layout_marginEnd="@dimen/wisdom_text_weight_color_item_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/color_imageView" android:layout_width="@dimen/wisdom_text_weight_color_item_size" android:layout_height="@dimen/wisdom_text_weight_color_item_size" android:src="@drawable/text_widget_color_item_bg" />
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/wisdom_text_weight_color_item_size" android:layout_height="@dimen/wisdom_text_weight_color_item_size" android:src="@drawable/text_widget_color_item_border" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="add_app_grid_padding">18.0dp</dimen>
+    <dimen name="app_icon_text_size">11.0sp</dimen>
+    <dimen name="button_bar_height_plus_padding">90.0dp</dimen>
+    <dimen name="folderadd_item_height">85.0dp</dimen>
+    <dimen name="hotseat_cell_height">90.0dp</dimen>
+    <dimen name="workspace_height_gap">0.0dp</dimen>
+    <dimen name="workspace_width_gap">0.0dp</dimen>
+</resources>

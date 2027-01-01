@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:height="@dimen/svg_regular_size" android:width="@dimen/svg_regular_size" android:viewportWidth="96.0" android:viewportHeight="96.0" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="firstLayer">
+        <path android:name="firstPath" android:fillColor="@color/magic_bottombar_icon_off_bg_1" android:pathData="M52.641,23.753l0.236,0.175 0.231,0.184 29.893,24.817v28.059c0,5.985 -4.77,10.855 -10.712,11.008l-0.288,0.004H24c-5.979,0 -10.843,-4.775 -10.996,-10.723l-0.004,-0.289v-28.06l29.893,-24.816 0.225,-0.18c2.795,-2.157 6.668,-2.217 9.523,-0.179ZM56.652,9.985l0.01,0.008 0.275,0.222 35.771,29.664c1.063,0.881 1.21,2.457 0.329,3.52l-1.915,2.309c-0.881,1.063 -2.457,1.21 -3.52,0.329l-35.771,-29.664c-2.154,-1.786 -5.255,-1.845 -7.457,-0.162l-0.203,0.162L8.399,46.037c-1.063,0.881 -2.639,0.734 -3.52,-0.329l-1.915,-2.309c-0.881,-1.063 -0.734,-2.639 0.329,-3.52L39.063,10.214c5.08,-4.213 12.41,-4.303 17.589,-0.23Z" />
+    </group>
+    <group android:name="secondLayer">
+        <path android:name="secondPath" android:fillColor="@color/magic_bottombar_icon_off_overlay_2" android:pathData="M49,50h-2c-4.882,0 -8.856,3.887 -8.996,8.735l-0.004,0.265v15c0,1.054 0.816,1.918 1.851,1.995l0.149,0.005h16c1.054,0 1.918,-0.816 1.995,-1.851l0.005,-0.149v-15c0,-4.882 -3.887,-8.856 -8.735,-8.996l-0.265,-0.004Z" />
+    </group>
+</drawable>

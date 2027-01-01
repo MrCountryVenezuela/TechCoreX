@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/overlay1_outer" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/alpha_indexer_recycler_overlay_style_portrait"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/overlay1" android:background="@drawable/fastscroll_label_phonebook_magic_icon" android:visibility="gone" android:layout_width="@dimen/alpha_overlay_section_textview_width" android:layout_height="@dimen/alpha_overlay_section_textview_height">
+        <com.hihonor.uikit.hwtextview.widget.HwTextView android:gravity="center" android:id="@id/overlay_phonebook_textview" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/alpha_indexer_overlay_text_style" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sombra exterior suave para contraste -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="100dp" />
+            <solid android:color="#38000000" />
+        </shape>
+    </item>
+    <!-- Nucleo Liquid Glass cristalino con reflejo especular -->
+    <item android:left="0.5dp" android:top="0.5dp" android:right="0.5dp" android:bottom="0.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="100dp" />
+            <gradient
+                android:angle="90"
+                android:startColor="#78FFFFFF"
+                android:centerColor="#A6E6F7FF"
+                android:endColor="#E6FFFFFF" />
+            <stroke
+                android:width="0.9dp"
+                android:color="#F2FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

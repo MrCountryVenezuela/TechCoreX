@@ -1,0 +1,62 @@
+.class public Lcom/android/launcher3/icons/cache/BaseIconCache$CacheEntry;
+.super Ljava/lang/Object;
+.source "BaseIconCache.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/launcher3/icons/cache/BaseIconCache;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "CacheEntry"
+.end annotation
+
+
+# instance fields
+.field public bitmap:Lcom/android/launcher3/icons/BitmapInfo;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public contentDescription:Ljava/lang/CharSequence;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public isNewDynamic:Z
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public title:Ljava/lang/CharSequence;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 102
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 104
+    sget-object v0, Lcom/android/launcher3/icons/BitmapInfo;->LOW_RES_INFO:Lcom/android/launcher3/icons/BitmapInfo;
+
+    iput-object v0, p0, Lcom/android/launcher3/icons/cache/BaseIconCache$CacheEntry;->bitmap:Lcom/android/launcher3/icons/BitmapInfo;
+
+    const-string v0, ""
+
+    iput-object v0, p0, Lcom/android/launcher3/icons/cache/BaseIconCache$CacheEntry;->title:Ljava/lang/CharSequence;
+
+    iput-object v0, p0, Lcom/android/launcher3/icons/cache/BaseIconCache$CacheEntry;->contentDescription:Ljava/lang/CharSequence;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/android/launcher3/icons/cache/BaseIconCache$CacheEntry;->isNewDynamic:Z
+
+    return-void
+.end method

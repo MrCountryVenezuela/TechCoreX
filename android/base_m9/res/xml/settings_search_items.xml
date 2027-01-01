@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item intent_action="com.android.settings.action.EXTRA_APP_SETTINGS" intent_target_class="com.hihonor.android.launcher.HomeMoreSettings" intent_target_package="com.hihonor.android.launcher" keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="home_settings">
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="home_layout_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="two_column_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="icon_lock_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="auto_align_summary" title_resid="auto_align_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="icon_size_title" />
+    <item keywords_resid="magic_hide_title_keywords" summary_off_resid="" summary_on_resid="" title_resid="magic_hide_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="cycle_scroll_summary" title_resid="cycle_scroll_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="lv_launchr_hiboard_onoff" title_resid="honor_assistant_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="hn_smart_assistant_content" title_resid="google_feed_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="show_recent_apps_summary" title_resid="show_recent_apps_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="settings_switch_title_contant" title_resid="settings_switch_title" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="launcher_slide" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="more_settings_resource_library" />
+    <item keywords_resid="" summary_off_resid="" summary_on_resid="" title_resid="more_settings_search_icon" />
+</item>

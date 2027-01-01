@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.cardstyle.view.AppCardRoundView android:background="@color/magic_card_bg_2" android:layout_width="136.0dp" android:layout_height="match_parent" app:radius="@dimen/yoyo_ui_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/yoyo_rec_two" layout="@layout/yoyo_app_top_rec_mid" />
+    <com.hihonor.uikit.hwimageview.widget.HwImageView android:id="@id/yoyo_app_rec_2" android:layout_width="52.0dp" android:layout_height="52.0dp" android:src="@drawable/yoyo_app_dark" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+</com.hihonor.android.launcher.cardstyle.view.AppCardRoundView>

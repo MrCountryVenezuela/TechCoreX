@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_middle_2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwimagebutton.widget.HwImageButton android:id="@id/back_home_layout" android:background="@drawable/toolbar_home_layout_bg" android:layout_width="48.0dp" android:layout_height="56.0dp" android:src="@drawable/ic_back_white" android:contentDescription="@string/icon_back" android:layout_marginStart="@dimen/magic_dimens_default_start" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_headline7" android:textColor="@color/magic_color_primary_translucent" android:id="@id/switch_layout_panel_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/home_layout_title" android:layout_centerVertical="true" android:layout_toEndOf="@id/back_home_layout" />
+</RelativeLayout>

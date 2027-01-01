@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:state_checked="true" android:drawable="@drawable/hwcheckbox_on_disable_normal" />
+    <item android:state_enabled="false" android:state_checked="false" android:drawable="@drawable/hwcheckbox_off_disable_normal" />
+    <item android:state_checked="true" android:id="@id/checked" android:drawable="@drawable/hwcheckbox_on_normal" />
+    <item android:id="@id/unchecked" android:drawable="@drawable/hwcheckbox_off_normal" />
+</selector>

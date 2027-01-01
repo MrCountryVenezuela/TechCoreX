@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Domingo</item>
+        <item>Luns</item>
+        <item>Martes</item>
+        <item>Mércores</item>
+        <item>Xoves</item>
+        <item>Venres</item>
+        <item>Sábado</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Usar fondo da pantalla de inicio</item>
+        <item>Usar outros fondos</item>
+    </string-array>
+</resources>

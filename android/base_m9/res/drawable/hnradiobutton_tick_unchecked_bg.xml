@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/hntickradiobutton_size" android:width="@dimen/hntickradiobutton_size" android:alpha="0.0" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="tick_half1" android:fillColor="@color/magic_accent" android:pathData="M4.9342,10.8964L10.0621,16.0392C10.4164,16.3946 10.4164,16.9696 10.0621,17.3249C9.7091,17.6789 9.136,17.6798 8.782,17.3268C8.7813,17.3262 8.7807,17.3256 8.7801,17.3249L3.6522,12.1821C3.2979,11.8267 3.2979,11.2517 3.6522,10.8964C4.0052,10.5424 4.5783,10.5415 4.9323,10.8945C4.9329,10.8951 4.9336,10.8957 4.9342,10.8964Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:name="tick_half2" android:fillColor="@color/magic_accent" android:pathData="M19.5728,7.9286L10.1717,17.3571C9.8187,17.7111 9.2456,17.712 8.8916,17.359C8.891,17.3584 8.8903,17.3578 8.8897,17.3571C8.5354,17.0018 8.5354,16.4268 8.8897,16.0714L18.2908,6.6429C18.6438,6.2889 19.2169,6.288 19.5709,6.641C19.5715,6.6416 19.5722,6.6422 19.5728,6.6429C19.9271,6.9982 19.9271,7.5732 19.5728,7.9286Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

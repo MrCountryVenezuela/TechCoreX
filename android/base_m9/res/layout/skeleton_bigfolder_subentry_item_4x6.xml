@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardFolderLinearLayout android:orientation="vertical" android:id="@id/skeleton_bigfolder" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/skeleton_bigfolder_item_4x6" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/skeleton_bigfolder_item_4x6" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/skeleton_bigfolder_item_4x6" />
+</com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardFolderLinearLayout>

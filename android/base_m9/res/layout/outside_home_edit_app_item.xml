@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/outside_app_icon_layout" android:clipChildren="false" android:layout_width="@dimen/outside_icon_size" android:layout_height="@dimen/outside_icon_size">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/outside_app_icon" android:visibility="visible" android:layout_width="@dimen/outside_icon_size" android:layout_height="@dimen/outside_icon_size" android:scaleType="centerCrop" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_alignParentStart="true" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/edit_state" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_alignTop="@id/outside_app_icon" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/container_mark" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_alignBottom="@id/outside_app_icon" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/app_desc" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body3" android:textColor="@color/magic_text_primary_inverse" android:id="@id/added_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerHorizontal="true" android:fontFamily="@string/magic_text_font_family_regular" />
+    </RelativeLayout>
+</LinearLayout>

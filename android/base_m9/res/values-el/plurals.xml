@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Βρέθηκε %1$d εφαρμογή</item>
+        <item quantity="other">Βρέθηκαν %1$d εφαρμογές</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d εφαρμογή προστέθηκε στο %2$s.</item>
+        <item quantity="other">%1$d εφαρμογές προστέθηκαν στο %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Γίνεται μεταφορά %d εφαρμογής</item>
+        <item quantity="other">Γίνεται μεταφορά %d εφαρμογών</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d εφαρμογή τοποθετήθηκε στην αρχική οθόνη</item>
+        <item quantity="other">%d εφαρμογές τοποθετήθηκαν στην αρχική οθόνη</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">Το %1$s τοποθετήθηκε στην αρχική οθόνη %2$d στις %3$s %4$s</item>
+        <item quantity="other">Το %1$s τοποθετήθηκε στην αρχική οθόνη %2$d στις %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d εφαρμογή</item>
+        <item quantity="other">%1$d εφαρμογές</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d ειδοποίηση</item>
+        <item quantity="other">%1$d ειδοποιήσεις</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d ειδοποίηση</item>
+        <item quantity="other">%1$s, %2$s, %3$d ειδοποιήσεις</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Στήλη %d</item>
+        <item quantity="other">Στήλη %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Σειρά %d</item>
+        <item quantity="other">Σειρά %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Σύρετε τα στοιχεία %1$s για να τα τοποθετήσετε στην τοποθεσία %2$d στη βάση.</item>
+        <item quantity="other">Σύρετε τα στοιχεία %1$s για να τα τοποθετήσετε στην τοποθεσία %2$d στη βάση.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d νέα ειδοποίηση</item>
+        <item quantity="other">%d νέες ειδοποιήσεις</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d ειδοποίηση</item>
+        <item quantity="other">%1$s, %2$d ειδοποιήσεις</item>
+    </plurals>
+</resources>

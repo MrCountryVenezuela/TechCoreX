@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/magic_dimens_element_vertical_middle_2" android:paddingBottom="@dimen/magic_dimens_element_vertical_small" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body2" android:textColor="@color/magic_color_text_secondary" android:layout_gravity="center_horizontal" android:id="@id/icon_size_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/size_standard" android:fontFamily="@string/magic_text_font_family_regular" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/magic_dimens_element_vertical_small">
+        <com.hihonor.uikit.hwimagebutton.widget.HwImageButton android:id="@id/reduce_button" android:background="@drawable/selector_remove_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <com.hihonor.uikit.hwseekbar.widget.HwSeekBar android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/add_button" android:layout_toEndOf="@id/reduce_button" />
+        <com.hihonor.uikit.hwimagebutton.widget.HwImageButton android:id="@id/add_button" android:background="@drawable/selector_add_norm_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Duminică</item>
+        <item>Luni</item>
+        <item>Marți</item>
+        <item>Miercuri</item>
+        <item>Joi</item>
+        <item>Vineri</item>
+        <item>Sâmbătă</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Utilizare imagine de fundal ecran de pornire</item>
+        <item>Utilizare alte imagini de fundal</item>
+    </string-array>
+</resources>

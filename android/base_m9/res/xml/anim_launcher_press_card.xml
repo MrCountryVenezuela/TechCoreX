@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="card">
+            <animator name="pressCard">
+                <parameter name="duration" val="250" />
+                <parameter name="scaleDiff" val="12" />
+                <parameter name="stiffness" val="410" />
+                <parameter name="damping" val="38" />
+            </animator>
+        </target>
+    </level>
+</scene>

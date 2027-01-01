@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/hwradiobutton_size" android:width="@dimen/hwradiobutton_size" android:alpha="@dimen/hnradiobutton_unchecked_alpha" android:autoMirrored="true" android:viewportWidth="0.96" android:viewportHeight="0.96"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/magic_control_normal_3_dark" android:pathData="M0.48,0.28 a0.20,0.20 0 0 1 0,0.40 a0.20,0.20 0 0 1 0,-0.40 v0.03 a0.17,0.17 0 0 0 0,0.34 a0.17,0.17 0 0 0 0,-0.34z" android:fillAlpha="1.0" />
+    <path android:name="path_inner_bg" android:fillColor="@color/magic_color_bg_dark" android:pathData="M0.48,0.31 a0.17,0.17 0 0 1 0,0.34 a0.17,0.17 0 0 1 0,-0.34z" android:fillAlpha="0.3" />
+</vector>

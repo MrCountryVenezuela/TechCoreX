@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent" android:layout_height="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/provider_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher_application" android:scaleType="fitCenter" android:maxWidth="32.0dp" android:maxHeight="32.0dp" android:layout_marginStart="20.0dp" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeSubTitle1" android:gravity="center_vertical" android:id="@id/provider" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="5.0dp" />
+</LinearLayout>

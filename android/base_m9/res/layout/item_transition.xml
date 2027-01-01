@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/selector_wisdom_item_bg" android:paddingTop="@dimen/transition_effect_padding_vertical" android:layout_width="@dimen/transition_effect_width" android:layout_height="@dimen/transition_effect_height" android:paddingHorizontal="@dimen/magic_dimens_element_horizontal_small"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.widget.ImageView android:id="@id/iv_icon" android:layout_width="@dimen/transition_effect_icon_size" android:layout_height="@dimen/transition_effect_icon_size" />
+    <com.hihonor.android.widget.HwTextView android:textSize="@dimen/transition_effect_item_text_size" android:textColor="@color/item_name_text_color_selector" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/transition_effect_inner_gap" android:maxLines="2" android:fontFamily="@string/magic_text_font_family_medium" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0dp" android:autoSizeMinTextSize="@dimen/transition_effect_name_min_text_size" android:autoSizeMaxTextSize="@dimen/transition_effect_item_text_size" />
+</LinearLayout>

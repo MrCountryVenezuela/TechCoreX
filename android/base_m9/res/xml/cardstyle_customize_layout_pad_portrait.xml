@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cards>
+    <item>
+        <componentName size="2"> com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.honorimmersion.HonorImmersionProvider </componentName>
+        <componentName size="1"> com.hihonor.contacts/com.android.contacts.cardwidget.SmallCardWidgetProvider </componentName>
+    </item>
+    <item supportArea="oversea">
+        <componentName size="2"> com.hihonor.android.launcher.widgets/com.hihonor.android.launcher.cardstyle.customize.ClassicWidgetFragment </componentName>
+        <componentName size="1"> com.hihonor.android.launcher.widgets/card_holder </componentName>
+    </item>
+    <item>
+        <componentName size="1"> com.hihonor.calendar/com.hihonor.calendar.widget.event.small.SmallEventWidgetProvider </componentName>
+        <componentName size="2"> com.hihonor.android.launcher/com.hihonor.android.launcher.widget.textwidget.WisdomMediumTextWidgetProvider </componentName>
+    </item>
+    <item>
+        <componentName size="1"> com.hihonor.photos/com.hihonor.gallery.app.widgetWonderful.card.CardProviderS </componentName>
+        <componentName size="2"> com.hihonor.deskclock/com.android.deskclock.card.MediumCardAppWidgetProvider </componentName>
+    </item>
+    <item>
+        <componentName size="2"> com.hihonor.android.totemweather/com.hihonor.android.totemweather.card.medium.MediumCardWeatherProvider </componentName>
+        <componentName size="1"> com.hihonor.parentcontrol/com.hihonor.parentcontrol.widget.AppUsageBigCardProvider </componentName>
+    </item>
+    <item>
+        <componentName size="1"> com.hihonor.notepad/com.example.android.notepad.widget.NoteSmallCardProvider </componentName>
+        <componentName size="2"> com.hihonor.tips/com.hihonor.tips.detail.provider.MediumTipsAppWidgetProvider </componentName>
+    </item>
+    <item>
+        <componentName size="1"> com.hihonor.filemanager/com.hihonor.honorcloud.view.widget.card.FileManagerCardProvider </componentName>
+        <componentName size="2"> com.hihonor.magichome/com.hihonor.magichome.widget.appwidget.AppWidgetFamilyNewSpaceProvider </componentName>
+    </item>
+</cards>

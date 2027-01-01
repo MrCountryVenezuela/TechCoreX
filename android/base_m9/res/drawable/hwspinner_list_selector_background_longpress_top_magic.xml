@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/magic_corner_radius_popwindow" android:topRightRadius="@dimen/magic_corner_radius_popwindow" />
+    <solid android:color="@color/hwclickeffic_default_color_magic" />
+    <hnRoundType />
+    <hnUseGraphicsG2 />
+</shape>

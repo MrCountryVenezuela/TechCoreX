@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:id="@id/fl_theme_item_see_more" android:layout_width="138.0dp" android:layout_height="156.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/ll_bg" android:background="@color/alpha_black25" android:layout_width="138.0dp" android:layout_height="138.0dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_horizontal" android:layout_width="56.0dp" android:layout_height="56.0dp" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_small" android:src="@drawable/ic_theme_more" />
+            <com.hihonor.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/custom_magic_cube_theme_text_size_body2" android:textColor="@color/magic_text_primary_inverse" android:gravity="center" android:layout_width="match_parent" android:layout_height="24.0dp" android:text="@string/magiccube_theme_more" android:singleLine="true" android:shadowColor="@color/divider_line_bg_color" android:shadowDy="1.0" android:shadowRadius="1.0" android:layout_marginStart="@dimen/magic_dimens_element_horizontal_middle" android:layout_marginEnd="@dimen/magic_dimens_element_horizontal_middle" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="@dimen/dimen_1dp" android:autoSizeMinTextSize="@dimen/custom_magic_cube_theme_recommend_title_small_size" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

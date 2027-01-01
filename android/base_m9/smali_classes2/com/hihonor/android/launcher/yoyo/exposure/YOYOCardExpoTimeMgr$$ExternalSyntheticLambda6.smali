@@ -1,0 +1,62 @@
+.class public final synthetic Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/util/function/BiConsumer;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr;
+
+.field public final synthetic f$1:J
+
+.field public final synthetic f$2:I
+
+.field public final synthetic f$3:J
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr;JIJ)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$0:Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr;
+
+    iput-wide p2, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$1:J
+
+    iput p4, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$2:I
+
+    iput-wide p5, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$3:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 8
+
+    .line 0
+    iget-object v0, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$0:Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr;
+
+    iget-wide v1, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$1:J
+
+    iget v3, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$2:I
+
+    iget-wide v4, p0, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr$$ExternalSyntheticLambda6;->f$3:J
+
+    move-object v6, p1
+
+    check-cast v6, Ljava/lang/String;
+
+    move-object v7, p2
+
+    check-cast v7, Lcom/hihonor/android/launcher/yoyo/exposure/bean/YOYOExpoTimeBean;
+
+    invoke-static/range {v0 .. v7}, Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr;->$r8$lambda$j6qSBR8EtH2-6ZDoaT-j6i_50qE(Lcom/hihonor/android/launcher/yoyo/exposure/YOYOCardExpoTimeMgr;JIJLjava/lang/String;Lcom/hihonor/android/launcher/yoyo/exposure/bean/YOYOExpoTimeBean;)V
+
+    return-void
+.end method

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>रविदिन</item>
+        <item>सोमदिन</item>
+        <item>मंगलदिन</item>
+        <item>बुधदिन</item>
+        <item>बृहस्पतिदिन</item>
+        <item>शुक्रदिन</item>
+        <item>शनिदिन</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>गृह स्क्रीन वॉलपेपर उपयोग करू</item>
+        <item>अन्य वाल्ल्पपेर्स उपयोग करू</item>
+    </string-array>
+</resources>

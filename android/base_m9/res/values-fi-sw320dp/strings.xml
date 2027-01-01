@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folder_top_apps">Suositut</string>
+    <string name="home_wallpaper">Aloitusnäyt. taustak.</string>
+    <string name="lock_screen_wallpaper">Lukitusnäyt. taustak.</string>
+</resources>

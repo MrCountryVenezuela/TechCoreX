@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.module.launcher.magiccube.MagicCubeOverviewPanel android:gravity="center" android:layout_gravity="center|bottom" android:orientation="horizontal" android:paddingBottom="@dimen/magic_dimens_default_bottom_fixed" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="@dimen/custom_magic_cube_over_panel_phone_height" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/cellbutton_container" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/widget_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/desk_card" style="@style/CellButton" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/magic_cube_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/magic_cube_custom" style="@style/CellButton" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/more_settings_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edit_state_home_settings_text" android:hyphenationFrequency="normalFast" style="@style/CellButton" />
+    </LinearLayout>
+</com.hihonor.android.module.launcher.magiccube.MagicCubeOverviewPanel>

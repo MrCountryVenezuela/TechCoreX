@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="add_app_grid_padding">16.0dp</dimen>
+    <dimen name="app_big_icon_size">192.0px</dimen>
+    <dimen name="app_icon_text_size">12.0sp</dimen>
+    <dimen name="button_bar_height_plus_padding">106.0dp</dimen>
+    <dimen name="delete_zone_height">32.0dp</dimen>
+    <dimen name="hotseat_cell_height">106.0dp</dimen>
+    <dimen name="power_save_add_app_cell_width">80.0dp</dimen>
+    <dimen name="screen_home_icon_size">47.0dp</dimen>
+    <dimen name="unreadnum_infosign_scale">0.325</dimen>
+</resources>

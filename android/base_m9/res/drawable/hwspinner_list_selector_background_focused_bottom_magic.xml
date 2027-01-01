@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/hwspinner_list_selector_bg_focused_magic" />
+    <corners android:bottomLeftRadius="@dimen/magic_corner_radius_popwindow" android:bottomRightRadius="@dimen/magic_corner_radius_popwindow" />
+    <hnRoundType />
+    <hnUseGraphicsG2 />
+</shape>

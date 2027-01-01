@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_icon_text_size">13.0sp</dimen>
+    <dimen name="apps_customize_pageLayoutPaddingBottom">13.0dp</dimen>
+    <dimen name="bar_height_inset">21.5dp</dimen>
+    <dimen name="button_bar_height_plus_padding">140.0dp</dimen>
+    <dimen name="calendar_date_text_size">32.0px</dimen>
+    <dimen name="calendar_week_text_size">9.0px</dimen>
+    <dimen name="celllayout_horizon_padding">20.0dp</dimen>
+    <dimen name="delete_zone_height">126.0dp</dimen>
+    <dimen name="floating_icons_panel_height">140.0dp</dimen>
+    <dimen name="folder_name_layout_margin_height">10.0dp</dimen>
+    <dimen name="folder_name_text_size">25.0sp</dimen>
+    <dimen name="folder_preview_edge_margin">6.0dp</dimen>
+    <dimen name="folder_preview_icon_gap">3.0dp</dimen>
+    <dimen name="folderadd_item_height">123.0dp</dimen>
+    <dimen name="hat_text_size">16.0sp</dimen>
+    <dimen name="home_marginTop">@androidhnext:dimen/margin_m</dimen>
+    <dimen name="hotseat_cell_height">140.0dp</dimen>
+    <dimen name="overview_panel_buttonSpacing">50.0dp</dimen>
+    <dimen name="overview_panel_height">120.0dp</dimen>
+    <dimen name="small_wallpaper_height">332.0dp</dimen>
+    <dimen name="small_wallpaper_width">188.0dp</dimen>
+    <dimen name="sping_loaded_translate_y">120.0dp</dimen>
+    <dimen name="transitions_buttonSpacing">56.0dp</dimen>
+    <dimen name="unreadnum_infosign_scale">0.297</dimen>
+    <dimen name="zoom_content_extra_offset_x">37.0dp</dimen>
+    <dimen name="zoom_content_extra_offset_y">19.0dp</dimen>
+</resources>

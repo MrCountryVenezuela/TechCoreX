@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.productivity.preview.ProductivityTaskPreview android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/task_thumbnail" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/show_locked" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_applock" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/recents_empty_message_tiele_text_size" android:textColor="@color/magic_color_gray_6" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/application_lock_protection" android:singleLine="true" />
+    </LinearLayout>
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody3" android:textColor="@color/textview_black_color" android:ellipsize="end" android:id="@id/task_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:singleLine="true" android:fontFamily="?androidhnext:textFontFamilyMedium" />
+</com.hihonor.android.launcher.productivity.preview.ProductivityTaskPreview>

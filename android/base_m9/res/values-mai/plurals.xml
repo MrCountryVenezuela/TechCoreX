@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="zero">%1$d एपसब भेटल</item>
+        <item quantity="one">%1$d एप भेटल</item>
+        <item quantity="two">%1$d एपसब भेटल</item>
+        <item quantity="few">%1$d एपसब भेटल</item>
+        <item quantity="many">%1$d एपसब भेटल</item>
+        <item quantity="other">%1$d एप सब भेटल</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="zero">%1$d अनुप्रयोग सब %2$s मे जोड़ल गेल।</item>
+        <item quantity="one">%1$d एप जुड़ल %2$s.</item>
+        <item quantity="two">%1$d अनुप्रयोग सब %2$s मे जोड़ल गेल।</item>
+        <item quantity="few">%1$d अनुप्रयोग सब %2$s मे जोड़ल गेल।</item>
+        <item quantity="many">%1$d अनुप्रयोग सब %2$s मे जोड़ल गेल।</item>
+        <item quantity="other">%1$d एप्लिकेशन्स जुड़ल %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="zero">%dटा एप केँ ड्रैग कयल जा रहल अछि</item>
+        <item quantity="one">%dटा एप केँ ड्रैग कयल जा रहल अछि</item>
+        <item quantity="two">%dटा एप केँ ड्रैग कयल जा रहल अछि</item>
+        <item quantity="few">%dटा एप केँ ड्रैग कयल जा रहल अछि</item>
+        <item quantity="many">%dटा एप केँ ड्रैग कयल जा रहल अछि</item>
+        <item quantity="other">%dटा एप केँ ड्रैग कयल जा रहल अछि</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="zero">%dटा एप केँ होम स्क्रीन पर राखल गेल</item>
+        <item quantity="one">%dटा एप केँ होम स्क्रीन पर राखल गेल</item>
+        <item quantity="two">%dटा एप केँ होम स्क्रीन पर राखल गेल</item>
+        <item quantity="few">%dटा एप केँ होम स्क्रीन पर राखल गेल</item>
+        <item quantity="many">%dटा एप केँ होम स्क्रीन पर राखल गेल</item>
+        <item quantity="other">%dटा एप केँ होम स्क्रीन पर राखल गेल</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="zero">%1$s केँ होम स्क्रीन पर %2$dटा %3$s %4$s मे राखल गेल</item>
+        <item quantity="one">%1$s केँ होम स्क्रीन पर %2$dटा %3$s %4$s मे राखल गेल</item>
+        <item quantity="two">%1$s केँ होम स्क्रीन पर %2$dटा %3$s %4$s मे राखल गेल</item>
+        <item quantity="few">%1$s केँ होम स्क्रीन पर %2$dटा %3$s %4$s मे राखल गेल</item>
+        <item quantity="many">%1$s केँ होम स्क्रीन पर %2$dटा %3$s %4$s मे राखल गेल</item>
+        <item quantity="other">%1$s केँ होम स्क्रीन पर %2$dटा %3$s %4$s मे राखल गेल</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="zero">%1$d एप</item>
+        <item quantity="one">%1$dटा एप</item>
+        <item quantity="two">%1$dटा एप सभ</item>
+        <item quantity="few">%1$dटा एप सभ</item>
+        <item quantity="many">%1$d एप सभ</item>
+        <item quantity="other">%1$d एप सभ</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="zero">%1$d अधिसूचना सभ</item>
+        <item quantity="one">%1$dटा अधिसूचना</item>
+        <item quantity="two">%1$d अधिसूचना</item>
+        <item quantity="few">%1$dटा अधिसूचना</item>
+        <item quantity="many">%1$d अधिसूचना सभ</item>
+        <item quantity="other">%1$d अधिसूचना</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="zero">%1$s, %2$s, %3$d अधिसूचना सभ</item>
+        <item quantity="one">%1$s, %2$s, %3$d अधिसूचना</item>
+        <item quantity="two">%1$s, %2$s, %3$d अधिसूचना सभ</item>
+        <item quantity="few">%1$s, %2$s, %3$d अधिसूचना सभ</item>
+        <item quantity="many">%1$s, %2$s, %3$d अधिसूचना सभ</item>
+        <item quantity="other">%1$s, %2$s, %3$d अधिसूचना सभ</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="zero">कॉलम %d</item>
+        <item quantity="one">कॉलम %d</item>
+        <item quantity="two">कॉलम %d</item>
+        <item quantity="few">कॉलम %d</item>
+        <item quantity="many">कॉलम %d</item>
+        <item quantity="other">कॉलम %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="zero">रो %d</item>
+        <item quantity="one">रो %d</item>
+        <item quantity="two">रो %d</item>
+        <item quantity="few">रो %d</item>
+        <item quantity="many">रो %d</item>
+        <item quantity="other">रो %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="zero">%1$s केँ %2$d डॉक एरिया मे ड्रैग करू।</item>
+        <item quantity="one">%1$s केँ %2$d डॉक एरिया मे ड्रैग करू।</item>
+        <item quantity="two">%1$s केँ %2$d डॉक एरिया मे ड्रैग करू।</item>
+        <item quantity="few">%1$s केँ %2$d डॉक एरिया मे ड्रैग करू।</item>
+        <item quantity="many">%1$s केँ %2$d डॉक एरिया मे ड्रैग करू।</item>
+        <item quantity="other">%1$s केँ %2$d डॉक एरिया मे ड्रैग करू।</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="zero">%1$s, %2$d अधिसूचना</item>
+        <item quantity="one">%1$s, %2$d अधिसूचना</item>
+        <item quantity="two">%1$s, %2$d अधिसूचना</item>
+        <item quantity="few">%1$s, %2$d अधिसूचना</item>
+        <item quantity="many">%1$s, %2$d अधिसूचना</item>
+        <item quantity="other">%1$s, %2$d अधिसूचना</item>
+    </plurals>
+</resources>

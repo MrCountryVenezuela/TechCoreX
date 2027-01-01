@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/wisdom_layout_home_button_bg" android:width="@dimen/wisdom_layout_home_button_bg">
+        <shape android:shape="oval">
+            <solid android:color="@color/wisdom_layout_home_bg_touch_state_alpha" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/wisdom_layout_home_button_icon" android:width="@dimen/wisdom_layout_home_button_icon" android:drawable="@drawable/magic_cube_home_widgets" />
+</layer-list>

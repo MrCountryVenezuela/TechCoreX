@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwbutton.widget.HwButton android:textColor="@drawable/app_card_preview_text_bg" android:id="@id/set_sliding_card" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/set_sliding_card" android:layout_marginStart="?androidhnext:maxPaddingStart" android:layout_marginEnd="?androidhnext:maxPaddingEnd" style="@style/Widget.Magic.HwButton.Large.Light" />
+    <com.hihonor.uikit.phone.hwbutton.widget.HwButton android:textColor="@drawable/app_card_preview_text_bg" android:id="@id/add_desktop_card" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/add_to_desktop" android:layout_below="@id/set_sliding_card" android:layout_marginStart="?androidhnext:maxPaddingStart" android:layout_marginEnd="?androidhnext:maxPaddingEnd" style="@style/Widget.Magic.HwButton.Large.Light" />
+</merge>

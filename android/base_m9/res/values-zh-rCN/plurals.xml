@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">找到 %1$d 个应用</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="other">%1$d 个应用已添加到%2$s中</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">已拖起 %d 个图标</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">%d 个应用已放置到屏幕</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$s 已放置到第 %2$d 屏%3$s%4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">%1$d 个应用</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">%1$d 条通知</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">%1$s, %2$s, %3$d 条通知</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">第 %d 列</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">第 %d 行</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">移动 %1$s 到托盘上第 %2$d 个位置</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 条新通知</item>
+        <item quantity="other">%d 条新通知</item>
+    </plurals>
+    <plurals name="resource_library_batch_remove_accessibility">
+        <item quantity="other">是否移除 %1$d 个应用？从桌面移除会将应用保留在资源库中。</item>
+    </plurals>
+    <plurals name="resource_library_batch_remove_hint">
+        <item quantity="other">其中 %1$d 个应用不支持卸载：</item>
+    </plurals>
+    <plurals name="resource_library_batch_remove_title">
+        <item quantity="other">是否移除 %1$d 个应用？</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">"%1$s  %2$d 条通知"</item>
+    </plurals>
+</resources>

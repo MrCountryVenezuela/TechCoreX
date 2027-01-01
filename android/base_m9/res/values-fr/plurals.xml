@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d application trouvée</item>
+        <item quantity="other">%1$d applications trouvées</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d application ajoutée à %2$s.</item>
+        <item quantity="other">%1$d applications ajoutées à %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">"Déplacement d'%d application"</item>
+        <item quantity="other">Déplacement de %d applications</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">"%d application placée sur l'écran d'accueil"</item>
+        <item quantity="other">"%d applications placées sur l'écran d'accueil"</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">"Application %1$s placée sur l'écran d'accueil %2$d à %3$s %4$s"</item>
+        <item quantity="other">"Application %1$s placée sur l'écran d'accueil %2$d à %3$s %4$s"</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d application</item>
+        <item quantity="other">%1$d applications</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d notifications</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">Notification %1$s, %2$s, %3$d</item>
+        <item quantity="other">Notifications %1$s, %2$s, %3$d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Colonne %d</item>
+        <item quantity="other">Colonne %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Ligne %d</item>
+        <item quantity="other">Ligne %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Veuillez déplacer %1$s à la position %2$d dans le dock.</item>
+        <item quantity="other">Veuillez déplacer %1$s à la position %2$d dans le dock.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d notification</item>
+        <item quantity="other">%1$s, %2$d notifications</item>
+    </plurals>
+</resources>

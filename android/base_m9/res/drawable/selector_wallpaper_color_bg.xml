@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="false">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/magic_corner_radius_small" />
+                    <solid android:color="@color/transparent" />
+                    <stroke android:width="2.0dp" android:color="@color/transparent" />
+                    <padding android:left="@dimen/custom_magic_cube_wallpaper_item_padding" android:top="@dimen/custom_magic_cube_wallpaper_item_padding" android:right="@dimen/custom_magic_cube_wallpaper_item_padding" android:bottom="@dimen/custom_magic_cube_wallpaper_item_padding" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/magic_corner_radius_small" />
+                    <solid android:color="@color/magic_card_bg" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/custom_magic_cube_wallpaper_item_box_radius" />
+                    <solid android:color="@color/transparent" />
+                    <stroke android:width="2.0dp" android:color="@color/icon_style_color_style_selected_bg" />
+                    <padding android:left="@dimen/custom_magic_cube_wallpaper_item_padding" android:top="@dimen/custom_magic_cube_wallpaper_item_padding" android:right="@dimen/custom_magic_cube_wallpaper_item_padding" android:bottom="@dimen/custom_magic_cube_wallpaper_item_padding" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/magic_corner_radius_small" />
+                    <solid android:color="@color/custom_color_wallpaper_color_select" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

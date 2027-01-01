@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.hwscrollview.widget.HwScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/magic_dimens_max_start" android:paddingEnd="@dimen/magic_dimens_max_end">
+            <com.hihonor.uikit.phone.hwcheckbox.widget.HwCheckBox android:textSize="?androidhnext:textSizeBody2" android:textColor="?android:textColorPrimary" android:id="@id/nevershown_cb" android:layout_width="wrap_content" android:layout_height="@dimen/custom_home_layout_button_height" android:text="@string/prompt_card_swipe_delete_never_shown" android:singleLine="true" android:fontFamily="?androidhnext:textFontFamilyRegular" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/dialog_tips" style="@style/Widget.Magic.HwCheckBox.Small.Light" />
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody1" android:textColor="?android:textColorPrimary" android:id="@id/dialog_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/wisdom_layout_dialog_reset" android:fontFamily="?androidhnext:textFontFamilyRegular" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.hihonor.uikit.hwscrollview.widget.HwScrollView>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/card_loading_content" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.hihonor.uikit.phone.hwprogressbar.widget.HwProgressBar android:layout_gravity="center" android:id="@id/card_loadingBar" android:layout_width="@dimen/continuity_folder_margin" android:layout_height="@dimen/continuity_folder_margin" app:fillColor="@color/custom_white_color_alpha_99" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody2" android:textColor="?android:textColorSecondary" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_network_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_loading" android:maxLines="2" android:fontFamily="?androidhnext:textFontFamilyRegular" android:layout_marginStart="@dimen/app_card_shadow_margin" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/hwswitch_off_disable_dark_magic" android:alpha="@dimen/hnswitch_bg_alpha_off_dark_contrast" />
+</selector>

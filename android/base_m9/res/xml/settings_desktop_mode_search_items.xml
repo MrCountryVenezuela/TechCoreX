@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item intent_action="com.android.settings.action.EXTRA_APP_SETTINGS" intent_target_class="com.hihonor.android.launcher.extension.hndesktop.switchsetting.DesktopSwitchSettingsActivity" intent_target_package="com.hihonor.android.launcher" keywords_resid="desktop_mode_setting_title1" settings_need_dynamic_get="true" summary_off_resid="" summary_on_resid="" title_resid="desktop_mode_setting_title1" />

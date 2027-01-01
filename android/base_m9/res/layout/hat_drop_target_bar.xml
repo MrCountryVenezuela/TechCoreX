@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.HatDropTargetBar android:focusable="false" android:visibility="gone" app:iaware_x2c="standard" style="@style/HatDropTargetBar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/drag_target_bar" style="@style/HatBar" />
+</com.hihonor.android.launcher.HatDropTargetBar>

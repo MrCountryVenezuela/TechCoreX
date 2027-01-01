@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/hwswitch_height" android:width="@dimen/hwswitch_min_width" android:alpha="@dimen/hnswitch_bg_alpha_translucent_disable" android:viewportWidth="42.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="track_bg" android:fillColor="@color/magic_accent_translucent" android:pathData="M12,0h18c6.6,0 12,5.4 12,12l0,0c0,6.6 -5.4,12 -12,12H12C5.4,24 0,18.6 0,12l0,0C0,5.4 5.4,0 12,0z" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:orientation="vertical" androidhnext:hnCardEffectEnable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:androidhnext="http://schemas.android.com/apk/res/androidhnext">
+    <Preference android:layout="@layout/preference_center_horizontal_text" android:key="simple_icon_lock_hint" android:summary="@string/swipe_up_enter_resource_lib" androidhnext:preferenceID="@id/simple_lock_switch" androidhnext:hnCardType="transparent" />
+    <com.hihonor.android.launcher.preference.SettingSwitchPreference android:layout="@layout/preference_list_title_layout" android:title="@string/more_settings_resource_library" android:key="resource_lib_switch" android:widgetLayout="@xml/preference_switch_default_layout" androidhnext:preferenceID="@id/resource_library_setting_switch" androidhnext:hnCardType="single" />
+    <Preference android:layout="@layout/preference_normal_text" android:key="simple_icon_lock_hint" android:summary="@string/resource_lib_switch_hint" androidhnext:preferenceID="@id/simple_lock_switch" androidhnext:hnCardType="transparent" />
+</PreferenceScreen>

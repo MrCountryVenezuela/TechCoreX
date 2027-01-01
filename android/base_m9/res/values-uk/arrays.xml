@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Неділя</item>
+        <item>Понеділок</item>
+        <item>Вівторок</item>
+        <item>Середа</item>
+        <item>Четвер</item>
+        <item>П’ятниця</item>
+        <item>Субота</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Використати фоновий малюнок гол. екрана</item>
+        <item>Використати інші фонові малюнки</item>
+    </string-array>
+</resources>

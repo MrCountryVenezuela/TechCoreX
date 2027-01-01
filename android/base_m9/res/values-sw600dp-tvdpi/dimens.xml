@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="customizeNumSize">16.0sp</dimen>
+    <dimen name="hotseat_cell_width">86.0dp</dimen>
+    <dimen name="wallpaper_setting_padding_end">20.0dp</dimen>
+</resources>

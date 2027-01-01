@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:height="72.0dp" android:width="72.0dp" android:viewportWidth="216.0" android:viewportHeight="216.0" app:firstLayerColor="@color/custom_white_color_alpha_99" app:iconSrc="@drawable/icsvg_public_wlan" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

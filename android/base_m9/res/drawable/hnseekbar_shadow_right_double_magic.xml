@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="@color/hnseekbar_shadow_right_start_color" android:endColor="@color/hnseekbar_shadow_right_end_color" android:angle="0.0" />
+    <size android:height="@dimen/hnseekbar_bg_height_activate" android:width="@dimen/hnseekbar_shadow_height" />
+</shape>

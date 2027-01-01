@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/custom_magic_cube_theme_icon_size" android:width="@dimen/custom_magic_cube_theme_icon_size">
+        <drawable android:height="@dimen/magic_corner_radius_large" android:width="@dimen/magic_corner_radius_large" app:firstLayerColor="@color/magic_color_secondary" app:iconSrc="@drawable/icsvg_public_wlan_no_bold" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

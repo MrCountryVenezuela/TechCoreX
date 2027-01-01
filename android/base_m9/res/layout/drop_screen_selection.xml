@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@androidhnext:dimen/magic_master_subtitle" android:textColor="?android:textColorPrimary" android:gravity="start|center" android:id="@id/message_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@androidhnext:dimen/margin_l" android:layout_marginBottom="@androidhnext:dimen/margin_l" android:maxLines="2" android:layout_marginStart="@androidhnext:dimen/margin_l" android:layout_marginEnd="@androidhnext:dimen/margin_l" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/selection_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/message_tv" android:layout_marginStart="@androidhnext:dimen/margin_l" android:layout_marginEnd="@androidhnext:dimen/margin_l">
+        <com.hihonor.uikit.phone.hwcheckbox.widget.HwCheckBox android:id="@id/selection_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:minWidth="@dimen/empty_icon_margin_start" android:minHeight="@dimen/empty_icon_margin_start" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@androidhnext:dimen/magic_master_subtitle" android:textColor="?android:textColorPrimary" android:gravity="start|center" android:id="@id/selection_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tip_activity_checkbox_text" android:maxLines="2" android:paddingStart="@androidhnext:dimen/margin_m" android:paddingEnd="@androidhnext:dimen/margin_m" />
+    </LinearLayout>
+</RelativeLayout>

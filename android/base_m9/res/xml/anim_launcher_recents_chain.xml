@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="launcher">
+            <animator name="recent_chain_animator">
+                <parameter name="card_max_distance" val="500" />
+                <parameter name="stiffness" val="420.0" />
+                <parameter name="damping" val="88.0" />
+                <parameter name="over_damping" val="32.0" />
+                <parameter name="over_stiff" val="250.0" />
+                <parameter name="trans_damping" val="0.0" />
+                <parameter name="trans_stiffness" val="-10.0" />
+                <parameter name="page_ratio" val="0.4" />
+                <parameter name="page_velocity" val="10.0" />
+            </animator>
+        </target>
+    </level>
+</scene>

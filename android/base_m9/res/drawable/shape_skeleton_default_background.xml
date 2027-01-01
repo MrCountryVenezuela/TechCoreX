@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle" android:alpha="0.9"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/magic_cube_card_corner_radius" />
+    <solid android:color="@color/magic_color_skeleton_default_bg" />
+    <size android:height="@dimen/custom_magic_cube_skeleton_cardstyle_height_4x6" android:width="@dimen/custom_magic_cube_skeleton_cardstyle_width_4x6" />
+</shape>

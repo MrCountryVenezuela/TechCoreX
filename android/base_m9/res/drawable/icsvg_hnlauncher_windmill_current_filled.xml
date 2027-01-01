@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:height="@dimen/svg_regular_size" android:width="@dimen/svg_regular_size" android:viewportWidth="96.0" android:viewportHeight="96.0" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="firstLayer">
+        <path android:name="firstPath" android:fillColor="@color/ic_layer_01" android:pathData="M17.818,21.274l13.787,-2.431c6.527,-1.151 12.751,3.207 13.901,9.734l6.251,35.453c1.151,6.527 -3.207,12.751 -9.734,13.901l-13.787,2.431c-6.527,1.151 -12.751,-3.207 -13.901,-9.734L8.084,35.176C6.933,28.649 11.291,22.425 17.818,21.274z" android:fillType="evenOdd" />
+    </group>
+    <group android:name="secondLayer">
+        <path android:name="secondPath" android:fillColor="@color/ic_layer_02" android:pathData="M64.237,18.672l13.787,2.431c6.527,1.151 10.885,7.375 9.734,13.901l-6.251,35.453c-1.151,6.527 -7.375,10.885 -13.901,9.734l-13.787,-2.431c-6.527,-1.151 -10.885,-7.375 -9.734,-13.901l6.251,-35.453C51.486,21.879 57.71,17.521 64.237,18.672z" android:fillType="evenOdd" />
+    </group>
+    <group android:name="thirdLayer">
+        <path android:name="thirdPath" android:fillColor="@color/ic_layer_03" android:pathData="M37,8h22c6.627,0 12,5.373 12,12v56c0,6.627 -5.373,12 -12,12H37c-6.627,0 -12,-5.373 -12,-12V20C25,13.373 30.373,8 37,8z" android:fillType="evenOdd" />
+    </group>
+</drawable>

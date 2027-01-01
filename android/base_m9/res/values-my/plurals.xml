@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">အက်ပ် %1$d ခု ရှာတွေ့ခဲ့ပါသည်</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="zero">အပလီေကးရွင္း %1$d ခုကို %2$s ထဲသို႔ထည့္ၿပီးပါၿပီ။</item>
+        <item quantity="one">အပလီေကးရွင္း %1$d ခုကို %2$s ထဲသို႔ထည့္ၿပီးပါၿပီ။</item>
+        <item quantity="two">အပလီေကးရွင္း %1$d ခုကို %2$s ထဲသို႔ထည့္ၿပီးပါၿပီ။</item>
+        <item quantity="few">အပလီေကးရွင္း %1$d ခုကို %2$s ထဲသို႔ထည့္ၿပီးပါၿပီ။</item>
+        <item quantity="many">အပလီေကးရွင္း %1$d ခုကို %2$s ထဲသို႔ထည့္ၿပီးပါၿပီ။</item>
+        <item quantity="other">အက်ပလီကေးရှင်း %1$d ခုကို %2$s ထဲသို့ထည့်ပြီးပါပြီ။</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">အက်ပ် %d ခုကို ဆွဲယူခြင်း</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">အက်ပ် %d ခုကို ပင်မ မျက်နှာပြင်တွင် နေရာချထားပါသည်</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$s ကို %3$s %4$s ရှိ ပင်မ မျက်နှာပြင် %2$d တွင် နေရာချထားပါသည်</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">အက်ပ် %1$d ခု</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">အသိပေး အချက်ပြမှု %1$d ခု</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">%1$s၊ %2$s၊ အသိပေး အချက်ပြမှု %3$d ခု</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">Column %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">Row %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">%1$s ကို Dock ရှိ %2$d တည်နေရာသို့ ဆွဲသွားပါ။</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">အကြောင်းကြားချက်အသစ် %d ခု</item>
+        <item quantity="other">အကြောင်းကြားချက်အသစ် %d ခု</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s ၊ အသိပေးချက် %2$d ခု</item>
+    </plurals>
+</resources>

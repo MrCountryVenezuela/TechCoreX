@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>ఆదివారం</item>
+        <item>సోమవారం</item>
+        <item>మంగళవారం</item>
+        <item>బుధవారం</item>
+        <item>గురువారం</item>
+        <item>శుక్రవారం</item>
+        <item>శనివారం</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>హోమ్ స్క్రీన్ వాల్‌పేపర్‌ని ఉపయోగించండి</item>
+        <item>ఇతర వాల్‌పేపర్‌లను ఉపయోగించండి</item>
+    </string-array>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">Ditemukan %1$d aplikasi</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="zero">%1$d aplikasi ditambahkan ke %2$s.</item>
+        <item quantity="one">%1$d aplikasi ditambahkan ke %2$s.</item>
+        <item quantity="two">%1$d aplikasi ditambahkan ke %2$s.</item>
+        <item quantity="few">%1$d aplikasi ditambahkan ke %2$s.</item>
+        <item quantity="many">%1$d aplikasi ditambahkan ke %2$s.</item>
+        <item quantity="other">%1$d aplikasi ditambahkan ke %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">Menyeret aplikasi %d</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">%d aplikasi ditempatkan di layar beranda</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$s ditempatkan di layar beranda %2$d di %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">%1$d aplikasi</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">%1$d notifikasi</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">%1$s, %2$s, %3$d notifikasi</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">Kolom %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">Baris %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">Seret %1$s ke posisi %2$d di dok.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s, %2$d notifikasi</item>
+    </plurals>
+</resources>

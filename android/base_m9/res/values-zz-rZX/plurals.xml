@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="zero">[XP_812816]_%1$d apps found</item>
+        <item quantity="one">[XP_813272]_%1$d app found</item>
+        <item quantity="two">[XP_813287]_%1$d apps found</item>
+        <item quantity="few">[XP_812715]_%1$d apps found</item>
+        <item quantity="many">[XP_813248]_%1$d apps found</item>
+        <item quantity="other">[XP_813336]_%1$d apps found</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="zero">[XP_813193]_%1$d apps added to %2$s.</item>
+        <item quantity="one">[XP_813054]_%1$d app added to %2$s.</item>
+        <item quantity="two">[XP_813044]_%1$d apps added to %2$s.</item>
+        <item quantity="few">[XP_812843]_%1$d apps added to %2$s.</item>
+        <item quantity="many">[XP_813227]_%1$d apps added to %2$s.</item>
+        <item quantity="other">[XP_813041]_%1$d apps added to %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="zero">[XP_813048]_Dragging %d apps</item>
+        <item quantity="one">[XP_812955]_Dragging %d app</item>
+        <item quantity="two">[XP_813157]_Dragging %d apps</item>
+        <item quantity="few">[XP_812751]_Dragging %d apps</item>
+        <item quantity="many">[XP_813096]_Dragging %d apps</item>
+        <item quantity="other">[XP_812698]_Dragging %d apps</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="zero">[XP_812761]_%d apps placed on home screen</item>
+        <item quantity="one">[XP_812978]_%d app placed on home screen</item>
+        <item quantity="two">[XP_812996]_%d apps placed on home screen</item>
+        <item quantity="few">[XP_813206]_%d apps placed on home screen</item>
+        <item quantity="many">[XP_812739]_%d apps placed on home screen</item>
+        <item quantity="other">[XP_813203]_%d apps placed on home screen</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="zero">[XP_812793]_%1$s placed on home screen %2$d at %3$s %4$s</item>
+        <item quantity="one">[XP_813292]_%1$s placed on home screen %2$d at %3$s %4$s</item>
+        <item quantity="two">[XP_813150]_%1$s placed on home screen %2$d at %3$s %4$s</item>
+        <item quantity="few">[XP_812745]_%1$s placed on home screen %2$d at %3$s %4$s</item>
+        <item quantity="many">[XP_813023]_%1$s placed on home screen %2$d at %3$s %4$s</item>
+        <item quantity="other">[XP_813344]_%1$s placed on home screen %2$d at %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="zero">[XP_998036]_%1$d apps</item>
+        <item quantity="one">[XP_998045]_%1$d app</item>
+        <item quantity="two">[XP_998043]_%1$d apps</item>
+        <item quantity="few">[XP_998038]_%1$d apps</item>
+        <item quantity="many">[XP_998032]_%1$d apps</item>
+        <item quantity="other">[XP_998037]_%1$d apps</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="zero">[XP_998039]_%1$d notifications</item>
+        <item quantity="one">[XP_998042]_%1$d notification</item>
+        <item quantity="two">[XP_998034]_%1$d notifications</item>
+        <item quantity="few">[XP_998033]_%1$d notifications</item>
+        <item quantity="many">[XP_998041]_%1$d notifications</item>
+        <item quantity="other">[XP_998031]_%1$d notifications</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="zero">[XP_992962]_%1$s, %2$s, %3$d notifications</item>
+        <item quantity="one">[XP_992957]_%1$s, %2$s, %3$d notification</item>
+        <item quantity="two">[XP_992961]_%1$s, %2$s, %3$d notifications</item>
+        <item quantity="few">[XP_992959]_%1$s, %2$s, %3$d notifications</item>
+        <item quantity="many">[XP_992964]_%1$s, %2$s, %3$d notifications</item>
+        <item quantity="other">[XP_992960]_%1$s, %2$s, %3$d notifications</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="zero">[XP_813004]_Column %d</item>
+        <item quantity="one">[XP_812929]_Column %d</item>
+        <item quantity="two">[XP_812941]_Column %d</item>
+        <item quantity="few">[XP_812724]_Column %d</item>
+        <item quantity="many">[XP_812795]_Column %d</item>
+        <item quantity="other">[XP_812794]_Column %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="zero">[XP_813392]_Row %d</item>
+        <item quantity="one">[XP_813026]_Row %d</item>
+        <item quantity="two">[XP_812966]_Row %d</item>
+        <item quantity="few">[XP_813085]_Row %d</item>
+        <item quantity="many">[XP_813321]_Row %d</item>
+        <item quantity="other">[XP_812743]_Row %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="zero">[XP_813376]_Drag %1$s to position %2$d in the dock.</item>
+        <item quantity="one">[XP_812774]_Drag %1$s to position %2$d in the dock.</item>
+        <item quantity="two">[XP_812738]_Drag %1$s to position %2$d in the dock.</item>
+        <item quantity="few">[XP_812933]_Drag %1$s to position %2$d in the dock.</item>
+        <item quantity="many">[XP_813338]_Drag %1$s to position %2$d in the dock.</item>
+        <item quantity="other">[XP_812818]_Drag %1$s to position %2$d in the dock.</item>
+    </plurals>
+    <plurals name="resource_library_batch_remove_accessibility">
+        <item quantity="zero">[XP_1291339]_Remove %1$d apps? Apps removed from home screen will stay in Library.</item>
+        <item quantity="one">[XP_1291369]_Remove %1$d app? Apps removed from home screen will stay in Library.</item>
+        <item quantity="two">[XP_1291353]_Remove %1$d apps? Apps removed from home screen will stay in Library.</item>
+        <item quantity="few">[XP_1291361]_Remove %1$d apps? Apps removed from home screen will stay in Library.</item>
+        <item quantity="many">[XP_1291340]_Remove %1$d apps? Apps removed from home screen will stay in Library.</item>
+        <item quantity="other">[XP_1291351]_Remove %1$d apps? Apps removed from home screen will stay in Library.</item>
+    </plurals>
+    <plurals name="resource_library_batch_remove_hint">
+        <item quantity="zero">"[XP_1291332]_%1$d apps can't be uninstalled:"</item>
+        <item quantity="one">"[XP_1291338]_%1$d app can't be uninstalled:"</item>
+        <item quantity="two">"[XP_1291360]_%1$d apps can't be uninstalled:"</item>
+        <item quantity="few">"[XP_1291368]_%1$d apps can't be uninstalled:"</item>
+        <item quantity="many">"[XP_1291335]_%1$d apps can't be uninstalled:"</item>
+        <item quantity="other">"[XP_1291349]_%1$d apps can't be uninstalled:"</item>
+    </plurals>
+    <plurals name="resource_library_batch_remove_title">
+        <item quantity="zero">[XP_1291337]_Remove %1$d apps?</item>
+        <item quantity="one">[XP_1291330]_Remove %1$d app?</item>
+        <item quantity="two">[XP_1291355]_Remove %1$d apps?</item>
+        <item quantity="few">[XP_1291362]_Remove %1$d apps?</item>
+        <item quantity="many">[XP_1291366]_Remove %1$d apps?</item>
+        <item quantity="other">[XP_1291365]_Remove %1$d apps?</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="zero">[XP_813351]_%1$s, %2$d notifications</item>
+        <item quantity="one">[XP_813189]_%1$s, %2$d notification</item>
+        <item quantity="two">[XP_813171]_%1$s, %2$d notifications</item>
+        <item quantity="few">[XP_813384]_%1$s, %2$d notifications</item>
+        <item quantity="many">[XP_813284]_%1$s, %2$d notifications</item>
+        <item quantity="other">[XP_813278]_%1$s, %2$d notifications</item>
+    </plurals>
+</resources>

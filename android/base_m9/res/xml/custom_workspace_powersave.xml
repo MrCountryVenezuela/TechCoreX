@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<favorites
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <favorite launcher:className="com.android.contacts.activities.DialtactsActivity" launcher:packageName="com.android.contacts" launcher:x="2" launcher:y="0" />
+    <favorite launcher:className="com.android.contacts.activities.DialtactsActivity" launcher:packageName="com.hihonor.contacts" launcher:x="2" launcher:y="0" />
+    <favorite launcher:className="com.google.android.apps.messaging.ui.ConversationListActivity" launcher:packageName="com.google.android.apps.messaging" launcher:x="2" launcher:y="1" />
+    <favorite launcher:className="com.android.contacts.activities.PeopleActivity" launcher:packageName="com.android.contacts" launcher:x="2" launcher:y="2" />
+    <favorite launcher:className="com.android.contacts.activities.PeopleActivity" launcher:packageName="com.hihonor.contacts" launcher:x="2" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.satellite.SettingSatelliteActivity" launcher:packageName="com.hihonor.satellite" launcher:x="1" launcher:y="0" />
+</favorites>

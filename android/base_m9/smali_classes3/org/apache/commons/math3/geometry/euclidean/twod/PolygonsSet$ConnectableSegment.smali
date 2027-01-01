@@ -1,0 +1,203 @@
+.class public Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+.super Lorg/apache/commons/math3/geometry/euclidean/twod/Segment;
+.source "PolygonsSet.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "ConnectableSegment"
+.end annotation
+
+
+# instance fields
+.field public final endNode:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public next:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+.field public final node:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public previous:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+.field public processed:Z
+
+.field public final startNode:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lorg/apache/commons/math3/geometry/euclidean/twod/Vector2D;Lorg/apache/commons/math3/geometry/euclidean/twod/Vector2D;Lorg/apache/commons/math3/geometry/euclidean/twod/Line;Lorg/apache/commons/math3/geometry/partitioning/BSPTree;Lorg/apache/commons/math3/geometry/partitioning/BSPTree;Lorg/apache/commons/math3/geometry/partitioning/BSPTree;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Vector2D;",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Vector2D;",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Line;",
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;",
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;",
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 978
+    invoke-direct {p0, p1, p2, p3}, Lorg/apache/commons/math3/geometry/euclidean/twod/Segment;-><init>(Lorg/apache/commons/math3/geometry/euclidean/twod/Vector2D;Lorg/apache/commons/math3/geometry/euclidean/twod/Vector2D;Lorg/apache/commons/math3/geometry/euclidean/twod/Line;)V
+
+    iput-object p4, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->node:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+
+    iput-object p5, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->startNode:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+
+    iput-object p6, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->endNode:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->previous:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+    iput-object p1, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->next:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->processed:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getEndNode()Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;"
+        }
+    .end annotation
+
+    .line 0
+    iget-object p0, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->endNode:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+
+    return-object p0
+.end method
+
+.method public getNext()Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->next:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+    return-object p0
+.end method
+
+.method public getNode()Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;"
+        }
+    .end annotation
+
+    .line 0
+    iget-object p0, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->node:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+
+    return-object p0
+.end method
+
+.method public getPrevious()Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->previous:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+    return-object p0
+.end method
+
+.method public getStartNode()Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lorg/apache/commons/math3/geometry/partitioning/BSPTree<",
+            "Lorg/apache/commons/math3/geometry/euclidean/twod/Euclidean2D;",
+            ">;"
+        }
+    .end annotation
+
+    .line 0
+    iget-object p0, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->startNode:Lorg/apache/commons/math3/geometry/partitioning/BSPTree;
+
+    return-object p0
+.end method
+
+.method public isProcessed()Z
+    .locals 0
+
+    .line 0
+    iget-boolean p0, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->processed:Z
+
+    return p0
+.end method
+
+.method public setNext(Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;)V
+    .locals 0
+
+    .line 0
+    iput-object p1, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->next:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+    return-void
+.end method
+
+.method public setPrevious(Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;)V
+    .locals 0
+
+    .line 0
+    iput-object p1, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->previous:Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;
+
+    return-void
+.end method
+
+.method public setProcessed(Z)V
+    .locals 0
+
+    .line 0
+    iput-boolean p1, p0, Lorg/apache/commons/math3/geometry/euclidean/twod/PolygonsSet$ConnectableSegment;->processed:Z
+
+    return-void
+.end method

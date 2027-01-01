@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="24.0dp" android:width="24.0dp">
+        <drawable android:height="24.0dp" android:width="24.0dp" android:viewportWidth="96.0" android:viewportHeight="96.0" app:autoMirrored="true" app:firstLayerColor="@color/magic_color_primary" app:iconSrc="@drawable/hwappbarpattern_back" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

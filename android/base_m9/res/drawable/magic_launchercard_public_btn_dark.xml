@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <selector>
+            <item android:state_window_focused="false" android:state_enabled="true" android:drawable="@drawable/magic_launchercard_public_btn_drawable_dark" />
+            <item android:state_window_focused="false" android:state_enabled="false" android:drawable="@drawable/magic_launchercard_public_btn_disable_drawable_dark" />
+            <item android:state_pressed="true" android:drawable="@drawable/magic_launchercard_public_btn_drawable_dark" />
+            <item android:state_focused="true" android:state_enabled="true" android:drawable="@drawable/magic_launchercard_public_btn_drawable_dark" />
+            <item android:state_focused="true" android:state_enabled="false" android:drawable="@drawable/magic_launchercard_public_btn_disable_drawable_dark" />
+            <item android:state_focused="true" android:drawable="@drawable/magic_launchercard_public_btn_drawable_dark" />
+            <item android:state_enabled="true" android:drawable="@drawable/magic_launchercard_public_btn_drawable_dark" />
+            <item android:drawable="@drawable/magic_launchercard_public_btn_disable_drawable_dark" />
+        </selector>
+    </item>
+    <item>
+        <selector>
+            <item android:state_window_focused="false" android:drawable="@android:color/transparent" />
+            <item android:state_pressed="true" android:drawable="@drawable/hwbutton_emphasize_magic_pressed_layer" />
+            <item android:state_focused="true" android:state_enabled="true" android:drawable="@android:color/transparent" />
+            <item android:state_focused="true" android:state_enabled="false" android:drawable="@android:color/transparent" />
+            <item android:state_focused="true" android:drawable="@android:color/transparent" />
+            <item android:state_enabled="true" android:drawable="@android:color/transparent" />
+            <item android:drawable="@android:color/transparent" />
+        </selector>
+    </item>
+    <item>
+        <selector android:enterFadeDuration="100" android:exitFadeDuration="50">
+            <item android:state_hovered="true">
+                <shape>
+                    <solid android:color="@color/magicui_hovered_color_2" />
+                    <corners android:radius="@dimen/magic_corner_radius_button" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</layer-list>

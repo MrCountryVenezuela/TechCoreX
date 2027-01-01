@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_icon_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <FrameLayout android:id="@id/fl_shadow_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center_horizontal" android:id="@id/iv_shadow" android:layout_width="@dimen/wisdom_shadow_width_phone" android:layout_height="@dimen/wisdom_history_shadow_height" />
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_background_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/iv_background_left" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/iv_background_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/wisdom_history_two_image_item_space" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_icon_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/iv_icon_left" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/iv_icon_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/wisdom_history_two_image_item_space" />
+        </LinearLayout>
+    </FrameLayout>
+</merge>

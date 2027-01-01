@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/selector_wisdom_item_bg" android:layout_width="@dimen/wisdom_layout_item_width" android:layout_height="@dimen/wisdom_layout_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.module.launcher.magiccube.view.wisdomlayout.WisdomHistoryThumbnailView android:id="@id/history_thumbnail" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/wisdom_layout_adapter_item_text_size" android:textColor="@color/item_name_text_color_selector" android:gravity="center|top" android:id="@id/tv_title" android:layout_width="98.0dp" android:layout_height="26.0dp" android:maxLines="2" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:fontFamily="@string/magic_text_font_family_medium" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0dp" android:autoSizeMinTextSize="9.0dp" />
+</RelativeLayout>

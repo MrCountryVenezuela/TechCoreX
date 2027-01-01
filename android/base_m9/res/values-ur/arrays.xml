@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>اتوار</item>
+        <item>پیر</item>
+        <item>منگل</item>
+        <item>بدھ</item>
+        <item>جمعرات</item>
+        <item>جمعہ</item>
+        <item>ہفتہ</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>ہوم اسکرین وال پیپر استعمال کریں</item>
+        <item>دیگر وال پیپرز کا استعمال کریں</item>
+    </string-array>
+</resources>

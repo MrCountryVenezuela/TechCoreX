@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:background="@color/magic_card_bg" android:paddingTop="@dimen/magic_dimens_element_vertical_middle" android:paddingBottom="@dimen/magic_dimens_element_vertical_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" android:paddingStart="@dimen/magic_dimens_max_start" android:paddingEnd="@dimen/magic_dimens_max_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/image_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_middle" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_large">
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/animation_view" android:layout_width="match_parent" android:layout_height="196.0dp" android:scaleType="centerInside" app:lottie_autoPlay="false" app:lottie_loop="false" />
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/animation_view_off" android:visibility="gone" android:layout_width="match_parent" android:layout_height="196.0dp" android:scaleType="centerInside" app:lottie_autoPlay="false" app:lottie_loop="false" />
+    </FrameLayout>
+</LinearLayout>

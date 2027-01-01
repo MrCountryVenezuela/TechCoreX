@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:height="@dimen/svg_regular_size" android:width="@dimen/svg_regular_size" android:viewportWidth="96.0" android:viewportHeight="96.0" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="firstLayer">
+        <path android:name="firstPath" android:fillColor="@color/magic_bottombar_icon_off_bg_1" android:pathData="M58.958,4.413c3.042,0.179 5.619,2.305 6.374,5.262l4.023,15.855c0.794,0.755 1.548,1.552 2.259,2.386l0.278,-0.161c0.717,-0.415 1.635,-0.171 2.05,0.546l3.277,5.698c0.333,0.579 0.393,0.823 0.402,1.099 0.009,0.277 -0.061,0.538 -0.207,0.773 -0.121,0.195 -0.261,0.352 -0.634,0.591 1.431,3.567 2.218,7.461 2.218,11.538 0,3.975 -0.748,7.776 -2.112,11.269 0.294,0.201 0.419,0.346 0.527,0.521 0.146,0.235 0.216,0.497 0.207,0.773 -0.009,0.277 -0.069,0.521 -0.402,1.099l-3.275,5.694c-0.413,0.718 -1.33,0.965 -2.048,0.552l-0.09,-0.052c-0.764,0.916 -1.581,1.786 -2.444,2.608l-4.03,15.882c-0.756,2.957 -3.333,5.083 -6.374,5.262l-1.77,0.101c-3.82,0.208 -6.879,0.312 -9.188,0.312l-0.713,-0.003c-2.573,-0.022 -5.942,-0.158 -10.118,-0.408 -3.027,-0.18 -5.595,-2.29 -6.358,-5.227l-4.144,-15.89c-5.954,-5.649 -9.667,-13.637 -9.667,-22.492s3.716,-16.849 9.674,-22.499l4.137,-15.863c0.763,-2.937 3.331,-5.047 6.358,-5.227l1.821,-0.105c3.534,-0.194 6.417,-0.296 8.659,-0.307h0.351c2.655,0 6.303,0.138 10.958,0.413Z" />
+    </group>
+    <group android:name="secondLayer">
+        <path android:name="secondPath" android:fillColor="@color/magic_bottombar_icon_off_overlay_1" android:pathData="M48.004,23c-13.811,0 -25.004,11.193 -25.004,25s11.193,25 25,25 25,-11.193 25,-25 -11.191,-24.998 -24.996,-25Z" />
+    </group>
+</drawable>

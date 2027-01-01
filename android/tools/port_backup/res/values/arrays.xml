@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="afw_banned_icon_list_component">
+        <item>com.hihonor.systemmanager/com.hihonor.systemmanager.mainscreen.MainScreenActivity</item>
+        <item>com.hihonor.android.thememanager/com.hihonor.android.thememanager.PageActivity</item>
+    </string-array>
+    <string-array name="alphabet_indexer">
+        <item>☆</item>
+        <item>#</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+    </string-array>
+    <string-array name="browser_mapping_class_table">
+        <item>com.hihonor.baidu.browser/com.baidu.searchbox.SplashActivity|com.honor.browser/com.honor.browser.Main2</item>
+        <item>com.hihonor.baidu.browser/com.baidu.searchbox.widget.HonorSearchWidgetProvider|com.honor.browser/com.honor.browser.appwidget.BrowserSearchWidgetProvider</item>
+    </string-array>
+    <string-array name="calendar_date">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+        <item>31</item>
+    </string-array>
+    <string-array name="calendar_week">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </string-array>
+    <string-array name="china_component_mapping_table">
+        <item>com.hihonor.tips/com.hihonor.android.tips.DrawerDisplayActivity|com.hihonor.tips/com.hihonor.android.tips.launch.ui.SplashActivity</item>
+        <item>com.hihonor.tips/com.hihonor.android.tips.HomePageActivity|com.hihonor.tips/com.hihonor.android.tips.launch.ui.SplashActivity</item>
+        <item>com.android.mms/com.android.mms.ui.ConversationList|com.hihonor.mms/com.android.mms.ui.ConversationList</item>
+        <item>com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity|com.hihonor.mms/com.android.mms.ui.ConversationList</item>
+        <item>com.hihonor.findmydevice|com.hihonor.devicefinder</item>
+        <item>com.hihonor.systemmanager/com.hihonor.systemmanager.mainscreen.MainScreenActivity|com.hihonor.devicemanager/com.hihonor.devicemanager.mainscreen.MainScreenActivity</item>
+    </string-array>
+    <string-array name="deep_shortcut_mapping_class_table">
+        <item>com.hihonor.magicvoice/com.hihonor.magicvoice.facetoface.activity.FaceToFaceSettingsActivityAlias|com.hihonor.magictranslate/com.hihonor.magictranslate.facetoface.ui.activity.FaceToFaceMainActivity</item>
+    </string-array>
+    <string-array name="default_suggestionapp">
+        <item>com.hihonor.systemmanager/com.hihonor.systemmanager.mainscreen.MainScreenActivity</item>
+        <item>com.hihonor.himovie/com.hihonor.himovie.ui.login.SplashScreenActivity</item>
+        <item>com.android.mediacenter/com.android.mediacenter.PageActivity</item>
+        <item>com.hihonor.music/com.android.mediacenter.PageActivity</item>
+        <item>com.android.gallery3d/com.hihonor.gallery.app.GalleryMain</item>
+        <item>com.hihonor.photos/com.hihonor.gallery.app.GalleryMain</item>
+        <item>com.android.browser/com.UCMobile.main.UCMobile</item>
+        <item>com.android.email/com.android.email.activity.Welcome</item>
+        <item>com.hihonor.email/com.android.email.activity.Welcome</item>
+        <item>com.android.systemui/com.android.systemui.flashlight.FlashlightActivity</item>
+    </string-array>
+    <string-array name="dynamic_icon_info">
+        <item>com.android.calendar.AllInOneActivity#com.hihonor.calendar:com.hihonor.android.launcher.dynamicicon.CalenderDynamicUpdater</item>
+        <item>com.android.calendar.AllInOneActivity#com.android.calendar:com.hihonor.android.launcher.dynamicicon.CalenderDynamicUpdater</item>
+        <item>com.hihonor.android.totemweather.WeatherHome#com.hihonor.android.totemweather:com.hihonor.android.launcher.dynamicicon.WeatherDynamicUpdater</item>
+        <item>com.hihonor.android.totemweather.WeatherHome#com.hihonor.android.totemweather:com.hihonor.android.launcher.dynamicicon.WeatherDynamicUpdater</item>
+        <item>com.android.deskclock.AlarmsMainActivity#com.hihonor.deskclock:com.hihonor.android.launcher.dynamicicon.ClockDynamicUpdater</item>
+        <item>com.android.deskclock.AlarmsMainActivity#com.android.deskclock:com.hihonor.android.launcher.dynamicicon.ClockDynamicUpdater</item>
+    </string-array>
+    <array name="dynamic_resources">
+        <item>@dimen/swipe_up_scale_start</item>
+        <item>@dimen/swipe_up_max_velocity</item>
+    </array>
+    <string-array name="edumode_add_to_kids_folder_package_whitelist">
+        <item>com.youdao.xiaop</item>
+    </string-array>
+    <string-array name="fastapp_shortcut_tag">
+        <item>hap://app</item>
+        <item>hwfastapp://</item>
+        <item>hwfastcenter://</item>
+    </string-array>
+    <string-array name="files_dont_need_to_clone">
+        <item>launcher_flag.xml</item>
+    </string-array>
+    <array name="filtered_components" />
+    <string-array name="full_alphabetic_indexer">
+        <item>☆</item>
+        <item>#</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+        <item>null</item>
+    </string-array>
+    <string-array name="gesture_blocking_activities">
+        <item>com.android.launcher3/com.android.quickstep.interaction.GestureSandboxActivity</item>
+    </string-array>
+    <string-array name="google_device_owner_not_show_apps">
+        <item>com.android.systemui</item>
+        <item>com.hihonor.systemmanager</item>
+        <item>com.hihonor.android.thememanager</item>
+        <item>com.hihonor.ouc</item>
+        <item>com.android.stk</item>
+        <item>com.touchtype.swiftkey</item>
+    </string-array>
+    <string-array name="hidden_widget_component_list">
+        <item>com.hihonor.android.totemweather.widget.WeatherSmallWidgetProvider</item>
+        <item>com.android.calendar.simpleui.CalendarSimpleUiPRovider</item>
+        <item>com.hihonor.android.totemweatherwidget.simplewidget.SimpleWidgetWeatherProvider</item>
+        <item>com.hihonor.android.totemweather.widget.simplewidget.SimpleWidgetWeatherProvider</item>
+        <item>com.android.settings.widget.SettingsAppWidgetProvider</item>
+        <item>com.android.settings.shortcut.CreateShortcut</item>
+    </string-array>
+    <string-array name="honor_advance_pause_package_table">
+        <item>com.ss.android.ugc.aweme</item>
+        <item>com.ss.android.ugc.aweme.lite</item>
+        <item>com.miHoYo.Yuanshen</item>
+        <item>com.tencent.tmgp.sgame</item>
+    </string-array>
+    <string-array name="honor_mapping_class_table">
+        <item>com.***.appmarket/com.***.appmarket.MainActivity|com.hihonor.appmarket/com.hihonor.appmarket.app.MarketApplication</item>
+        <item>com.***.browser/com.***.browser.Main2|com.hihonor.baidu.browser/com.baidu.searchbox.SplashActivity</item>
+    </string-array>
+    <string-array name="honor_remove_package_table">
+        <item>com.***.appmarket</item>
+        <item>com.***.browser</item>
+        <item>com.***.search</item>
+    </string-array>
+    <string-array name="honor_replace_app_together">
+        <item>com.***.gamebox|com.hihonor.gamecenter</item>
+        <item>com.***.himovie|com.hihonor.youku.video</item>
+        <item>com.***.music|com.hihonor.cloudmusic</item>
+        <item>com.***.hwread.dz,com.***.hwireader|com.hihonor.dz.reader</item>
+    </string-array>
+    <string-array name="move_mapping_class_table">
+        <item>folder_tools|com.honor.quickgamecenter/com.hihonor.quickgamecenter.ui.activity.DispatcherActivity</item>
+    </string-array>
+    <string-array name="need_hide_title_packages">
+        <item>com.hihonor.contacts</item>
+        <item>com.android.contacts</item>
+        <item>com.android.mms</item>
+        <item>com.google.android.apps.messaging</item>
+    </string-array>
+    <string-array name="nogms_phone_clone_mapping_table">
+        <item>com.android.chrome/com.google.android.apps.chrome.Main|com.hihonor.browser/.Main</item>
+        <item>com.google.android.apps.messaging/.ui.ConversationListActivity|com.hihonor.mms/.ui.ConversationList</item>
+        <item>com.android.vending/.AssetBrowserActivity|com.hihonor.appmarket/.MainActivity</item>
+        <item>com.android.chrome/com.google.android.apps.chrome.Main|com.hihonor.browser/.Main</item>
+        <item>com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity|com.hihonor.mms/com.android.mms.ui.ConversationList</item>
+        <item>com.android.vending/com.android.vending.AssetBrowserActivity|com.hihonor.appmarket/.MainActivity</item>
+    </string-array>
+    <string-array name="operator_default_launcher">
+        <item>com.aura.oobe.vodafone</item>
+        <item>com.ironsource.appcloud.oobe.hutchison</item>
+        <item>com.iu.entel.preload</item>
+        <item>com.orange.aura.oobe</item>
+    </string-array>
+    <string-array name="oversea_component_mapping_table">
+        <item>com.hihonor.tips/com.hihonor.android.tips.DrawerDisplayActivity|com.hihonor.tips/com.hihonor.android.tips.launch.ui.SplashActivity</item>
+        <item>com.hihonor.tips/com.hihonor.android.tips.HomePageActivity|com.hihonor.tips/com.hihonor.android.tips.launch.ui.SplashActivity</item>
+        <item>com.android.mms/com.android.mms.ui.ConversationList|com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity</item>
+    </string-array>
+    <string-array name="package_mapping_table">
+        <item>com.android.contacts|com.hihonor.contacts</item>
+        <item>com.android.calendar|com.hihonor.calendar</item>
+        <item>com.android.email|com.hihonor.email</item>
+        <item>com.example.android.notepad|com.hihonor.notepad</item>
+        <item>com.android.gallery3d/com.***.gallery.app.GalleryMain|com.hihonor.photos/com.hihonor.gallery.app.GalleryMain</item>
+        <item>com.android.gallery3d|com.hihonor.photos</item>
+        <item>com.android.calculator2/com.android.calculator2.Calculator|com.hihonor.calculator/com.hihonor.calculator.Calculator</item>
+        <item>com.android.soundrecorder|com.hihonor.soundrecorder</item>
+        <item>com.android.mediacenter|com.hihonor.music</item>
+        <item>com.android.deskclock|com.hihonor.deskclock</item>
+        <item>com.android.imedia.syncplay|com.hihonor.imedia.syncplay</item>
+        <item>com.hihonor.vassistant/com.***.vassistant.ui.main.VAssistantActivity|com.hihonor.hiassistantoversea/com.hihonor.hiassistantoversea.platform.ui.mainui.activity.floatmic.FloatWindowActivity</item>
+        <item>com.android.systemui/com.android.systemui.flashlight.FlashlightActivity|com.hihonor.HnMultiScreenShot/com.android.systemui.flashlight.FlashlightActivity</item>
+        <item>com.android.hwmirror/com.android.hwmirror.Mirror|com.hihonor.mirror/com.hihonor.mirror.Mirror</item>
+        <item>com.visionobjects.calculator_***_cameron/com.visionobjects.calculator.activity.MainActivity|com.myscript.calculator.hihonor/com.myscript.calculator.BootstrapActivity</item>
+        <item>com.hihonor.contacts|com.android.contacts</item>
+        <item>com.hihonor.calendar|com.android.calendar</item>
+        <item>com.hihonor.email|com.android.email</item>
+        <item>com.hihonor.notepad|com.example.android.notepad</item>
+        <item>com.hihonor.photos|com.android.gallery3d</item>
+        <item>com.hihonor.calculator/com.***.calculator.Calculator|com.android.calculator2/com.android.calculator2.Calculator</item>
+        <item>com.hihonor.soundrecorder|com.android.soundrecorder</item>
+        <item>com.hihonor.deskclock|com.android.deskclock</item>
+        <item>com.***.imedia.syncplay|com.android.imedia.syncplay</item>
+        <item>com.***.hiassistantoversea/com.***.hiassistantoversea.platform.ui.mainui.activity.floatmic.FloatWindowActivity|com.hihonor.vassistant/com.hihonor.vassistant.ui.main.VAssistantActivity</item>
+        <item>com.***.HwMultiScreenShot/com.android.systemui.flashlight.FlashlightActivity|com.android.systemui/com.android.systemui.flashlight.FlashlightActivity</item>
+        <item>com.hihonor.mirror/com.***.mirror.Mirror|com.android.hwmirror/com.android.hwmirror.Mirror</item>
+        <item>com.myscript.calculator.***/com.myscript.calculator.BootstrapActivity|com.visionobjects.calculator_hihonor_cameron/com.visionobjects.calculator.activity.MainActivity</item>
+        <item>com.***.hidisk/com.***.hidisk.filemanager.FileManager|com.hihonor.filemanager/com.hihonor.honorcloud.filemanager.FileManager</item>
+        <item>com.***.filemanager/com.***.hidisk.filemanager.FileManager|com.hihonor.filemanager/com.hihonor.honorcloud.filemanager.FileManager</item>
+        <item>com.***.notepad|com.hihonor.notepad</item>
+        <item>com.***.photos/com.***.gallery.app.GalleryMain|com.hihonor.photos/com.hihonor.gallery.app.GalleryMain</item>
+        <item>com.***.photos|com.hihonor.photos</item>
+        <item>com.***.calendar|com.hihonor.calendar</item>
+        <item>com.hihonor.vmall/com.vmall.client.splash.fragment.SplashActivity|com.hihonor.hstore.global/com.honor.global.activity.LandingActivity</item>
+        <item>com.vmall.client|com.hihonor.vmall</item>
+        <item>com.###.android.clone/com.***.android.clone.activity.sender.ChooseReceiveSendActivity|com.hihonor.android.clone/.activity.sender.ChooseReceiveSendActivity</item>
+        <item>com.hihonor.android.clone/com.***.android.clone.activity.sender.ChooseReceiveSendActivity|com.hihonor.android.clone/.activity.sender.ChooseReceiveSendActivity</item>
+        <item>com.###.android.clone|com.hihonor.android.clone</item>
+        <item>com.***.android.tips/com.***.android.tips.DrawerDisplayActivity|com.hihonor.tips/com.hihonor.tips.launch.ui.SplashActivity</item>
+        <item>com.hihonor.mms/com.android.mms.ui.ConversationList|com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity</item>
+        <item>com.android.mms|com.hihonor.mms</item>
+        <item>com.***.contacts|com.hihonor.contacts</item>
+        <item>com.***.betaclub/com.***.betaclub.launch.CountryActivity|com.hihonor.betaclub/com.hihonor.betaclub.home.SplashActivity</item>
+        <item>com.***.betaclub/com.***.betaclub.home.SplashActivity|com.hihonor.betaclub/com.hihonor.betaclub.home.SplashActivity</item>
+        <item>com.android.mediacenter/com.android.mediacenter.PageActivity|com.***.music/com.android.mediacenter.PageActivity</item>
+        <item>com.***.mirror/com.***.mirror.main.MainActivity|com.hihonor.mirror/com.hihonor.mirror.Mirror</item>
+        <item>com.***.phoneservice/com.***.my***.ui.HwSplashActivity|com.hihonor.phoneservice/com.***.phoneservice.LaunchActivity</item>
+        <item>com.***.fans/com.***.fans.SplashActivity|com.honor.club/com.honor.club.SplashActivity</item>
+        <item>com.***.android.findmyphone/com.***.android.findmyphone.ui.findphone.FindMyPhoneActivity|com.hihonor.findmydevice/com.hihonor.findmydevice.ui.findphone.MainActivity</item>
+        <item>com.***.android.remotecontroller/com.***.android.remotecontroller.StartActivity|com.hihonor.android.remotecontroller/com.hihonor.android.remotecontroller.app.RemoteControllerActivity</item>
+        <item>com.***.android.totemweather/com.***.android.totemweather.widget.***widget.@@@WidgetWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.formerwidget.HonorWidgetWeatherProvider</item>
+        <item>com.***.android.launcher|com.hihonor.android.launcher</item>
+        <item>com.***.KoBackup/***.android.widget.WidgetProvider|com.hihonor.koBackup/com.hihonor.android.widget.WidgetProvider</item>
+        <item>com.***.localBackup/com.hihonor.android.widget.WidgetProvider|com.hihonor.koBackup/com.hihonor.android.widget.WidgetProvider</item>
+        <item>com.***.email|com.hihonor.email</item>
+        <item>com.***.deskclock|com.hihonor.deskclock</item>
+        <item>com.***.android.totemweather/com.***.android.totemweather.widget.newwidget.NewWidgetWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.formerwidget.HonorWidgetWeatherProvider</item>
+        <item>com.***.notepad/com.***.android.notepad.widget.TodosWidgetProvider|com.hihonor.calendar/com.hihonor.calendar.widget.task.TaskWidgetProvider</item>
+        <item>com.hihonor.android.thememanager/com.hihonor.android.thememanager.PageActivity|com.***.android.thememanager/com.***.android.thememanager.mvp.view.activity.onlinebase.PageActivity</item>
+    </string-array>
+    <integer-array name="random_time_sec">
+        <item>300000</item>
+        <item>900000</item>
+        <item>1800000</item>
+        <item>3600000</item>
+        <item>86400000</item>
+    </integer-array>
+    <string-array name="recommendations_item_info">
+        <item>com.android.contacts/com.android.contacts.activities.DialtactsActivity</item>
+        <item>com.hihonor.contacts/com.android.contacts.activities.DialtactsActivity</item>
+        <item>com.hihonor.mms/com.android.mms.ui.ConversationList</item>
+        <item>com.android.contacts/com.android.contacts.activities.PeopleActivity</item>
+        <item>com.hihonor.contacts/com.android.contacts.activities.PeopleActivity</item>
+        <item>com.android.calculator2/com.android.calculator2.Calculator</item>
+        <item>com.hihonor.calculator/com.hihonor.calculator.Calculator</item>
+        <item>com.android.calendar/com.android.calendar.AllInOneActivity</item>
+        <item>com.hihonor.calendar/com.android.calendar.AllInOneActivity</item>
+        <item>com.android.deskclock/com.android.deskclock.AlarmsMainActivity</item>
+        <item>com.hihonor.deskclock/com.android.deskclock.AlarmsMainActivity</item>
+        <item>com.example.android.notepad/com.example.android.notepad.NotePadActivity</item>
+        <item>com.hihonor.notepad/com.example.android.notepad.NotePadActivity</item>
+    </string-array>
+    <string-array name="replace_icon_mapping_table">
+        <item>com.hihonor.systemmanager|com.hihonor.devicemanager/.mainscreen.MainScreenActivity</item>
+        <item>com.hihonor.findmydevice|com.hihonor.devicefinder/com.hihonor.findmydevice.ui.findphone.MainActivity</item>
+    </string-array>
+    <string-array name="replace_widgets_mapping_table">
+        <item>com.hihonor.notepad/com.hihonor.android.notepad.widget.TodoSmallCardProvider|com.hihonor.calendar/com.hihonor.calendar.widget.task.TaskSmallCardProvider</item>
+        <item>com.hihonor.notepad/com.hihonor.android.notepad.widget.TodoMidCardProvider|com.hihonor.calendar/com.hihonor.calendar.widget.task.TaskMidCardProvider</item>
+        <item>com.hihonor.notepad/com.hihonor.android.notepad.widget.TodoBigCardProvider|com.hihonor.calendar/com.hihonor.calendar.widget.task.TaskBigCardProvider</item>
+        <item>com.hihonor.notepad/com.hihonor.android.notepad.widget.TodosWidgetProvider|com.hihonor.calendar/com.hihonor.calendar.widget.task.TaskWidgetProvider</item>
+    </string-array>
+    <string-array name="rom_update_mapping_table">
+        <item>com.***.camera|com.hihonor.camera</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.WeatherHome|com.hihonor.android.totemweather/com.hihonor.android.totemweather.WeatherHome</item>
+        <item>com.hihonor.calculator/com.***.calculator.Calculator|com.hihonor.calculator/com.hihonor.calculator.Calculator</item>
+        <item>com.hihonor.compass/com.***.compass.MainActivity|com.hihonor.compass/com.hihonor.compass.MainActivity</item>
+        <item>com.hihonor.systemmanager/com.***.systemmanager.mainscreen.MainScreenActivity|com.hihonor.systemmanager/com.hihonor.systemmanager.mainscreen.MainScreenActivity</item>
+        <item>com.***.HwMultiScreenShot/com.android.systemui.flashlight.FlashlightActivity|com.hihonor.HnMultiScreenShot/com.android.systemui.flashlight.FlashlightActivity</item>
+        <item>com.***.gameperceptio/com.***.gameperceptio.newlogin.ui.login.NewLoginActivity|com.hihonor.gameperceptio/com.hihonor.gameperceptio.newlogin.ui.login.NewLoginActivity</item>
+        <item>com.***.camera/com.***.camera|com.hihonor.camera/com.hihonor.camera</item>
+        <item>com.***.mirror/com.***.mirror.Mirror|com.hihonor.mirror/com.hihonor.mirror.Mirror</item>
+        <item>com.hihonor.photos/com.***.gallery.app.GalleryMain|com.hihonor.photos/com.hihonor.gallery.app.GalleryMain</item>
+        <item>com.***.android.remotecontroller/com.***.android.remotecontroller.app.RemoteControllerActivity|com.hihonor.android.remotecontroller/com.hihonor.android.remotecontroller.app.RemoteControllerActivity</item>
+        <item>com.***.betaclub/com.***.betaclub.home.SplashActivity|com.hihonor.betaclub/com.hihonor.betaclub.home.SplashActivity</item>
+        <item>com.***.filemanager|com.hihonor.filemanager</item>
+        <item>com.***.filemanager/com.***.hidisk.filemanager.FileManager|com.hihonor.filemanager/com.hihonor.honorcloud.filemanager.FileManager</item>
+        <item>com.***.android.remotecontroller/com.***.android.remotecontroller.app.RemoteControllerActivity|com.hihonor.android.remotecontroller/com.hihonor.android.remotecontroller.app.RemoteControllerActivity</item>
+        <item>com.hihonor.hnoffice/com.yozo.office.LauncherActivity|com.hihonor.hnofficelauncher/com.hihonor.hnofficelauncher.MainActivity</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.widget.honorimmersion.HonorImmersionProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.honorimmersion.HonorImmersionProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.widget.honorcard.HonorCardProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.honorcard.HonorCardProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.card.small.SmallCardWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.card.small.SmallCardWeatherProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.card.medium.MediumCardWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.card.medium.MediumCardWeatherProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.card.large.LargeCardWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.card.mini.MiniCardWeatherProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.card.xlarge.XLargeCardWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.card.large.LargeCardWeatherProvider</item>
+        <item>com.hihonor.koBackup/com.***.android.widget.WidgetProvider|com.hihonor.koBackup/com.hihonor.android.widget.WidgetProvider</item>
+        <item>com.hihonor.android.launcher/com.***.android.launcher.widget.OneKeyCleanWidget|com.hihonor.android.launcher/com.hihonor.android.launcher.widget.OneKeyCleanWidget</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.widget.honorwidget.HonorWidgetWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.honorwidget.HonorWidgetWeatherProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.widget.mulanwidget.MulanWidgetWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.mulanwidget.MulanWidgetWeatherProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.widget.***widget.@@@WidgetWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.formerwidget.HonorWidgetWeatherProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.widget.aodwidget.AodWidgetWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.aodwidget.AodWidgetWeatherProvider</item>
+        <item>com.hihonor.android.totemweather/com.***.android.totemweather.widget.simplewidget.SimpleWidgetWeatherProvider|com.hihonor.android.totemweather/com.hihonor.android.totemweather.widget.simplewidget.SimpleWidgetWeatherProvider</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Use home screen wallpaper</item>
+        <item>Use other wallpapers</item>
+    </string-array>
+    <string-array name="service_center_mapping_class_table">
+        <item>com.hihonor.servicecenter/com.hihonor.servicecardcenter.feature.express.presentation.widget.ExpressNormalAppWidgetProvider|com.hihonor.hiboard/com.hihonor.express.presentation.widget.ExpressNormalAppWidgetProvider</item>
+        <item>com.hihonor.servicecenter/com.hihonor.servicecardcenter.feature.express.presentation.widget.ExpressBiggerAppWidgetProvider|com.hihonor.hiboard/com.hihonor.express.presentation.widget.ExpressBiggerAppWidgetProvider</item>
+    </string-array>
+    <string-array name="simpleIconBgArray">
+        <item>bg_darkblue</item>
+        <item>bg_olive</item>
+        <item>bg_purple</item>
+        <item>bg_red</item>
+    </string-array>
+    <string-array name="simple_launcher_select_dialog_pkg_table">
+        <item>com.ss.android.ugc.aweme</item>
+        <item>com.tencent.mm</item>
+        <item>com.smile.gifmaker</item>
+        <item>com.kuaishou.nebula</item>
+        <item>com.ss.android.ugc.aweme.lite</item>
+        <item>com.phoenix.read</item>
+        <item>com.tencent.tmgp.pubgmhd</item>
+        <item>com.dragon.read</item>
+        <item>com.tencent.tmgp.sgame</item>
+        <item>com.xunmeng.pinduoduo</item>
+        <item>com.ss.android.article.video</item>
+        <item>com.baidu.searchbox</item>
+        <item>com.autonavi.minimap</item>
+        <item>com.hihonor.contacts</item>
+        <item>com.xingin.xhs</item>
+        <item>com.hihonor.baidu.browser</item>
+        <item>com.cat.readall</item>
+        <item>com.netease.party.honor</item>
+        <item>com.xs.fm</item>
+    </string-array>
+    <string-array name="widgetcard_size">
+        <item>com.android.systemui</item>
+    </string-array>
+    <string-array name="widgetcard_whitelist">
+        <item>com.hihonor.assistant</item>
+        <item>com.hihonor.notepad</item>
+        <item>com.hihonor.systemmanager</item>
+        <item>com.hihonor.email</item>
+        <item>com.hihonor.parentcontrol</item>
+        <item>com.hihonor.contacts</item>
+        <item>com.hihonor.calendar</item>
+        <item>com.hihonor.deskclock</item>
+        <item>com.hihonor.android.totemweather</item>
+        <item>com.hihonor.photos</item>
+        <item>com.hihonor.filemanager</item>
+        <item>com.hihonor.camera</item>
+        <item>com.hihonor.magichome</item>
+        <item>com.hihonor.tips</item>
+        <item>com.android.systemui</item>
+        <item>com.hihonor.backscreenwallpaper</item>
+        <item>com.hihonor.android.launcher</item>
+        <item>com.hihonor.servicecenter</item>
+        <item>com.hihonor.wallpapereditor</item>
+        <item>com.hihonor.health</item>
+    </string-array>
+</resources>

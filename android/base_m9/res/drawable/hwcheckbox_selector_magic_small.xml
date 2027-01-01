@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:state_checked="true" android:drawable="@drawable/hwcheckbox_vector_on_disable_small" />
+    <item android:state_enabled="false" android:state_checked="false" android:drawable="@drawable/hwcheckbox_vector_off_disable_small" />
+    <item android:state_checked="true" android:id="@id/checked" android:drawable="@drawable/hwcheckbox_vector_on_small" />
+    <item android:id="@id/unchecked" android:drawable="@drawable/hwcheckbox_vector_off_small" />
+    <transition android:drawable="@drawable/hwcheckbox_off2on_small" android:toId="@id/checked" android:fromId="@id/unchecked" />
+    <transition android:drawable="@drawable/hwcheckbox_on2off_small" android:toId="@id/unchecked" android:fromId="@id/checked" />
+</animated-selector>

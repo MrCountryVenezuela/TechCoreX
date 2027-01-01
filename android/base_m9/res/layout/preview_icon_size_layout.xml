@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.iconsize.PreviewIconSizeRootView android:id="@id/frame_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto" xmlns:androidhnext="http://schemas.android.com/apk/res/androidhnext" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/background_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <RelativeLayout android:id="@id/progressbarLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.hihonor.uikit.phone.hwprogressbar.widget.HwProgressBar android:id="@id/progressbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="@style/CustomProgressBar" />
+    </RelativeLayout>
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/mask_image" android:background="@drawable/preview_top_title_mask" android:layout_width="match_parent" android:layout_height="80.0dp" />
+    <com.hihonor.android.launcher.iconsize.PreviewBottomSheet android:gravity="bottom" android:id="@id/bottomsheet_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:hwDragContentView="@id/drag_view" app:hwDragView="@id/drag_view" app:hwEnableManualSheetHeight="true" app:hwEnableSafeBottom="false" app:hwEnableSafeHorizontal="false" app:hwFixedMinibar="true" app:hwIndicatorColor="@android:color/transparent" app:hwInitialState="collapsed" app:hwMainContentView="@id/main_content" app:hwMinbarView="@id/toolbar">
+        <com.hihonor.android.launcher.iconsize.PreviewIconSizeDragLayer android:id="@id/main_content" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.hihonor.android.launcher.iconsize.PreviewGridPagedWorkspace android:id="@id/workspace" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" launcher:defaultScreen="2" launcher:pageSpacing="@dimen/workspace_page_spacing" launcher:scrollIndicatorPaddingLeft="@dimen/workspace_divider_padding_left" launcher:scrollIndicatorPaddingRight="@dimen/workspace_divider_padding_right" />
+        </com.hihonor.android.launcher.iconsize.PreviewIconSizeDragLayer>
+        <LinearLayout android:orientation="vertical" android:id="@id/drag_view" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/preview_bottom_panel_content" />
+        </LinearLayout>
+    </com.hihonor.android.launcher.iconsize.PreviewBottomSheet>
+    <com.hihonor.android.launcher.iconsize.PreviewIconSizeToolbar android:id="@id/toolbar" android:background="@color/badge_color" android:paddingTop="@dimen/preview_toolbar_padding_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="?androidhnext:maxPaddingEnd" androidhnext:hwToolbarIconColor="@color/magic_color_primary_translucent" />
+</com.hihonor.android.launcher.iconsize.PreviewIconSizeRootView>

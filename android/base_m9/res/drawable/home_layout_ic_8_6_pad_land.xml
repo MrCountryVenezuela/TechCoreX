@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/ic_layout_8_6_select_pad_land" />
+    <item android:drawable="@drawable/ic_layout_8_6_unselect_pad_land" />
+</selector>

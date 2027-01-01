@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/loading_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/loading_icon" android:layout_width="@dimen/wisdom_layout_loading_icon_size" android:layout_height="@dimen/wisdom_layout_loading_icon_size" app:lottie_autoPlay="false" app:lottie_loop="true" />
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_loading_applying" android:visibility="gone" android:layout_width="@dimen/loading_dialog_static_safe_width" android:layout_height="@dimen/wisdom_layout_loading_icon_size">
+        <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_width="@dimen/widget_card_42dp" android:layout_height="@dimen/widget_card_42dp" android:src="@drawable/loading_dialog_static_icon" />
+        <com.hihonor.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_subtitle3" android:textColor="@color/magic_primary_inverse" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_small" android:text="@string/loading_dialog_applying" android:shadowColor="@color/icon_hover_enter_bgcolor" android:shadowDy="1.0" android:shadowRadius="1.0" />
+    </LinearLayout>
+</FrameLayout>

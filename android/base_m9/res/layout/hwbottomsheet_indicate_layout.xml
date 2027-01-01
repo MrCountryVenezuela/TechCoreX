@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.uikit.hwbottomsheet.widget.DragOuterLayoutView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwbottomsheet.widget.IndicateView android:layout_gravity="center_horizontal" android:id="@id/sheet_indicate" android:layout_width="match_parent" android:layout_height="@dimen/hwbottomsheet_indicate_height" />
+</com.hihonor.uikit.hwbottomsheet.widget.DragOuterLayoutView>

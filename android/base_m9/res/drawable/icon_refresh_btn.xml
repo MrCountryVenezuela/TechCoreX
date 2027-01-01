@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="@dimen/wisdom_icon_top_margin_pad_land" android:width="@dimen/wisdom_icon_top_margin_pad_land" />
+            <solid android:color="@color/magic_color_theme_refresh_icon_bg" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/magic_corner_radius_large" android:width="@dimen/magic_corner_radius_large">
+        <drawable android:height="@dimen/magic_corner_radius_large" android:width="@dimen/magic_corner_radius_large" app:firstLayerColor="@color/magic_color_theme_refresh_icon_fg" app:iconSrc="@drawable/icsvg_public_toolbar_refresh" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

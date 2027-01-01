@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="add_app_grid_padding">@androidhnext:dimen/padding_l</dimen>
+    <dimen name="app_icon_text_size">12.0dp</dimen>
+    <dimen name="apps_customize_pageLayoutPaddingBottom">10.0dp</dimen>
+    <dimen name="button_bar_height_plus_padding">112.0dp</dimen>
+    <dimen name="celllayout_horizon_padding">@androidhnext:dimen/padding_l</dimen>
+    <dimen name="celllayout_vertical_padding_bottom">@androidhnext:dimen/padding_l</dimen>
+    <dimen name="delete_zone_height">36.0dp</dimen>
+    <dimen name="folderadd_item_height">100.0dp</dimen>
+    <dimen name="hotseat_cell_height">112.0dp</dimen>
+    <dimen name="overview_panel_padding">36.0dp</dimen>
+    <dimen name="popup_window_text_size">34.0px</dimen>
+    <dimen name="sping_loaded_translate_y">70.0dp</dimen>
+</resources>

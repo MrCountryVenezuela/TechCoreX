@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:topLeftRadius="@dimen/magic_corner_radius_clicked" android:topRightRadius="@dimen/magic_corner_radius_clicked" />
+            <solid android:color="@color/textfield_linear_effect_bg_dark" />
+        </shape>
+    </item>
+    <item android:gravity="bottom" android:drawable="@drawable/hwedittext_default_linear_press_magic_dark_drawable" />
+</layer-list>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Atopouse %1$d app</item>
+        <item quantity="other">Atopáronse %1$d apps</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d aplicación engadida a %2$s.</item>
+        <item quantity="other">%1$d aplicacións engadidas a %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Arrastrando %d aplicación</item>
+        <item quantity="other">Arrastrando %d aplicacións</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d aplicación colocada na pantalla de inicio</item>
+        <item quantity="other">%d aplicacións colocadas na pantalla de inicio</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s colocouse na pantalla de inicio %2$d, na %3$s, %4$s</item>
+        <item quantity="other">%1$s colocouse na pantalla de inicio %2$d, na %3$s, %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplicación</item>
+        <item quantity="other">%1$d aplicacións</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d notificación</item>
+        <item quantity="other">%1$d notificacións</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d notificación</item>
+        <item quantity="other">%1$s, %2$s, %3$d notificacións</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Columna %d</item>
+        <item quantity="other">Columna %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Fila %d</item>
+        <item quantity="other">Fila %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Arrastre %1$s á posición %2$d do menú.</item>
+        <item quantity="other">Arrastre %1$s á posición %2$d do menú.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificación nova</item>
+        <item quantity="other">%d notificacións novas</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d notificación</item>
+        <item quantity="other">%1$s, %2$d notificacións</item>
+    </plurals>
+</resources>

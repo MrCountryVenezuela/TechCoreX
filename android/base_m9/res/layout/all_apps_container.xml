@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.drawer.AllAppsRecyclerViewContainerView android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.launcher.drawer.AllAppsRecyclerView android:layout_gravity="center|top" android:id="@id/apps_list_view" android:focusable="true" android:scrollbars="none" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.hihonor.android.launcher.alphaindex.AlphaIndexViewGroup android:layout_gravity="end|center" android:id="@id/apps_letter_view" android:layout_width="@dimen/custom_container_fastscroll_thumb_width" android:layout_height="@dimen/custom_container_fastscroll_thumb_height" />
+</com.hihonor.android.launcher.drawer.AllAppsRecyclerViewContainerView>

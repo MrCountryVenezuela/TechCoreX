@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/hnseekbar_corner_radius_progressbar_minuteness" android:bottomLeftRadius="@dimen/hnseekbar_corner_radius_progressbar_minuteness" />
+    <size android:height="@dimen/hnseekbar_bg_height_minuteness" />
+    <solid android:color="@color/magic_accent" />
+</shape>

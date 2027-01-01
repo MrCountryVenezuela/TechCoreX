@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Linggo</item>
+        <item>Lunes</item>
+        <item>Martes</item>
+        <item>Miyerkules</item>
+        <item>Huwebes</item>
+        <item>Biyernes</item>
+        <item>Sabado</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Gamitin ang wallpaper ng home screen</item>
+        <item>Gumamit ng iba pang mga wallpaper</item>
+    </string-array>
+</resources>

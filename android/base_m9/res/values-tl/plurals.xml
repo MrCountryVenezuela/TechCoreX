@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d app ang nakita</item>
+        <item quantity="other">%1$d (na) app ang nakita</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d application ang naidagdag sa %2$s.</item>
+        <item quantity="other">%1$d (na) application ang naidagdag sa %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Dina-drag ang %d app</item>
+        <item quantity="other">Dina-drag ang %d (na) app</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d app ang inilagay sa home screen</item>
+        <item quantity="other">%d na app ang inilagay sa home screen</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">Inilagay ang %1$s sa home screen %2$d sa %3$s %4$s</item>
+        <item quantity="other">Inilagay ang %1$s sa home screen %2$d sa %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d (na) app</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d (na) notification</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d notification</item>
+        <item quantity="other">%1$s, %2$s, %3$d (na) notification</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Column %d</item>
+        <item quantity="other">Column %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Row %d</item>
+        <item quantity="other">Row %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">I-drag ang %1$s sa posisyon %2$d sa dock.</item>
+        <item quantity="other">I-drag ang %1$s sa posisyon %2$d sa dock.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d bagong notification</item>
+        <item quantity="other">%d na bagong notification</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d notification</item>
+        <item quantity="other">%1$s, %2$d (na) notification</item>
+    </plurals>
+</resources>

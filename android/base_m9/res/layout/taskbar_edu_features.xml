@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center|bottom" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.hwviewpager.widget.HwViewPager android:id="@id/taskbar_edu_features_view_pager" android:layout_width="@dimen/taskbar_edu_features_bubble_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_large_2" />
+    <com.hihonor.uikit.hwdotspageindicator.widget.HwDotsPageIndicator android:layout_gravity="center" android:id="@id/taskbar_edu_features_indicator" android:layout_width="72.0dp" android:layout_height="@dimen/taskbar_edu_features_indicator_height" android:layout_marginTop="@dimen/magic_dimens_element_vertical_middle" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_large" app:hwIsAutoPlay="false" />
+</LinearLayout>

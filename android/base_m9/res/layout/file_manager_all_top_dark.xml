@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/file_manager_center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_horizontal" android:id="@id/file_manager_view_mid" android:layout_width="@dimen/hwlistpattern_item_margin_32" android:layout_height="@dimen/hwlistpattern_item_margin_32" android:src="@drawable/file_manager_two" android:alpha="0.3" />
+        <com.hihonor.uikit.hwimageview.widget.HwImageView android:id="@id/calendars_card_view_top_2" android:background="@drawable/file_manager_top" android:layout_width="match_parent" android:layout_height="@dimen/yoyo_ui_8dp" android:layout_marginTop="@dimen/yoyo_ui_8dp" android:layout_below="@id/file_manager_view_mid" android:alpha="0.1" android:layout_marginStart="@dimen/app_card_customize_padding" android:layout_marginEnd="@dimen/app_card_customize_padding" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/hwcheckbox_normal_size" android:width="@dimen/hwcheckbox_normal_size" android:viewportWidth="96.0" android:viewportHeight="96.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/magic_color_bg_dark" android:pathData="M12,25 c 0,-7.2 5.8,-13 13,-13 h46 c 7.2,0 13,5.8 13,13 v46 c 0,7.2 -5.8,13 -13,13 H25 c                           -7.2,0 -13,-5.8 -13,-13 V25z" android:fillAlpha="@dimen/hwcheckbox_magic_normal_bg_alpha" />
+    <path android:fillColor="@color/magic_color_fg_dark" android:pathData="M72,8 c 8.8,0 16,7.2 16,16 v48 c 0,8.8 -7.2,16 -16,16 H24 c -8.8,0 -16,-7.2 -16,-16 V24 c                           0,-8.8 7.2,-16 16,-16 H72z M71,12 H25 c -7.2,0 -13,5.8 -13,13 l 0,0 v46 c 0,7.2 5.8,13 13,                           13 l 0,0 h46 c 7.2,0 13,-5.8 13,-13 l 0,0 V25 C 84,17.8 78.2,12 71,12 L 71,12z" android:fillAlpha="@dimen/hwcheckbox_magic_normal_bg_alpha" />
+</vector>

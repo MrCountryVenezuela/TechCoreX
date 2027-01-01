@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg_light">#EEF5FF</color>
+    <color name="splash_bg_dark">#060A14</color>
+    <color name="techcore_cyan">#38BDF8</color>
+    <color name="techcore_indigo">#1E3A8A</color>
+</resources>

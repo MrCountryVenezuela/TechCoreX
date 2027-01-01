@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurBasePattern android:id="@id/hn_blur_pattern" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurTopContainer android:id="@id/hn_blur_top_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.android.widget.HwToolbar android:id="@id/hn_blur_toolbar" android:background="@color/magic_color_bg_cardview" android:layout_width="match_parent" android:layout_height="@dimen/hwtoolbar_height" />
+    </com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurTopContainer>
+    <com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurBottomContainer android:id="@id/hn_blur_bottom_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.hihonor.uikit.phone.hnblurbasepattern.widget.HnBlurBasePattern>

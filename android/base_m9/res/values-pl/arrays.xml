@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>niedziela</item>
+        <item>poniedziałek</item>
+        <item>wtorek</item>
+        <item>środa</item>
+        <item>czwartek</item>
+        <item>piątek</item>
+        <item>sobota</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Użyj tapety ekranu głównego</item>
+        <item>Użyj innych tapet</item>
+    </string-array>
+</resources>

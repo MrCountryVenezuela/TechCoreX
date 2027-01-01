@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.extension.hntaskbar.RecentLinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.HotseatCellLayout android:gravity="center" android:layout_gravity="bottom" android:id="@id/recent_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceHasOverlappingRendering="false" launcher:cellHeight="@dimen/hotseat_cell_height" launcher:cellWidth="@dimen/hotseat_cell_width" launcher:heightGap="0.0dp" launcher:isHotseat="true" launcher:maxGap="0.0dp" launcher:widthGap="0.0dp" />
+    <com.hihonor.android.launcher.AllAppIcon android:gravity="center" android:id="@id/all_app_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.hihonor.android.launcher.extension.hntaskbar.RecentLinearLayout>

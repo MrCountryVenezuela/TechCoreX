@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="config_calculate_two_line">false</bool>
+    <bool name="config_dockIcon_zoom">false</bool>
+    <bool name="config_enableTaskSnapshotPreloading">true</bool>
+    <bool name="config_hardwareAccelerated">true</bool>
+    <bool name="config_largeHeap">false</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="config_shrink_hot_area">true</bool>
+    <bool name="config_shrink_hot_area_fold">true</bool>
+    <bool name="config_uninstall_visible">false</bool>
+    <bool name="config_useDropTargetDownTransition">true</bool>
+    <bool name="config_workspaceFadeAdjacentScreens">false</bool>
+    <bool name="floating_rotation_button_position_left">true</bool>
+    <bool name="hwedittext_is_single_line">false</bool>
+    <bool name="ispad">false</bool>
+    <bool name="mtrl_btn_textappearance_all_caps">true</bool>
+    <bool name="navi_bar_on_right_when_land">true</bool>
+    <bool name="notification_badging_enabled">true</bool>
+    <bool name="simple_cache_enable_im_memory">false</bool>
+</resources>

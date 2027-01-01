@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>રવિવાર</item>
+        <item>સોમવાર</item>
+        <item>મંગળવાર</item>
+        <item>બુધવાર</item>
+        <item>ગુરુવાર</item>
+        <item>શુક્રવાર</item>
+        <item>શનિવાર</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>હોમ સ્ક્રીન વોલપેપરનો ઉપયોગ કરો</item>
+        <item>અન્ય વોલપેપરનો ઉપયોગ કરો</item>
+    </string-array>
+</resources>

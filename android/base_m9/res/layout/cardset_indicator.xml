@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hnmultistackview.widget.HnStackViewIndicator android:id="@id/card_indicator" android:layout_width="@dimen/card_indicator_width" android:layout_height="match_parent" android:layout_alignParentEnd="true" />
+    <com.hihonor.android.launcher.cardset.view.HnCardSetStackView android:id="@id/card_stack_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/card_indicator_title_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/card_stack_view" android:layout_alignParentBottom="true">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body3" android:textColor="?android:textColorPrimary" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/card_indicator_title_sub" android:layout_width="wrap_content" android:layout_height="match_parent" android:singleLine="true" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body3" android:textColor="?android:textColorPrimary" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/card_indicator_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:singleLine="true" />
+    </LinearLayout>
+</RelativeLayout>

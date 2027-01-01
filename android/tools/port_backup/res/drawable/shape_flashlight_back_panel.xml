@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/magic_cube_system_control_panel_black_color" />
+    <corners android:radius="@dimen/system_magic_control_center_radius_large" />
+    <size android:height="66.0dp" android:width="66.0dp" />
+</shape>

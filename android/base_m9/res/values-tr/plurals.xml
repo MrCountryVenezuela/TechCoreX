@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d uygulama bulundu</item>
+        <item quantity="other">%1$d uygulama bulundu</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">"%1$d uygulamaları %2$s'e eklendi."</item>
+        <item quantity="other">"%1$d uygulamaları %2$s'e eklendi."</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d uygulama sürükleniyor</item>
+        <item quantity="other">%d uygulama sürükleniyor</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">Başlangıç ekranında %d uygulama bulunuyor</item>
+        <item quantity="other">Başlangıç ekranında %d uygulama bulunuyor</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s uygulaması başlangıç ekranına yerleştirildi, %2$d uygulama ise %3$s %4$s bölümünde yer alıyor</item>
+        <item quantity="other">%1$s uygulaması başlangıç ekranına yerleştirildi, %2$d uygulama ise %3$s %4$s bölümünde yer alıyor</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d uygulama</item>
+        <item quantity="other">%1$d uygulama</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d bildirim</item>
+        <item quantity="other">%1$d bildirim</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d bildirim</item>
+        <item quantity="other">%1$s, %2$s, %3$d bildirim</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">%d. sütun</item>
+        <item quantity="other">%d. sütun</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">%d. satır</item>
+        <item quantity="other">%d. satır</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">%1$s öğesini çekmecedeki %2$d konumuna yerleştirmek için sürükleyin.</item>
+        <item quantity="other">%1$s öğesini çekmecedeki %2$d konumuna yerleştirmek için sürükleyin.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d bildirim</item>
+        <item quantity="other">%1$s, %2$d bildirim</item>
+    </plurals>
+</resources>

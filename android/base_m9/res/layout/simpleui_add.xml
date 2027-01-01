@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.newsimpleui.SimpleUiAddButton android:id="@id/simple_add_button_view" android:focusable="true" style="@style/WorkspaceIcon.AppInFolder"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto" />

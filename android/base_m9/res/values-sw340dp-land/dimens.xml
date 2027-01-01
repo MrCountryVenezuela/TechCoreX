@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bar_height">48.0dp</dimen>
+    <dimen name="button_bar_height">80.0dp</dimen>
+    <dimen name="button_bar_height_bottom_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="button_bar_height_plus_padding">80.0dp</dimen>
+    <dimen name="button_bar_width_left_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="button_bar_width_right_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="hotseat_cell_height">60.0dp</dimen>
+    <dimen name="hotseat_height_gap">0.0dp</dimen>
+    <dimen name="hotseat_width_gap">0.0dp</dimen>
+    <dimen name="workspace_bottom_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="workspace_left_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="workspace_right_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="workspace_top_padding">@androidhnext:dimen/padding_m</dimen>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d መተግበሪያ ተገኝቷል</item>
+        <item quantity="other">%1$d መተግበሪያዎች ተገኝተዋል</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d መተግበሪያ ወደ %2$s ታክሏል።</item>
+        <item quantity="other">%1$d መተግበሪያዎች ወደ %2$s ታክሏል።</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d መተግበሪያን በመጎተት ላይ</item>
+        <item quantity="other">የ %d መተግበሪያዎችን በመጎተት ላይ</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">መተግበሪያ %d በመነሻ ገጽ-ማያ ላይ ተቀምጧል</item>
+        <item quantity="other">መተግበሪያዎች %d በመነሻ ገጽ-ማያ ላይ ተቀምጠዋል</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s በመነሻ ገጽ-ማያ %2$d በ %3$s %4$s ላይ ተቀምጧል</item>
+        <item quantity="other">%1$s በመነሻ ገጽ-ማያ %2$d በ %3$s %4$s ላይ ተቀምጧል</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d መተግበሪያ</item>
+        <item quantity="other">%1$d መተግበሪያዎች</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d ማሳወቂያ</item>
+        <item quantity="other">%1$d ማሳወቂያዎች</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s፣ %2$s፣ %3$d ማሳወቂያ</item>
+        <item quantity="other">%1$s፣ %2$s፣ %3$d ማሳወቂያዎች</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">አምድ %d</item>
+        <item quantity="other">አምድ %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">ረድፍ %d</item>
+        <item quantity="other">ረድፍ %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">በመትከያው ላይ %1$sን ወደ የ%2$d ቦታ ይጎትቱት።</item>
+        <item quantity="other">በመትከያው ላይ %1$sን ወደ የ%2$d ቦታ ይጎትቱት።</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d አዲስ ማሳወቂያዎች</item>
+        <item quantity="other">%d አዲስ ማሳወቂያዎች</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s፣ %2$d ማሳወቂያ</item>
+        <item quantity="other">%1$s፣ %2$d ማሳወቂያዎች</item>
+    </plurals>
+</resources>

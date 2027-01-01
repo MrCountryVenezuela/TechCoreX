@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="launcher">
+            <animator name="parasForPad">
+                <parameter name="maxStiff" val="400" />
+                <parameter name="minStiff" val="300" />
+                <parameter name="damping" val="35" />
+                <parameter name="maxStiffForLand" val="240" />
+                <parameter name="minStiffForLand" val="200" />
+                <parameter name="dampingForLand" val="30" />
+            </animator>
+            <animator name="parasForPhone">
+                <parameter name="maxStiff" val="430" />
+                <parameter name="minStiff" val="330" />
+                <parameter name="damping" val="35" />
+            </animator>
+            <animator name="parasForAll">
+                <parameter name="stiffStart" val="222" />
+            </animator>
+        </target>
+    </level>
+</scene>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="3162.0px" android:layout_height="3162.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/share_picture_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:id="@id/share_picture_blur_bg" android:background="@drawable/watermark_black_bg" android:layout_width="match_parent" android:layout_height="2902.0px" />
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d application ajoutée à %2$s.</item>
+        <item quantity="other">%1$d applications ajoutées à %2$s.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+</resources>

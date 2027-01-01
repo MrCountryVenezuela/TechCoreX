@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d ਐਪ ਲੱਭਿਆ ਹੈ</item>
+        <item quantity="other">%1$d ਐਪ ਲੱਭੇ ਹਨ</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">"%1$d ਐਪ ਨੂੰ %2$s 'ਤੇ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ।"</item>
+        <item quantity="other">"%1$d ਐਪਲੀਕੇਸ਼ਨਾਂ ਨੂੰ %2$s 'ਤੇ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ।"</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d ਐਪ ਨੂੰ ਡ੍ਰੈਗ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</item>
+        <item quantity="other">%d ਐਪਾਂ ਨੂੰ ਡ੍ਰੈਗ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">"%d ਐਪ ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਰੱਖਿਆ ਗਿਆ ਹੈ"</item>
+        <item quantity="other">"%d ਐਪਾਂ ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਰੱਖਿਆ ਗਿਆ ਹੈ"</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">"%1$s ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ %2$d 'ਤੇ %3$s %4$s 'ਤੇ ਰੱਖਿਆ ਗਿਆ ਹੈ"</item>
+        <item quantity="other">"%1$s ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ %2$d 'ਤੇ %3$s %4$s 'ਤੇ ਰੱਖਿਆ ਗਿਆ ਹੈ"</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d ਐਪ</item>
+        <item quantity="other">%1$d ਐਪਾਂ</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d ਸੂਚਨਾ</item>
+        <item quantity="other">%1$d ਸੂਚਨਾਵਾਂ</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d ਸੂਚਨਾ</item>
+        <item quantity="other">%1$s, %2$s, %3$d ਸੂਚਨਾਵਾਂ</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">ਕਾਲਮ %d</item>
+        <item quantity="other">ਕਾਲਮ %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">ਕਤਾਰ %d</item>
+        <item quantity="other">ਕਤਾਰ %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">ਡੌਕ ਵਿੱਚ %1$s ਨੂੰ ਖਿੱਚ ਕੇ %2$d ਸਥਿਤੀ ਵਿੱਚ ਲਿਆਓ।</item>
+        <item quantity="other">ਡੌਕ ਵਿੱਚ %1$s ਨੂੰ ਖਿੱਚ ਕੇ %2$d ਸਥਿਤੀ ਵਿੱਚ ਲਿਆਓ।</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ਨਵੀਂ ਸੂਚਨਾ</item>
+        <item quantity="other">%d ਨਵੀਆਂ ਸੂਚਨਾਵਾਂ</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d ਸੂਚਨਾ</item>
+        <item quantity="other">%1$s, %2$d ਸੂਚਨਾਵਾਂ</item>
+    </plurals>
+</resources>

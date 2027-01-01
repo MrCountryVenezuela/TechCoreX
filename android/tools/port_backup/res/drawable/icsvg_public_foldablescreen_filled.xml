@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:height="@dimen/svg_regular_size" android:width="@dimen/svg_regular_size" android:viewportWidth="96.0" android:viewportHeight="96.0" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="firstLayer">
+        <path android:name="firstPath" android:fillColor="@color/ic_layer_03" android:pathData="M48.003,5.384c-0.186,0.001 -0.325,0.004 -0.418,0.007c-1.04,0.033 -2.077,0.191 -3.088,0.474l-27.461,7.686C12.284,14.881 9,19.211 9,24.144V82.09c0,0.82 0.112,1.636 0.333,2.426c1.34,4.787 6.306,7.581 11.093,6.241l25.688,-7.19c0.384,-0.107 0.774,-0.181 1.167,-0.222c0.16,-0.017 0.401,-0.029 0.722,-0.037V5.384z" />
+    </group>
+    <group android:name="secondLayer">
+        <path android:name="secondPath" android:fillColor="@color/ic_layer_02" android:pathData="M48,83.308V5.384l0.418,0.007c1.04,0.033 2.077,0.191 3.088,0.474l27.461,7.686c4.751,1.33 8.035,5.66 8.035,10.593V82.09c0,0.82 -0.112,1.636 -0.333,2.426c-1.34,4.787 -6.306,7.581 -11.093,6.241l-25.688,-7.19c-0.384,-0.107 -0.774,-0.181 -1.167,-0.222C48.562,83.329 48.322,83.317 48,83.308z" android:fillType="evenOdd" />
+    </group>
+    <group android:name="thirdLayer">
+        <path android:name="thirdPath" android:fillColor="@color/ic_layer_01" android:pathData="M44.496,5.865l-27.461,7.686C12.284,14.881 9,19.211 9,24.144V82.09c0,0.82 0.112,1.636 0.333,2.426c1.34,4.787 6.306,7.581 11.093,6.241l25.688,-7.19c1.234,-0.345 2.539,-0.345 3.773,0l25.688,7.19c0.79,0.221 1.606,0.333 2.426,0.333c4.971,0 9,-4.029 9,-9V24.144c0,-4.933 -3.284,-9.263 -8.035,-10.593L51.504,5.865C49.212,5.224 46.788,5.224 44.496,5.865zM49.887,11.643l27.461,7.686C79.507,19.934 81,21.902 81,24.144V82.09c0,1.657 -1.343,3 -3,3c-0.273,0 -0.545,-0.037 -0.809,-0.111l-25.688,-7.19c-2.292,-0.641 -4.716,-0.641 -7.008,0l-25.688,7.19c-1.596,0.447 -3.251,-0.485 -3.698,-2.08C15.037,82.635 15,82.363 15,82.09V24.144c0,-2.242 1.493,-4.211 3.652,-4.815l27.461,-7.686C47.347,11.298 48.653,11.298 49.887,11.643z" android:fillType="evenOdd" />
+    </group>
+</drawable>

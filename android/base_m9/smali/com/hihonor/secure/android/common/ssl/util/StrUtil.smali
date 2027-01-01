@@ -1,0 +1,30 @@
+.class public Lcom/hihonor/secure/android/common/ssl/util/StrUtil;
+.super Ljava/lang/Object;
+.source "StrUtil.java"
+
+
+# direct methods
+.method public static emptyArray([Ljava/lang/String;)Z
+    .locals 0
+
+    if-eqz p0, :cond_1
+
+    .line 14
+    array-length p0, p0
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    :goto_1
+    return p0
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/yoyo_ui_16dp" android:width="@dimen/yoyo_ui_16dp" />
+    <solid android:color="@color/magic_color_calendars_fg_circle" />
+</shape>

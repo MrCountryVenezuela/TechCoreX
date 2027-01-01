@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.quickstep.views.HnTaskView android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="4.0dp" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/recents_task_view_header" />
+    <View android:id="@id/background" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.android.quickstep.views.TaskThumbnailView android:id="@id/snapshot" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/recents_task_view_header_height" />
+    <FrameLayout android:id="@id/lock_to_app_fab" android:background="@drawable/recents_lock_to_task_button_bg" android:visibility="invisible" android:layout_width="@dimen/recents_lock_to_app_size" android:layout_height="@dimen/recents_lock_to_app_size" android:contentDescription="@string/recents_lock_to_app_button_label" android:alpha="0.0" android:translationZ="3.0dp">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center" android:layout_width="@dimen/recents_lock_to_app_icon_size" android:layout_height="@dimen/recents_lock_to_app_icon_size" android:src="@drawable/recents_lock_to_app_pin" />
+    </FrameLayout>
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/add_task" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_add_card" android:contentDescription="@string/add_apps" />
+    <com.android.quickstep.views.IconView android:id="@id/icon" android:focusable="false" android:layout_width="@dimen/task_thumbnail_icon_size" android:layout_height="@dimen/task_thumbnail_icon_size" android:importantForAccessibility="no" />
+</com.hihonor.android.launcher.quickstep.views.HnTaskView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="40.0dp" layout="@layout/pre_load_top_layout" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="?androidhnext:elementsMarginVerticalM2" android:layout_marginStart="?androidhnext:elementsMarginVerticalM2" android:layout_marginEnd="?androidhnext:elementsMarginVerticalM2" layout="@layout/pre_load_other_layout" />
+</LinearLayout>

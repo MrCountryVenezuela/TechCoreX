@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="zero">تم العثور على %1$d تطبيقات</item>
+        <item quantity="one">تم العثور على تطبيق واحد</item>
+        <item quantity="two">تم العثور على تطبيقين</item>
+        <item quantity="few">تم العثور على %1$d تطبيقات</item>
+        <item quantity="many">تم العثور على %1$d تطبيق</item>
+        <item quantity="other">تم العثور على %1$d تطبيق</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="zero">تم إضافة %1$d تطبيق إلى %2$s.</item>
+        <item quantity="one">تم إضافة %1$d تطبيق إلى %2$s.</item>
+        <item quantity="two">تم إضافة %1$d تطبيق إلى %2$s.</item>
+        <item quantity="few">تم إضافة %1$d تطبيق إلى %2$s.</item>
+        <item quantity="many">تم إضافة %1$d تطبيق إلى %2$s.</item>
+        <item quantity="other">تم إضافة %1$d تطبيق إلى %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="zero">لم تسحب أيّة أيقونة تطبيق</item>
+        <item quantity="one">تم سحب تطبيق واحد</item>
+        <item quantity="two">تم سحب تطبيقين</item>
+        <item quantity="few">تم سحب %d أيقونات تطبيق</item>
+        <item quantity="many">تم سحب %d أيقونة تطبيق</item>
+        <item quantity="other">تم سحب %d أيقونة تطبيق</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="zero">لا توجد تطبيقات تم وضعها في الشاشة الرئيسية</item>
+        <item quantity="one">تم وضع تطبيق واحد في الشاشة الرئيسية</item>
+        <item quantity="two">تم وضع تطبيقين إثنين في الشاشة الرئيسية</item>
+        <item quantity="few">تم وضع %d تطبيقات في الشاشة الرئيسية</item>
+        <item quantity="many">تم وضع %d تطبيقًا في الشاشة الرئيسية</item>
+        <item quantity="other">تم وضع %d تطبيق في الشاشة الرئيسية</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="zero">تم وضع تطبيق %1$s في الشاشة الرئيسية رقم %2$d في %3$s و%4$s</item>
+        <item quantity="one">تم وضع تطبيق %1$s في الشاشة الرئيسية رقم %2$d في %3$s و%4$s</item>
+        <item quantity="two">تم وضع تطبيق %1$s في الشاشة الرئيسية رقم %2$d في %3$s و%4$s</item>
+        <item quantity="few">تم وضع تطبيق %1$s في الشاشة الرئيسية رقم %2$d في %3$s و%4$s</item>
+        <item quantity="many">تم وضع تطبيق %1$s في الشاشة الرئيسية رقم %2$d في %3$s و%4$s</item>
+        <item quantity="other">تم وضع تطبيق %1$s في الشاشة الرئيسية رقم %2$d في %3$s و%4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="zero">لا توجد تطبيقات</item>
+        <item quantity="one">تطبيق واحد</item>
+        <item quantity="two">تطبيقان</item>
+        <item quantity="few">‏%1$d تطبيقات</item>
+        <item quantity="many">‏%1$d تطبيقًا</item>
+        <item quantity="other">‏%1$d تطبيق</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="zero">لا توجد إشعارات</item>
+        <item quantity="one">إشعار واحد</item>
+        <item quantity="two">إشعاران</item>
+        <item quantity="few">‏%1$d إشعارات</item>
+        <item quantity="many">‏%1$d إشعارًا</item>
+        <item quantity="other">‏%1$d إشعار</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="zero">إشعارات %1$s، و%2$s، و%3$d</item>
+        <item quantity="one">إشعار %1$s، و%2$s، و%3$d</item>
+        <item quantity="two">إشعارات %1$s، و%2$s، و%3$d</item>
+        <item quantity="few">إشعارات %1$s، و%2$s، و%3$d</item>
+        <item quantity="many">إشعارات %1$s، و%2$s، و%3$d</item>
+        <item quantity="other">إشعارات %1$s، و%2$s، و%3$d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="zero">العمود %d</item>
+        <item quantity="one">العمود %d</item>
+        <item quantity="two">العمود %d</item>
+        <item quantity="few">العمود %d</item>
+        <item quantity="many">العمود %d</item>
+        <item quantity="other">العمود %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="zero">الصف %d</item>
+        <item quantity="one">الصف %d</item>
+        <item quantity="two">الصف %d</item>
+        <item quantity="few">الصف %d</item>
+        <item quantity="many">الصف %d</item>
+        <item quantity="other">الصف %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="zero">اسحب %1$s إلى الموضع الـ %2$d على الشريط الجانبي.</item>
+        <item quantity="one">اسحب %1$s إلى الموضع الأول على الشريط الجانبي.</item>
+        <item quantity="two">اسحب %1$s إلى الموضع الثاني على الشريط الجانبي.</item>
+        <item quantity="few">اسحب %1$s إلى الموضع الـ %2$d على الشريط الجانبي.</item>
+        <item quantity="many">اسحب %1$s إلى الموضع الـ %2$d على الشريط الجانبي.</item>
+        <item quantity="other">اسحب %1$s إلى الموضع الـ %2$d على الشريط الجانبي.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="zero">تطبيق %1$s، ‏%2$d إشعارات</item>
+        <item quantity="one">تطبيق %1$s، إشعار واحد</item>
+        <item quantity="two">تطبيق %1$s، ‏إشعاران اثنان</item>
+        <item quantity="few">تطبيق %1$s، ‏%2$d إشعارات</item>
+        <item quantity="many">تطبيق %1$s، ‏%2$d إشعاراً</item>
+        <item quantity="other">تطبيق %1$s، ‏%2$d إشعار</item>
+    </plurals>
+</resources>

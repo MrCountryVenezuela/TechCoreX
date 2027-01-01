@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_wallpaper">"Početni ekran
+"</string>
+    <string name="lock_screen_wallpaper">Zaključani ekran</string>
+</resources>

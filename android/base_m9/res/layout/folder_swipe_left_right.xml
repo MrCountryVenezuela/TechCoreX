@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.Cling android:background="@color/custom_black_color_alpha_99" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/folder_swipe_parent_height">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/img_swipe" android:layout_width="@dimen/folder_swipe_layout_width" android:layout_height="@dimen/folder_swipe_layout_height" android:src="@drawable/folder_swipe_show" android:layout_centerInParent="true" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/txt_swipe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/folder_swipe_text_layout_top" android:text="@string/swipe_left_right" android:layout_below="@id/img_swipe" android:layout_centerHorizontal="true" android:layout_marginStart="@dimen/cust_piching_margin" android:layout_marginEnd="@dimen/cust_piching_margin" style="@style/ClingText" />
+    </RelativeLayout>
+</com.hihonor.android.launcher.Cling>

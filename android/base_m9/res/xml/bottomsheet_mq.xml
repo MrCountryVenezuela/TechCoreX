@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="bottomsheet">
+            <animator name="fling">
+                <parameter name="stiffness" val="600" />
+                <parameter name="damping" val="40" />
+                <parameter name="valueThreshold" val="0.001" />
+            </animator>
+            <animator name="appearall">
+                <parameter name="stiffness" val="695" />
+                <parameter name="damping" val="60" />
+                <parameter name="valueThreshold" val="0.001" />
+            </animator>
+            <animator name="appearhalf">
+                <parameter name="stiffness" val="750" />
+                <parameter name="damping" val="60" />
+                <parameter name="valueThreshold" val="0.001" />
+            </animator>
+            <animator name="hidden">
+                <parameter name="stiffness" val="900" />
+                <parameter name="damping" val="60" />
+                <parameter name="valueThreshold" val="0.001" />
+            </animator>
+            <animator name="bounce">
+                <parameter name="stiffness" val="500" />
+                <parameter name="damping" val="35" />
+                <parameter name="valueThreshold" val="0.001" />
+            </animator>
+        </target>
+    </level>
+</scene>

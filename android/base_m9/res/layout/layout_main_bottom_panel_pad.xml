@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:layout_gravity="bottom" android:orientation="vertical" android:paddingBottom="@dimen/custom_magic_cube_main_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="?androidhnext:elementsMarginHorizontalM2" android:paddingEnd="?androidhnext:elementsMarginHorizontalM2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res/androidhnext">
+    <com.hihonor.android.widget.Button android:textSize="@dimen/magic_text_size_body3" android:textColor="@color/magic_text_primary_inverse" android:layout_gravity="center_horizontal" android:background="@drawable/shape_wallpaper_preview" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/custom_magic_cube_top_panel_btn_height" android:text="@string/main_bottom_panel_preview_wallpaper" android:fontFamily="@string/magic_text_font_family_regular" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/main_panel_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.hihonor.android.widget.HnShadowLayout android:id="@id/main_panel_theme_shadow_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cornerRadius="@dimen/magic_corner_radius_button" app:shadowBaseType="blur" app:shadowLevel="extra_thick">
+                <LinearLayout android:id="@id/panel_theme_tv_layout" android:background="@drawable/shape_main_bottom_panel_bg" android:layout_width="@dimen/custom_magic_cube_main_bottom_theme_width" android:layout_height="@dimen/custom_magic_cube_main_bottom_theme_height" />
+            </com.hihonor.android.widget.HnShadowLayout>
+            <com.hihonor.android.widget.HnShadowLayout android:id="@id/main_panel_wallpaper_shadow_layout" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/main_bottom_panel_wallpaper" app:cornerRadius="@dimen/magic_corner_radius_button" app:shadowBaseType="blur" app:shadowLevel="extra_thick">
+                <include layout="@layout/layout_bottom_panel_wallpaper_pad" />
+            </com.hihonor.android.widget.HnShadowLayout>
+        </LinearLayout>
+        <com.hihonor.android.widget.HnShadowLayout android:id="@id/main_panel_menu_shadow_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:cornerRadius="@dimen/magic_corner_radius_button" app:shadowBaseType="blur" app:shadowLevel="extra_thick">
+            <include layout="@layout/layout_bottom_panel_menu_pad" />
+        </com.hihonor.android.widget.HnShadowLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_icon_size_settings"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:onClick="onIconSizeSettingsClick"
+        android:background="?android:attr/selectableItemBackgroundBorderless">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_icon_size_mode"
+            android:contentDescription="Tamaño de icono" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Tamaño de icono"
+            android:textColor="#FFFFFFFF"
+            android:textSize="11sp"
+            android:maxLines="1"
+            android:ellipsize="end" />
+    </LinearLayout>
+</LinearLayout>

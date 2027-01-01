@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">%1$d個のアプリが見つかりました</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="other">%1$d個のアプリが%2$sに追加されました</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">%d個のアプリをドラッグしています</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">%d個のアプリがホーム画面に配置されました</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$sがホーム画面%2$dの%3$sの%4$sに配置されました</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">%1$d個のアプリ</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">%1$d件の通知</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">%1$s、%2$s、通知%3$d件</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">%d列目</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">%d行目</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">%1$sをドラッグして、ドックの%2$dに配置します。</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s（%2$d件の通知）</item>
+    </plurals>
+</resources>

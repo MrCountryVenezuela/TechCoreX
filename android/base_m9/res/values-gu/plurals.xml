@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d એપ મળી છે</item>
+        <item quantity="other">%1$d એપ્સ મળી છે</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d એપ %2$sપર ઉમેરેલ છે.</item>
+        <item quantity="other">%1$d એપ્લિકેશન %2$sપર ઉમેરેલ છે.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d એપ્લિકેશન ખેંચી રહ્યાં છે</item>
+        <item quantity="other">%d એપ્લિકેશનો ખેંચી રહ્યાં છે</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d એપ્લિકેશનને હોમ સ્ક્રીન પર મૂકી</item>
+        <item quantity="other">%d એપ્લિકેશનોને હોમ સ્ક્રીન પર મૂકી</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$sને હોમ સ્ક્રીન %2$d પર, %3$s %4$s પર મૂકી</item>
+        <item quantity="other">%1$sને હોમ સ્ક્રીન %2$d પર, %3$s %4$s પર મૂકી</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d એપ્લિકેશન</item>
+        <item quantity="other">%1$d એપ્લિકેશન</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d સૂચના</item>
+        <item quantity="other">%1$d સૂચના</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d સૂચના</item>
+        <item quantity="other">%1$s, %2$s, %3$d સૂચના</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">કૉલમ %d</item>
+        <item quantity="other">કૉલમ %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">પંક્તિ %d</item>
+        <item quantity="other">પંક્તિ %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">%1$sને ડૉકના %2$d સ્થાન પર ખેંચો.</item>
+        <item quantity="other">%1$sને ડૉકના %2$d સ્થાન પર ખેંચો.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d નવું નોટિફિકેશન</item>
+        <item quantity="other">%d નવા નોટિફિકેશન</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d સૂચના</item>
+        <item quantity="other">%1$s, %2$d સૂચનાઓ</item>
+    </plurals>
+</resources>

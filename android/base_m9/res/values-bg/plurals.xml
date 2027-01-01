@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Намерено е %1$d приложение</item>
+        <item quantity="other">Намерени са %1$d приложения</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d приложение е добавено към %2$s.</item>
+        <item quantity="other">%1$d приложения са добавени към %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Провлачвате %d приложение</item>
+        <item quantity="other">Провлачвате %d приложения</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d приложение е поставено на началния екран</item>
+        <item quantity="other">%d приложения са поставени на началния екран</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s е поставено на началния екран %2$d на координати %3$s, %4$s</item>
+        <item quantity="other">%1$s е поставено на началния екран %2$d на координати %3$s, %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d приложение</item>
+        <item quantity="other">%1$d приложения</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d известие</item>
+        <item quantity="other">%1$d известия</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">Известие за %1$s, %2$s, %3$d</item>
+        <item quantity="other">Известия за %1$s, %2$s, %3$d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Колона %d</item>
+        <item quantity="other">Колона %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Ред %d</item>
+        <item quantity="other">Ред %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Провлачете %1$s до позиция %2$d в дока.</item>
+        <item quantity="other">Провлачете %1$s до позиция %2$d в дока.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ново известие</item>
+        <item quantity="other">%d нови известия</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d известие</item>
+        <item quantity="other">%1$s, %2$d известия</item>
+    </plurals>
+</resources>

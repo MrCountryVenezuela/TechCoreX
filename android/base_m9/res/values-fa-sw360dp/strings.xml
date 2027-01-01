@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_style_normal">خانه استاندارد</string>
+    <string name="home_wallpaper">تصویر زمینه صفحه اصلی</string>
+    <string name="lock_screen_wallpaper">تصویر زمینه صفحه قفل</string>
+</resources>

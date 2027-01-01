@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_icon_padding_top">10.0dp</dimen>
+    <dimen name="app_icon_size">80.0px</dimen>
+    <dimen name="bar_height_inset">7.0dp</dimen>
+    <dimen name="button_bar_width_left_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="button_bar_width_right_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="celllayout_minus_margin_right">-4.0dp</dimen>
+    <dimen name="celllayout_minus_margin_top">-4.0dp</dimen>
+    <dimen name="folderadd_item_paddingTop">5.0dp</dimen>
+    <dimen name="navigation_margin_bottom">80.0dp</dimen>
+    <dimen name="workspace_cell_height">100.0dp</dimen>
+    <dimen name="workspace_cell_width">80.0dp</dimen>
+    <dimen name="workspace_left_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="workspace_right_padding">@androidhnext:dimen/padding_m</dimen>
+    <dimen name="workspace_top_padding">30.0dp</dimen>
+</resources>

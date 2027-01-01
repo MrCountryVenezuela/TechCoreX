@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="launcher">
+            <animator name="slide_in_hiboard">
+                <parameter name="animatorType" val="1" />
+                <parameter name="animatorLevel" val="2" />
+            </animator>
+        </target>
+    </level>
+</scene>

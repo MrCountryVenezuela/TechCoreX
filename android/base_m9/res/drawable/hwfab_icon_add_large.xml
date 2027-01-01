@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable app:autoMirrored="true" app:firstLayerColor="@color/magic_fab_icon" app:iconSrc="@drawable/icsvg_public_add" app:width="@dimen/hwfab_icon_add_large_size" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

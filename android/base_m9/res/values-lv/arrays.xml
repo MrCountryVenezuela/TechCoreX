@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Svētdiena</item>
+        <item>Pirmdiena</item>
+        <item>Otrdiena</item>
+        <item>Trešdiena</item>
+        <item>Ceturtdiena</item>
+        <item>Piektdiena</item>
+        <item>Sestdiena</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Izmantot sākumekrāna tapeti</item>
+        <item>Izmantot citas tapetes</item>
+    </string-array>
+</resources>

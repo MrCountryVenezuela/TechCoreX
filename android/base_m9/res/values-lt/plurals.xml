@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Aptikta %1$d programėlė</item>
+        <item quantity="few">Aptiktos %1$d programėlės</item>
+        <item quantity="many">Aptikta %1$d programėlių</item>
+        <item quantity="other">Aptikta %1$d programėlės</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d programa pridėta prie %2$s.</item>
+        <item quantity="few">%1$d programos pridėta prie %2$s.</item>
+        <item quantity="many">%1$d programos pridėta prie %2$s.</item>
+        <item quantity="other">%1$d programos pridėta prie %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Velkama %d programėlė</item>
+        <item quantity="few">Velkamos %d programėlės</item>
+        <item quantity="many">Velkama %d programėlių</item>
+        <item quantity="other">Velkama %d programėlės</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d programėlė padėta pradžios ekrane</item>
+        <item quantity="few">%d programėlės padėta pradžios ekrane</item>
+        <item quantity="many">%d programėlių padėta pradžios ekrane</item>
+        <item quantity="other">%d programėlės padėta pradžios ekrane</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">„%1$s“ padėta pradžios ekrane Nr. %2$d, vieta: %3$s %4$s</item>
+        <item quantity="few">„%1$s“ padėta pradžios ekrane Nr. %2$d, vieta: %3$s %4$s</item>
+        <item quantity="many">„%1$s“ padėta pradžios ekrane Nr. %2$d, vieta: %3$s %4$s</item>
+        <item quantity="other">„%1$s“ padėta pradžios ekrane Nr. %2$d, vieta: %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d programėlė</item>
+        <item quantity="few">%1$d programėlės</item>
+        <item quantity="many">%1$d programėlės</item>
+        <item quantity="other">%1$d programėlių</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d pranešimas</item>
+        <item quantity="few">%1$d pranešimai</item>
+        <item quantity="many">%1$d pranešimo</item>
+        <item quantity="other">%1$d pranešimų</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d pranešimas</item>
+        <item quantity="few">%1$s, %2$s, %3$d pranešimai</item>
+        <item quantity="many">%1$s, %2$s, %3$d pranešimo</item>
+        <item quantity="other">%1$s, %2$s, %3$d pranešimų</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Stulpelis Nr. %d</item>
+        <item quantity="few">Stulpelis Nr. %d</item>
+        <item quantity="many">Stulpelis Nr. %d</item>
+        <item quantity="other">Stulpelis Nr. %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Eilutė Nr. %d</item>
+        <item quantity="few">Eilutė Nr. %d</item>
+        <item quantity="many">Eilutė Nr. %d</item>
+        <item quantity="other">Eilutė Nr. %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Nuvilkite %1$s į %2$d vietą doke.</item>
+        <item quantity="few">Nuvilkite %1$s į %2$d vietą doke.</item>
+        <item quantity="many">Nuvilkite %1$s į %2$d vietą doke.</item>
+        <item quantity="other">Nuvilkite %1$s į %2$d vietą doke.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">%d naujų pranešimų</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">„%1$s“, %2$d pranešimas</item>
+        <item quantity="few">„%1$s“, %2$d pranešimai</item>
+        <item quantity="many">„%1$s“, %2$d pranešimų</item>
+        <item quantity="other">„%1$s“, %2$d pranešimo</item>
+    </plurals>
+</resources>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:height="@dimen/custom_magic_cube_theme_next_icon_size" android:width="@dimen/custom_magic_cube_theme_next_icon_size" app:autoMirrored="true" app:iconSrc="@drawable/icsvg_public_next" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

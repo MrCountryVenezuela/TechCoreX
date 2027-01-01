@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="launcher_recent">
+            <animator name="launcher_recent_param">
+                <parameter name="flingVelocityThreshold" val="1500" />
+                <parameter name="overviewMinProgress" val="0.1" />
+                <parameter name="oneStageStiffness" val="695" />
+                <parameter name="enterStiffness" val="800" />
+                <parameter name="initialStiffness" val="695" />
+                <parameter name="finallyStiffness" val="900" />
+                <parameter name="dumping" val="60" />
+                <parameter name="acceleration" val="0.01" />
+                <parameter name="normalSpeed" val="24" />
+                <parameter name="drawerSpeed" val="24" />
+                <parameter name="speedProgress" val="20" />
+                <parameter name="timeProgress" val="50" />
+                <parameter name="valueThresholdPx" val="4" />
+                <parameter name="use_space_hierarchy_anim" val="false" />
+            </animator>
+        </target>
+    </level>
+</scene>

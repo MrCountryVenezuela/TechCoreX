@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/background_view_title" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/hnstackview_cardview_with_title" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/hnstackview_title_layout" android:layout_width="match_parent" android:layout_height="@dimen/hnmanualstackview_title_height" android:layout_marginTop="@dimen/hnmanualstackview_content_gap" android:layout_marginHorizontal="@dimen/hnmanualstackview_content_gap">
+            <ImageView android:id="@id/hnstackview_title_icon" android:layout_width="@dimen/hnmanualstackview_title_icon_size" android:layout_height="@dimen/hnmanualstackview_title_icon_size" />
+            <TextView android:textSize="@dimen/magic_text_size_body3" android:textColor="@color/magic_color_text_primary" android:id="@id/hnstackview_title_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/hnmanualstackview_title_icon_and_content_gap" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/hnstackview_content_view_stub" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/hnmanualstackview_content_gap" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/mask_view" android:background="#000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+</FrameLayout>

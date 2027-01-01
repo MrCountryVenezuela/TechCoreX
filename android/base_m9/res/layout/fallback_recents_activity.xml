@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.LauncherRootView android:id="@id/launcher" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.quickstep.fallback.RecentsDragLayer android:id="@id/drag_layer" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.hihonor.android.launcher.quickstep.views.RecentsViewContainer android:id="@id/overview_panel_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.android.quickstep.fallback.FallbackRecentsView android:id="@id/overview_panel" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:outlineProvider="none" />
+            <RelativeLayout android:layout_gravity="bottom" android:id="@id/recents_bottom_area" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include android:layout_gravity="center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" layout="@layout/recent_clear_all" />
+            </RelativeLayout>
+        </com.hihonor.android.launcher.quickstep.views.RecentsViewContainer>
+    </com.android.quickstep.fallback.RecentsDragLayer>
+</com.hihonor.android.launcher.LauncherRootView>

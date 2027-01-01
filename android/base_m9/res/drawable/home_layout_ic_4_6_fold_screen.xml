@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/ic_layout_4_6_select_fold_screen" />
+    <item android:drawable="@drawable/ic_layout_4_6_unselect_fold_screen" />
+</selector>

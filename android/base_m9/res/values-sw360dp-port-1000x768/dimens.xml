@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="button_bar_width_left_padding">20.0dp</dimen>
+    <dimen name="button_bar_width_right_padding">20.0dp</dimen>
+    <dimen name="celllayout_minus_margin_right">-5.0dp</dimen>
+    <dimen name="celllayout_minus_margin_top">5.0dp</dimen>
+    <dimen name="workspace_left_padding">@androidhnext:dimen/padding_l</dimen>
+    <dimen name="workspace_right_padding">@androidhnext:dimen/padding_l</dimen>
+</resources>

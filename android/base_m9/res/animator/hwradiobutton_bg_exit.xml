@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:interpolator="@anim/hwradiobutton_interpolator_type_20_90" android:ordering="sequentially"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <set android:ordering="together">
+        <objectAnimator android:duration="1" android:valueFrom="M0.48,0.28 a0.20,0.20 0 0 1 0,0.40 a0.20,0.20 0 0 1 0,-0.40 v0.20 a0,0 0 0 0 0,0 a0,0 0                                0 0 0,0z" android:valueTo="M0.48,0.28 a0.20,0.20 0 0 1 0,0.40 a0.20,0.20 0 0 1 0,-0.40 v0.20 a0,0 0 0 0 0,0 a0,0 0 0                              0 0,0z" android:valueType="pathType" android:propertyName="pathData" />
+        <objectAnimator android:duration="@integer/hwradiobutton_animation_duration" android:valueFrom="@color/magic_accent" android:valueTo="@color/magic_control_normal_3" android:propertyName="fillColor" />
+        <objectAnimator android:duration="@integer/hwradiobutton_animation_duration" android:valueFrom="1.0f" android:valueTo="1.0f" android:propertyName="fillAlpha" />
+    </set>
+    <objectAnimator android:duration="@integer/hwradiobutton_animation_duration" android:valueFrom="M0.48,0.28 a0.20,0.20 0 0 1 0,0.40 a0.20,0.20 0 0 1 0,-0.40 v0.20 a0,0 0 0 0 0,0 a0,0 0 0 0                            0,0z" android:valueTo="M0.48,0.28 a0.20,0.20 0 0 1 0,0.40 a0.20,0.20 0 0 1 0,-0.40 v0.03 a0.17,0.17 0 0 0 0,0.34                          a0.17,0.17 0 0 0 0,-0.34z" android:valueType="pathType" android:propertyName="pathData" />
+</set>

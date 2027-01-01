@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/hnseekbar_corner_radius_progressbar" />
+    <size android:height="@dimen/hnseekbar_bg_height" />
+    <solid android:color="@color/magic_control_normal_dark" />
+</shape>

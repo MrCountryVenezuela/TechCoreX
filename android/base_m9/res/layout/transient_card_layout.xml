@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.cardstyle.Abilityform.AbilityFormView android:orientation="vertical" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/card_content_wrap_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwadvancedcardview.widget.HwAdvancedCardView android:id="@id/card_clip_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/app_card_lr_side" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="@dimen/magic_cube_card_corner_radius">
+            <LinearLayout android:orientation="horizontal" android:id="@id/card_content_wrap" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </com.hihonor.uikit.phone.hwadvancedcardview.widget.HwAdvancedCardView>
+        <com.hihonor.android.launcher.cardstyle.Abilityform.AbilityFormPushpin android:id="@id/image_nails" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="28.0dp" android:layout_height="28.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</com.hihonor.android.launcher.cardstyle.Abilityform.AbilityFormView>

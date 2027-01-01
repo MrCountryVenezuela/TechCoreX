@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/magic_cube_enter_button_bg_corner" />
+            <solid android:color="@color/wisdom_layout_home_bg_alpha" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/custom_magic_cube_enter_drawable_height" android:width="@dimen/custom_magic_cube_enter_drawable_width" android:drawable="@drawable/magic_cube_enter" />
+</layer-list>

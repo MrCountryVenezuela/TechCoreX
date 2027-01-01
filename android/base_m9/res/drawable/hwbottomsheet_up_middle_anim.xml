@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/hwbottomsheet_indicate_up"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <target android:name="indicate_up_left" android:animation="@animator/hwbottomsheet_up_middle_left_animator" />
+    <target android:name="indicate_up_right" android:animation="@animator/hwbottomsheet_up_middle_right_animator" />
+</animated-vector>

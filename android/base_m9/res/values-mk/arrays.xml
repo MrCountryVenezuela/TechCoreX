@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>недела</item>
+        <item>понеделник</item>
+        <item>вторник</item>
+        <item>среда</item>
+        <item>четврток</item>
+        <item>петок</item>
+        <item>сабота</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Користи позадина на почетен екран</item>
+        <item>Користи други позадини</item>
+    </string-array>
+</resources>

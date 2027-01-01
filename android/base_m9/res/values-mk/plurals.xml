@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d пронајдена апликација</item>
+        <item quantity="other">%1$d пронајдени апликации</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d апликација е додадена во %2$s.</item>
+        <item quantity="other">%1$d апликации се додадени во %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Се повлекува %d апликација</item>
+        <item quantity="other">Се повлекуваат %d апликации</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d апликација е поставена на почетниот екран</item>
+        <item quantity="other">%d апликации се поставени на почетниот екран</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s е поставена на почетниот екран %2$d во %3$s %4$s</item>
+        <item quantity="other">%1$s е поставена на почетниот екран %2$d во %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d апликација</item>
+        <item quantity="other">%1$d апликации</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d известување</item>
+        <item quantity="other">%1$d известувања</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d известување</item>
+        <item quantity="other">%1$s, %2$s, %3$d известувања</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Колона %d</item>
+        <item quantity="other">Колона %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Ред %d</item>
+        <item quantity="other">Ред %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Повлечете ја %1$s до позиција %2$d во лежиштето.</item>
+        <item quantity="other">Повлечете ги %1$s до позиција %2$d во лежиштето.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ново известување</item>
+        <item quantity="other">%d нови известувања</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d известување</item>
+        <item quantity="other">%1$s, %2$d известувања</item>
+    </plurals>
+</resources>

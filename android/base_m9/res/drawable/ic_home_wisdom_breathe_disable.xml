@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/wisdom_layout_home_button_bg" android:width="@dimen/wisdom_layout_home_button_bg">
+        <shape android:shape="oval">
+            <solid android:color="@color/wisdom_layout_home_bg_alpha" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/wisdom_layout_home_button_icon" android:width="@dimen/wisdom_layout_home_button_icon">
+        <drawable android:height="@dimen/wisdom_layout_home_button_icon" android:width="@dimen/wisdom_layout_home_button_icon" android:viewportWidth="@dimen/wisdom_layout_viewport_height" android:viewportHeight="@dimen/wisdom_layout_viewport_height" app:autoMirrored="true" app:firstLayerAlpha="0.6" app:firstLayerColor="@color/custom_white_color" app:iconSrc="@drawable/icsvg_wisdom_layout_breathe_layout" app:tint="@color/magic_text_inverse_disable" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

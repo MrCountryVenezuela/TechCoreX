@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="dock_default_icon_num">7</integer>
+    <integer name="dock_max_icon_num">7</integer>
+    <integer name="drawer_numcolumns">5</integer>
+</resources>

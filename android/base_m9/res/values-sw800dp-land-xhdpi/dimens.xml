@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_icon_drawable_padding">5.0dp</dimen>
+    <dimen name="app_icon_padding_left">2.5dp</dimen>
+    <dimen name="button_bar_height_plus_padding">130.0dp</dimen>
+    <dimen name="floating_icons_panel_height">110.0dp</dimen>
+    <dimen name="hotseat_cell_height">130.0dp</dimen>
+    <dimen name="naviview_position_offset_y">10.0dp</dimen>
+</resources>

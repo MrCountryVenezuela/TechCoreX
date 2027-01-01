@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/folder_dialog" android:paddingTop="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.hwscrollview.widget.HwScrollView android:id="@id/folder_guild_scrollview" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:layout_marginStart="@dimen/card_swipe_guild" android:layout_marginEnd="@dimen/card_swipe_guild">
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/folder_guild_linear_scroll" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="?androidhnext:maxPaddingStart" android:paddingEnd="?androidhnext:maxPaddingEnd">
+            <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/folder_guild_lottie" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/dawenjianjia" android:layout_width="wrap_content" android:layout_height="220.0dp" app:lottie_autoPlay="true" app:lottie_loop="true" />
+            </FrameLayout>
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeSubTitle2" android:textColor="?android:textColorPrimary" android:gravity="center" android:id="@id/card_folder_guild_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:text="@string/card_folder_guild_title" android:fontFamily="?androidhnext:textFontFamilyMedium" />
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody1" android:textColor="?android:textColorPrimary" android:gravity="center" android:id="@id/card_folder_guild_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/card_folder_guild_detail" android:fontFamily="?androidhnext:textFontFamilyRegular" />
+        </LinearLayout>
+    </com.hihonor.uikit.hwscrollview.widget.HwScrollView>
+</LinearLayout>

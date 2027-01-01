@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/magic_dialog_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/calendars_card_mid_1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/yoyo_ui_4dp" android:layout_marginBottom="@dimen/yoyo_ui_4dp" android:layout_alignParentTop="true" android:layout_marginStart="@dimen/yoyo_ui_4dp" android:layout_marginEnd="@dimen/yoyo_ui_4dp" layout="@layout/file_manager_four_layout_light" />
+</RelativeLayout>

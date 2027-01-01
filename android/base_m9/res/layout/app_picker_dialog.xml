@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.widget.HwGridView android:id="@id/picker_app_grid" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/app_grid_margin_top" android:horizontalSpacing="@dimen/app_list_vertical_spacing" android:verticalSpacing="@dimen/app_list_horizontal_spacing" android:columnWidth="@dimen/app_list_col_width" android:numColumns="auto_fit" android:layout_marginStart="@dimen/app_grid_margin_left" android:layout_marginEnd="@dimen/app_grid_margin_right" />
+</FrameLayout>

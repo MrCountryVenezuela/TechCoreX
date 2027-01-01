@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ll_js_load_error" android:background="@color/f_recommend_color_fafafa_alpha_45" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/magic_dimens_element_vertical_middle" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_middle" android:layout_centerInParent="true" android:layout_marginStart="@dimen/magic_dimens_element_horizontal_middle" android:layout_marginEnd="@dimen/magic_dimens_element_horizontal_middle">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_js_error" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/iv_js_load_error" android:visibility="visible" android:layout_width="@dimen/js_error_width" android:layout_height="@dimen/js_error_height" android:src="@drawable/ic_js_load_error" />
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body3" android:textColor="@color/magic_color_text_secondary" android:ellipsize="end" android:gravity="center|top" android:layout_gravity="center|top" android:id="@id/tv_error_str" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/js_error_str_height" android:maxLines="2" android:fontFamily="@string/magic_text_font_family_regular" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_loading_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:orientation="vertical" android:layout_width="@dimen/js_error_width" android:layout_height="@dimen/js_error_height">
+                <com.hihonor.uikit.phone.hwprogressbar.widget.HwProgressBar android:layout_width="@dimen/js_loading_size" android:layout_height="@dimen/js_loading_size" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body3" android:textColor="@color/magic_color_text_secondary" android:gravity="center|top" android:layout_gravity="center|top" android:id="@id/tv_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/js_error_str_height" android:text="@string/text_loading" android:maxLines="2" android:fontFamily="@string/magic_text_font_family_regular" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

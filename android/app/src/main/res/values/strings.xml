@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TechCore X</string>
+    <string name="app_tagline">Hardware Intelligence &amp; Smartphone Specs</string>
+    <string name="intro_developed_by">Developed by DevTecnology Corporation</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to TechCore X</string>
+    <string name="onboarding_welcome_subtitle">Configure your experience before exploring 38 smartphone brands and full technical specs.</string>
+    <string name="onboarding_splash_subtitle">Real-time hardware intelligence &amp; 38 official brands</string>
+    <string name="onboarding_tap_to_continue">Tap to continue</string>
+    <string name="onboarding_language_title">Choose language</string>
+    <string name="onboarding_language_subtitle">Applied immediately across the entire interface</string>
+    <string name="lang_english">English</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_portuguese">Português</string>
+    <string name="onboarding_theme_title">Choose theme</string>
+    <string name="onboarding_theme_subtitle">Preview light, dark or system theme in real time</string>
+    <string name="theme_light">Light Theme</string>
+    <string name="theme_dark">Dark Theme</string>
+    <string name="theme_system">Device Default</string>
+    <string name="onboarding_country_title">Your tech radar</string>
+    <string name="onboarding_country_subtitle">We calibrate your approximate location to show official variants, local pricing and market availability.</string>
+    <string name="onboarding_back_cd">Previous step</string>
+    <string name="onboarding_step_next_cd">Next step</string>
+    <string name="country_search_hint">Search country or code…</string>
+    <string name="country_picker_title">Select country</string>
+    <string name="country_no_results">No countries found</string>
+    <string name="onboarding_next_cd">Continue to TechCore X</string>
+    <string name="onboarding_continue">Get Started</string>
+    <string name="onboarding_country_detecting">Detecting your location…</string>
+    <string name="onboarding_country_verified_badge">VERIFIED REGION</string>
+    <string name="onboarding_country_you_are_from">You\'re from</string>
+    <string name="onboarding_country_adapted_detail">Catalog and specs adapted for %1$s</string>
+    <string name="onboarding_country_next">Next</string>
+    <string name="onboarding_location_permission_title">Approximate location required</string>
+    <string name="onboarding_location_permission_desc">TechCore X uses your approximate network location to automatically detect your country and configure regional bands. Grant permission to continue.</string>
+    <string name="onboarding_location_permission_grant">Grant permission</string>
+    <string name="onboarding_location_open_app_settings">Open app settings</string>
+    <string name="onboarding_location_disabled_title">Location is turned off</string>
+    <string name="onboarding_location_disabled_desc">Turn on your device\'s location services so we can detect your country automatically.</string>
+    <string name="onboarding_location_open_settings">Enable location</string>
+    <string name="onboarding_location_retry">Retry</string>
+    <string name="onboarding_location_error_desc">We couldn\'t detect your country right now. Check your network connection and try again.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_smartphones">Smartphones</string>
+    <string name="nav_brands">Brands</string>
+    <string name="nav_compare">Comparison</string>
+    <string name="nav_favorites">Saved</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Smartphones hub -->
+    <string name="smartphones_search_hint">Search model or brand…</string>
+    <string name="smartphones_tab_latest">Latest</string>
+    <string name="smartphones_tab_brands">Brands</string>
+    <string name="smartphones_tab_compare">Comparison</string>
+    <string name="smartphones_release_date">Released: %1$s</string>
+    <string name="smartphones_screen_label">%1$s\" display</string>
+    <string name="smartphones_battery_label">%1$d mAh</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Technical Catalog</string>
+    <string name="home_search_hint">Search model, brand or chipset…</string>
+    <string name="home_latest_releases">Latest Releases</string>
+    <string name="home_view_all">View all</string>
+    <string name="home_brands_title">38 Top Brands</string>
+    <string name="brands_sort_default_short">Default</string>
+    <string name="brands_sort_az_short">A-Z</string>
+    <string name="brands_sort_default_option">Default Order</string>
+    <string name="brands_sort_az_option">Sort A-Z</string>
+    <string name="brands_sort_cd">Sort brands</string>
+    <string name="home_brands_filter_hint">Filter brands…</string>
+    <string name="home_search_results">Search Results</string>
+    <string name="home_no_search_results">No smartphones matched your query.</string>
+    <string name="home_refresh_cd">Sync latest devices</string>
+    <string name="home_sync_updated">Catalog synced • %1$s</string>
+    <string name="home_sync_offline">Offline cache active • %1$s</string>
+    <string name="home_syncing">Checking for new launches…</string>
+    <string name="home_status_online">Online</string>
+    <string name="home_status_offline">Offline</string>
+    <string name="home_status_syncing">Syncing…</string>
+    <string name="home_compare_badge">%1$d selected</string>
+    <string name="home_devices_count">%1$d models</string>
+    <string name="home_region_active">Region: %1$s %2$s</string>
+
+    <!-- Brand list -->
+    <string name="brand_models_title">%1$s Smartphones</string>
+    <string name="brand_no_models">No cached models yet for %1$s. Pull to sync with remote catalog.</string>
+    <string name="brand_add_compare">Compare</string>
+    <string name="brand_in_compare">Added</string>
+    <string name="brand_compare_limit">You can compare up to 3 smartphones at a time.</string>
+    <string name="brand_year_label">%1$d</string>
+    <string name="brand_search_hint">Search in %1$s…</string>
+    <string name="brand_loading_more">Loading historical models (page %1$d/%2$d)…</string>
+    <string name="brand_all_loaded">Complete catalog loaded (2000–present)</string>
+
+    <!-- Device Detail / Full Specs -->
+    <string name="spec_back_cd">Back</string>
+    <string name="spec_favorite_add_cd">Save to favorites</string>
+    <string name="spec_favorite_remove_cd">Remove from favorites</string>
+    <string name="spec_compare_action">Compare</string>
+    <string name="spec_compared_action">In Comparison</string>
+    <string name="spec_quick_cpu">Chipset</string>
+    <string name="spec_quick_display">Display</string>
+    <string name="spec_quick_battery">Battery</string>
+    <string name="spec_quick_camera">Camera</string>
+    <string name="spec_region_bands_note">Adapted for %1$s (%2$s)</string>
+    <string name="spec_status_available">Available</string>
+    <string name="spec_status_upcoming">Upcoming</string>
+    <string name="spec_status_rumored">Rumored</string>
+
+    <string name="spec_section_network">Network &amp; Connectivity</string>
+    <string name="spec_section_launch">Launch</string>
+    <string name="spec_section_body">Body</string>
+    <string name="spec_section_display">Display</string>
+    <string name="spec_section_platform">Platform (Hardware)</string>
+    <string name="spec_section_memory">Memory</string>
+    <string name="spec_section_camera">Cameras (Main &amp; Selfie)</string>
+    <string name="spec_section_sound_sensors">Sound &amp; Sensors</string>
+    <string name="spec_section_battery">Battery</string>
+
+    <string name="spec_label_2g">2G Bands</string>
+    <string name="spec_label_3g">3G Bands</string>
+    <string name="spec_label_4g">4G LTE Bands</string>
+    <string name="spec_label_5g">5G Bands</string>
+    <string name="spec_label_wifi">Wi-Fi</string>
+    <string name="spec_label_bluetooth">Bluetooth</string>
+    <string name="spec_label_nfc">NFC</string>
+    <string name="spec_label_gps">GPS / Positioning</string>
+    <string name="spec_label_usb">USB</string>
+    <string name="spec_label_ir">Infrared</string>
+    <string name="spec_label_announced">Announced</string>
+    <string name="spec_label_status">Status</string>
+    <string name="spec_label_variant">Regional Variant</string>
+    <string name="spec_label_dimensions">Dimensions</string>
+    <string name="spec_label_weight">Weight</string>
+    <string name="spec_label_build">Build / Materials</string>
+    <string name="spec_label_ip">IP Rating</string>
+    <string name="spec_label_sim">SIM Type</string>
+    <string name="spec_label_panel">Panel Type</string>
+    <string name="spec_label_size">Size</string>
+    <string name="spec_label_resolution">Resolution</string>
+    <string name="spec_label_ppi">Density</string>
+    <string name="spec_label_refresh">Refresh Rate</string>
+    <string name="spec_label_brightness">Peak Brightness</string>
+    <string name="spec_label_protection">Protection</string>
+    <string name="spec_label_os">OS &amp; UI Layer</string>
+    <string name="spec_label_chipset">Chipset / SoC</string>
+    <string name="spec_label_cpu">CPU Architecture</string>
+    <string name="spec_label_gpu">GPU</string>
+    <string name="spec_label_card_slot">microSD Slot</string>
+    <string name="spec_label_ram_storage">RAM &amp; Storage</string>
+    <string name="spec_label_main_cam">Main Cameras</string>
+    <string name="spec_label_main_video">Main Video</string>
+    <string name="spec_label_selfie_cam">Front Camera</string>
+    <string name="spec_label_selfie_video">Front Video</string>
+    <string name="spec_label_speakers">Loudspeakers</string>
+    <string name="spec_label_jack">3.5mm Jack</string>
+    <string name="spec_label_fingerprint">Fingerprint</string>
+    <string name="spec_label_sensors">Sensors</string>
+    <string name="spec_label_capacity">Capacity</string>
+    <string name="spec_label_battery_type">Type</string>
+    <string name="spec_label_wired_charge">Wired Charging</string>
+    <string name="spec_label_wireless_charge">Wireless Charging</string>
+    <string name="spec_label_reverse_charge">Reverse Charging</string>
+    <string name="spec_yes">Yes</string>
+    <string name="spec_no">No</string>
+
+    <!-- Comparator -->
+    <string name="compare_title">Side-by-Side Comparison</string>
+    <string name="compare_subtitle">Compare 2 or 3 smartphones side by side</string>
+    <string name="compare_add_slot">Add Device</string>
+    <string name="compare_clear">Clear</string>
+    <string name="compare_picker_title">Choose smartphone</string>
+    <string name="compare_picker_search">Search model or brand…</string>
+    <string name="compare_empty_title">Ready for a head-to-head</string>
+    <string name="compare_empty_subtitle">Select up to 3 smartphones from any of the 38 brands to highlight winning specs.</string>
+    <string name="compare_need_two">Add at least one more device to start comparing specs.</string>
+    <string name="compare_winner_tag">Best</string>
+    <string name="compare_row_refresh">Refresh Rate</string>
+    <string name="compare_row_brightness">Peak Brightness</string>
+    <string name="compare_row_resolution">Display Density</string>
+    <string name="compare_row_chipset">Chipset / Score</string>
+    <string name="compare_row_ram">Max RAM</string>
+    <string name="compare_row_main_cam">Main Camera</string>
+    <string name="compare_row_selfie_cam">Front Camera</string>
+    <string name="compare_row_battery">Battery Capacity</string>
+    <string name="compare_row_wired">Wired Charging</string>
+    <string name="compare_row_wireless">Wireless Charging</string>
+    <string name="compare_row_weight">Weight (lighter)</string>
+    <string name="compare_row_ip">IP Rating</string>
+    <string name="compare_row_os">OS &amp; UI</string>
+    <string name="compare_row_size">Screen Size</string>
+    <string name="compare_score_pts">%1$d pts</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_subtitle">Your saved devices for offline browsing</string>
+    <string name="favorites_empty_title">No saved smartphones yet</string>
+    <string name="favorites_empty_subtitle">Tap the heart icon on any device specification sheet to keep it available offline.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Language, appearance, region &amp; auto-sync</string>
+    <string name="settings_sync_title">Automatic updates</string>
+    <string name="settings_sync_subtitle">Checks every 12 hours via WorkManager for new launches</string>
+    <string name="settings_sync_now">Sync Now</string>
+    <string name="settings_last_sync">Last sync: %1$s</string>
+    <string name="settings_api_title">Remote API Endpoint</string>
+    <string name="settings_api_subtitle">Modular Retrofit client compatible with /brands, /latest, /search and /devices/{slug}</string>
+    <string name="settings_notifications_title">Launch notifications</string>
+    <string name="settings_notifications_subtitle">Notify when newly released smartphones are detected</string>
+    <string name="settings_location_title">Detected location</string>
+    <string name="settings_location_subtitle">Region automatically calibrated from your network for 5G/4G bands and availability</string>
+    <string name="settings_location_refresh_cd">Refresh</string>
+    <string name="settings_location_networks_format">%1$s networks • %2$s</string>
+    <string name="settings_location_recalibrating">Recalibrating location…</string>
+    <string name="settings_location_permission_needed">Grant approximate location permission to recalibrate.</string>
+    <string name="settings_location_disabled_hint">Turn on device location to recalibrate your region.</string>
+    <string name="settings_location_error_hint">Couldn\'t refresh your region right now. Try again.</string>
+    <string name="settings_version">TechCore X • v%1$s</string>
+
+    <!-- Notifications / Worker -->
+    <string name="notif_channel_name">New Smartphone Launches</string>
+    <string name="notif_channel_desc">Alerts when TechCore X detects newly launched smartphones</string>
+    <string name="notif_new_device_title">New launches in TechCore X</string>
+    <string name="notif_new_device_body">%1$d new smartphone(s) added to the catalog, including %2$s.</string>
+    <string name="never">Never</string>
+
+    <!-- Device type filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_phones">Phones</string>
+    <string name="filter_tablets">Tablets</string>
+
+    <!-- Device Detail Chips & Granular Specs -->
+    <string name="spec_chip_all">All</string>
+    <string name="spec_chip_display_body">Display &amp; Body</string>
+    <string name="spec_chip_system">System</string>
+    <string name="spec_chip_memory">Memory</string>
+    <string name="spec_chip_cameras">Cameras</string>
+    <string name="spec_chip_video_audio">Video &amp; Audio</string>
+    <string name="spec_chip_network">Network</string>
+    <string name="spec_chip_battery">Battery</string>
+    <string name="spec_chip_sensors">Sensors</string>
+    <string name="spec_section_summary">Summary</string>
+    <string name="spec_section_rear_camera">Rear Camera</string>
+    <string name="spec_section_front_camera">Front Camera</string>
+    <string name="spec_section_video">Video</string>
+    <string name="spec_section_audio">Audio</string>
+    <string name="spec_section_sensors">Sensors</string>
+    <string name="spec_section_special_features">Special Features</string>
+    <string name="spec_section_box">In the Box</string>
+    <string name="spec_label_overview">Overview</string>
+    <string name="spec_label_released">Release Date</string>
+    <string name="spec_label_length">Length</string>
+    <string name="spec_label_width">Width</string>
+    <string name="spec_label_thickness">Thickness</string>
+    <string name="spec_label_features">Features</string>
+    <string name="spec_label_model">Model</string>
+    <string name="spec_label_chipset_code">Chipset Code</string>
+    <string name="spec_label_process_nm">Process Node</string>
+    <string name="spec_label_cpu_isa">ISA Architecture</string>
+    <string name="spec_label_antutu">AnTuTu Score</string>
+    <string name="spec_label_variants">Variants</string>
+    <string name="spec_label_ram">RAM</string>
+    <string name="spec_label_storage">Storage</string>
+    <string name="spec_label_storage_tech">Technology</string>
+    <string name="spec_label_ram_type">RAM Type</string>
+    <string name="spec_label_audio_codecs">Codecs</string>
+    <string name="spec_label_adapter_power">Adapter Power</string>
+    <string name="spec_label_camera_n">Camera %1$d</string>
+
+    <!-- Visual Style Selector -->
+    <string name="ui_style_title">Interface Style</string>
+    <string name="ui_style_subtitle">Switch instantly between Liquid Glass and Material 3 Expressive</string>
+    <string name="ui_style_liquid_glass">Liquid Glass</string>
+    <string name="ui_style_liquid_glass_desc">Translucent frosted glass &amp; ambient glow</string>
+    <string name="ui_style_material3">Material 3 Expressive</string>
+    <string name="ui_style_material3_desc">Solid tonal surfaces, expressive shapes &amp; dynamic color</string>
+    <string name="color_appearance_title">Color &amp; Appearance</string>
+    <string name="color_appearance_subtitle">Choose style, theme and dynamic or custom palette</string>
+    <string name="color_palette_title">Color palette</string>
+    <string name="palette_dynamic_device">Device color</string>
+    <string name="palette_cyan">Tech Cyan</string>
+    <string name="palette_indigo">Indigo Violet</string>
+    <string name="palette_emerald">Emerald</string>
+    <string name="palette_coral">Coral Orange</string>
+    <string name="palette_ruby">Crimson Ruby</string>
+    <string name="palette_amber">Golden Amber</string>
+    <string name="palette_graphite">Graphite</string>
+
+    <!-- CPU-X Hardware Dashboard -->
+    <string name="hw_dashboard_title">Device Dashboard</string>
+    <string name="hw_ram_title">RAM Memory</string>
+    <string name="hw_ram_used">Used</string>
+    <string name="hw_ram_free">Free</string>
+    <string name="hw_ram_total">Total</string>
+    <string name="hw_cpu_title">CPU Status</string>
+    <string name="hw_cpu_core">Core %1$d</string>
+    <string name="hw_cpu_na">Restricted</string>
+    <string name="hw_display_title">Display</string>
+    <string name="hw_display_resolution">Resolution</string>
+    <string name="hw_display_size">Size</string>
+    <string name="hw_display_refresh">Refresh Rate</string>
+    <string name="hw_storage_title">Internal Storage</string>
+    <string name="hw_storage_free_of">%1$s free of %2$s</string>
+    <string name="hw_battery_title">Battery</string>
+    <string name="hw_battery_level">Level</string>
+    <string name="hw_battery_voltage">Voltage</string>
+    <string name="hw_battery_temp">Temperature</string>
+    <string name="hw_uptime_net_title">Uptime &amp; Network</string>
+    <string name="hw_uptime">Uptime</string>
+    <string name="hw_deep_sleep">Deep Sleep</string>
+    <string name="hw_network_type">Connection</string>
+    <string name="hw_link_speed">Link Speed</string>
+    <string name="hw_net_wifi">Wi-Fi</string>
+    <string name="hw_net_mobile">Mobile Data</string>
+    <string name="hw_net_offline">Offline</string>
+    <string name="hw_latest_shortcut">Latest Releases</string>
+    <string name="hw_catalog_shortcut">Catalog</string>
+    <string name="hw_close">Close</string>
+
+    <!-- App Updates (GitHub Releases) -->
+    <string name="update_badge_title">New version available</string>
+    <string name="update_current_version">Current: v%1$s</string>
+    <string name="update_new_version">New: v%1$s</string>
+    <string name="update_changelog_title">What\'s new</string>
+    <string name="update_changelog_empty">Bug fixes and performance improvements.</string>
+    <string name="update_later">Later</string>
+    <string name="update_now">Update now</string>
+    <string name="update_open_release_page">Download from GitHub Releases</string>
+    <string name="settings_updates_title">Check for updates</string>
+    <string name="settings_updates_subtitle">Current version: v%1$s</string>
+    <string name="settings_updates_action">Check</string>
+    <string name="settings_updates_checking">Checking…</string>
+    <string name="settings_updates_up_to_date">You\'re up to date</string>
+    <string name="settings_updates_available">Update available: v%1$s</string>
+    <string name="settings_updates_error">Couldn\'t check for updates</string>
+
+    <!-- Donations & empty states v1.0.5 -->
+    <string name="donation_title">Support TechCore X</string>
+    <string name="donation_message">Your support keeps our servers running and helps keep the app 100% free.</string>
+    <string name="donation_no_thanks">No, thanks</string>
+    <string name="donation_donate">Donate</string>
+    <string name="brand_retry">Retry</string>
+    <string name="brand_load_error">Couldn\'t load more models.</string>
+    <string name="settings_donate_title">Support the project (Donate)</string>
+    <string name="settings_donate_subtitle">Help keep TechCore X free &amp; ad-free</string>
+    <string name="spec_chip_box">Box</string>
+    <string name="spec_box_unspecified">Not specified by manufacturer</string>
+    <string name="no_tablets_found">No tablets found in latest releases.</string>
+    <string name="no_phones_found">No phones found in latest releases.</string>
+    <string name="no_devices_found">No devices found.</string>
+    <string name="no_data_label">No data</string>
+
+    <!-- v1.0.6: Display Size, Tutorial, Help & Mandatory Update -->
+    <string name="nav_help">Help</string>
+    <string name="help_title">Help &amp; Support</string>
+    <string name="help_subtitle">Direct support from the TechCore X team</string>
+    <string name="help_badge">DIRECT SUPPORT</string>
+    <string name="help_card_heading">How can we help you?</string>
+    <string name="help_whatsapp_message">Need assistance? Message our support team directly on WhatsApp and we\'ll help you as soon as possible.</string>
+    <string name="help_bullet_bugs">Report app bugs, crashes, or visual glitches</string>
+    <string name="help_bullet_specs">Flag errors or outdated data in technical specs</string>
+    <string name="help_bullet_models">Request missing smartphone or tablet models</string>
+    <string name="help_bullet_suggestions">Share ideas and suggestions to improve TechCore X</string>
+    <string name="help_whatsapp_button">Contact on WhatsApp</string>
+    <string name="settings_display_size_title">Display Size</string>
+    <string name="settings_display_size_subtitle">Adjust text scaling across the entire app</string>
+    <string name="display_size_small">Small</string>
+    <string name="display_size_normal">Normal</string>
+    <string name="display_size_large">Large</string>
+    <string name="display_size_xlarge">Extra large</string>
+    <string name="display_size_preview">Preview: this is how text will look in TechCore X.</string>
+    <string name="tutorial_skip">Skip</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_back">Back</string>
+    <string name="tutorial_finish">Get started</string>
+    <string name="tutorial_step1_title">Live Hardware Dashboard</string>
+    <string name="tutorial_step1_desc">In Home, monitor real-time RAM usage, per-core CPU frequencies, display metrics, storage, battery, and network stats on your device.</string>
+    <string name="tutorial_step2_title">Latest, 38 Brands &amp; Comparison</string>
+    <string name="tutorial_step2_desc">Browse the newest launches in Smartphones, explore 38 brands back to the year 2000, and compare up to 3 devices side-by-side.</string>
+    <string name="tutorial_step3_title">Offline Favorites</string>
+    <string name="tutorial_step3_desc">Save your favorite phones and tablets from any spec sheet to view their details anytime without an internet connection.</string>
+    <string name="tutorial_step4_title">WhatsApp Help &amp; Settings</string>
+    <string name="tutorial_step4_desc">Customize theme, colors, Liquid Glass or Material 3 Expressive style, display size, and reach direct WhatsApp support in Help.</string>
+    <string name="update_mandatory_title">Mandatory update</string>
+    <string name="update_mandatory_action">Update</string>
+    <string name="update_notif_channel_name">App updates</string>
+    <string name="update_notif_channel_desc">Notifications when a new TechCore X version is available</string>
+    <string name="update_notif_title">New TechCore X version available</string>
+    <string name="update_notif_body">TechCore X v%1$s is now available. Tap to download on GitHub Releases.</string>
+    <string name="brands_refresh_cd">Refresh brands</string>
+
+    <!-- Section intro subtitles -->
+    <string name="home_intro_subtitle">Real-time device hardware &amp; telemetry</string>
+    <string name="latest_intro_subtitle">Newest smartphones &amp; tablets released</string>
+    <string name="favorites_intro_subtitle">Your saved devices &amp; quick access</string>
+    <string name="brands_intro_subtitle">38 top smartphone manufacturers</string>
+    <string name="compare_intro_subtitle">Side-by-side technical specs comparison</string>
+
+    <!-- About & Official Website -->
+    <string name="settings_about_title">About TechCore X</string>
+    <string name="settings_about_subtitle">Official resources, version &amp; developer info</string>
+    <string name="official_website_button">Official Website</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/bottom_panel_content" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/magic_dimens_max_start" android:paddingEnd="@dimen/magic_dimens_max_end">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_subtitle3" android:textColor="@color/magic_color_text_secondary" android:ellipsize="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_middle" android:text="@string/icon_size_title" android:maxLines="1" android:fontFamily="HwChinese-medium" android:textAlignment="viewStart" />
+    </LinearLayout>
+    <com.hihonor.uikit.phone.hnlistcardlayout.widget.HnListCardLayout android:id="@id/card" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Magic.HnListCardLayout.Single">
+        <include layout="@layout/preview_icon_size_item_inner" />
+    </com.hihonor.uikit.phone.hnlistcardlayout.widget.HnListCardLayout>
+    <com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_large_2" app:hwColumnType="button_type">
+        <com.hihonor.uikit.phone.hwbutton.widget.HwButton android:id="@id/apply_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/apply" style="@style/Widget.Magic.HwButton.Emphasize.Light" />
+    </com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout>
+</LinearLayout>

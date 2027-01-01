@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">Tìm thấy %1$d ứng dụng</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="other">%1$d ứng dụng được thêm vào %2$s</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">Đang kéo %d ứng dụng</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">%d ứng dụng nằm trên màn hình chính</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$s nằm trên màn hình chính %2$d tại %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">%1$d ứng dụng</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">%1$d thông báo</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">%1$s, %2$s, %3$d thông báo</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">Cột %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">Hàng %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">Kéo %1$s đến vị trí %2$d trong nút.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s, %2$d thông báo</item>
+    </plurals>
+</resources>

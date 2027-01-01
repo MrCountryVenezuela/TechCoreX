@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d app funnet</item>
+        <item quantity="other">%1$d apper funnet</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="zero">%1$d programmer lagt til i %2$s.</item>
+        <item quantity="one">%1$d program lagt til i %2$s.</item>
+        <item quantity="two">%1$d programmer lagt til i %2$s.</item>
+        <item quantity="few">%1$d programmer lagt til i %2$s.</item>
+        <item quantity="many">%1$d programmer lagt til i %2$s.</item>
+        <item quantity="other">%1$d programmer lagt til i %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Drar %d app</item>
+        <item quantity="other">Drar %d apper</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d app plassert på startskjerm</item>
+        <item quantity="other">%d apper plassert på startskjerm</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s plassert på startskjermen %2$d ved %3$s %4$s</item>
+        <item quantity="other">%1$s plassert på startskjermen %2$d ved %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apper</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d varsling</item>
+        <item quantity="other">%1$d varslinger</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d varsel</item>
+        <item quantity="other">%1$s, %2$s, %3$d varsler</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Kolonne %d</item>
+        <item quantity="other">Kolonne %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Rad %d</item>
+        <item quantity="other">Rad %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Dra %1$s for å posisjonere %2$d i dokkingstasjonen.</item>
+        <item quantity="other">Dra %1$s for å posisjonere %2$d i dokkingstasjonen.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d varsel</item>
+        <item quantity="other">%1$s, %2$d varsler</item>
+    </plurals>
+</resources>

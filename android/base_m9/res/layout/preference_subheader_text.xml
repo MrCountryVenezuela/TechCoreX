@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/magic_dimens_element_vertical_large_2" android:paddingBottom="@dimen/magic_dimens_element_vertical_middle" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/magic_dimens_max_start" android:paddingEnd="@dimen/magic_dimens_max_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_subtitle3" android:textColor="?android:textColorSecondary" android:layout_gravity="center_horizontal" android:id="@android:id/summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@string/magic_text_font_family_regular" android:textDirection="locale" />
+</LinearLayout>

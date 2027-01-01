@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/familyname_overlay" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/alpha_indexer_recycler_overlay_familyname_style_portrait"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/familyname_overlay_true" android:paddingTop="@dimen/margin_s" android:paddingBottom="@dimen/margin_s" android:visibility="gone" style="@style/alpha_indexer_recycler_overlay_familyname_style_portrait_inner">
+        <com.hihonor.uikit.hwrecyclerview.widget.FamilyBodyRecyclerView android:id="@id/familyname_overlay_list" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <View android:id="@id/familyname_overlay_top_gradient" android:background="@drawable/family_body_gradient_top_default" android:layout_width="match_parent" android:layout_height="@dimen/alpha_family_body_gradient_height" android:layout_alignParentTop="true" />
+            <View android:id="@id/familyname_overlay_bottom_gradient" android:background="@drawable/family_body_gradient_bottom_default" android:layout_width="match_parent" android:layout_height="@dimen/alpha_family_body_gradient_height" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</FrameLayout>

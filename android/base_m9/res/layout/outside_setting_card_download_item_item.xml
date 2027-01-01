@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.uikit.hwcardview.widget.HwCardView android:layout_gravity="center" android:id="@id/card_temp" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="@dimen/outside_card_setting_card_download_item_item_width" android:layout_height="@dimen/outside_card_setting_card_download_item_item_height" android:importantForAccessibility="no" app:cardCornerRadius="@dimen/magic_corner_radius_clicked"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/iv_show" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+</com.hihonor.uikit.hwcardview.widget.HwCardView>

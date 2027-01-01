@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/all_apps_add_to_desktop_bg" />
+    <corners android:bottomLeftRadius="@dimen/magic_corner_radius_floatingcapsule_medium" android:bottomRightRadius="@dimen/magic_corner_radius_floatingcapsule_medium" />
+</shape>

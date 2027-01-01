@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Pronađena %1$d aplikacija</item>
+        <item quantity="few">Pronađeno %1$d aplikacija</item>
+        <item quantity="other">Pronađeno %1$d aplikacija</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d aplikacija dodana u %2$s.</item>
+        <item quantity="few">%1$d aplikacije dodane u %2$s.</item>
+        <item quantity="other">%1$d aplikacije dodane u %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Povlačite %d aplikaciju</item>
+        <item quantity="few">Povlačite sljedeći broj aplikacija: %d</item>
+        <item quantity="other">Povlačite sljedeći broj aplikacija: %d</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d aplikacija smještena je na početni zaslon</item>
+        <item quantity="few">Na početni je zaslon smješten sljedeći broj aplikacija: %d</item>
+        <item quantity="other">Na početni je zaslon smješten sljedeći broj aplikacija: %d</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">Aplikacije %1$s (njih %2$d) smještene su na početni zaslon na sljedeću lokaciju: %3$s %4$s</item>
+        <item quantity="few">Aplikacije %1$s (njih %2$d) smještene su na početni zaslon na sljedeću lokaciju: %3$s %4$s</item>
+        <item quantity="other">Aplikacije %1$s (njih %2$d) smještene su na početni zaslon na sljedeću lokaciju: %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplikacija</item>
+        <item quantity="few">%1$d aplikacije</item>
+        <item quantity="other">%1$d aplikacija</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d obavijest</item>
+        <item quantity="few">%1$d obavijesti</item>
+        <item quantity="other">%1$d obavijesti</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d obavijest</item>
+        <item quantity="few">%1$s, %2$s, %3$d obavijesti</item>
+        <item quantity="other">%1$s, %2$s, %3$d obavijesti</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">%d. stupac</item>
+        <item quantity="few">%d. stupac</item>
+        <item quantity="other">%d. stupac</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">%d. redak</item>
+        <item quantity="few">%d. redak</item>
+        <item quantity="other">%d. redak</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Stavku %1$s povucite na %2$d. mjesto na priključnoj stanici.</item>
+        <item quantity="few">Stavku %1$s povucite na %2$d. mjesto na priključnoj stanici.</item>
+        <item quantity="other">Stavku %1$s povucite na %2$d. mjesto na priključnoj stanici.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nova obavijest</item>
+        <item quantity="few">%d nove obavijesti</item>
+        <item quantity="other">%d novih obavijesti</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d obavijest</item>
+        <item quantity="few">%1$s, %2$d obavijesti</item>
+        <item quantity="other">%1$s, %2$d obavijesti</item>
+    </plurals>
+</resources>

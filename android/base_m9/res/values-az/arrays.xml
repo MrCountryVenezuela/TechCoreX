@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Bazar</item>
+        <item>Bazar ertəsi</item>
+        <item>Çərşənbə axşamı</item>
+        <item>Çərşənbə</item>
+        <item>Cümə axşamı</item>
+        <item>Cümə</item>
+        <item>Şənbə</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Əsas ekranın divar kağızını istifadə et</item>
+        <item>Digər divar kağızlarını istifadə et</item>
+    </string-array>
+</resources>

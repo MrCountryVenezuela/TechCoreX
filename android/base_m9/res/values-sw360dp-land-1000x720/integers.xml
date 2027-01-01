@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="big_icon_folder_interval_percent">2</integer>
+    <integer name="big_icon_folder_reflection_bound_bottom">38</integer>
+    <integer name="big_icon_folder_reflection_bound_left">12</integer>
+    <integer name="big_icon_folder_reflection_bound_rigth">33</integer>
+    <integer name="big_icon_folder_reflection_bound_top">8</integer>
+    <integer name="big_icon_folder_reflection_height">96</integer>
+    <integer name="big_icon_folder_reflection_width">96</integer>
+</resources>

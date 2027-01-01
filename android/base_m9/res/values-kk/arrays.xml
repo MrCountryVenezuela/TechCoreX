@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Жексенбі</item>
+        <item>Дүйсенбі</item>
+        <item>Сейсенбі</item>
+        <item>Сәрсенбі</item>
+        <item>Бейсенбі</item>
+        <item>Жұма</item>
+        <item>Сенбі</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Басты экран тұсқағазын пайдалану</item>
+        <item>Басқа тұсқағаздарды пайдалану</item>
+    </string-array>
+</resources>

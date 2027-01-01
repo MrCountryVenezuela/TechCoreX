@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>კვირა</item>
+        <item>ორშაბათი</item>
+        <item>სამშაბათი</item>
+        <item>ოთხშაბათი</item>
+        <item>ხუთშაბათი</item>
+        <item>პარასკევი</item>
+        <item>შაბათი</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>საწყისი ეკრანის ფონის გამოყენება</item>
+        <item>სხვა ფონების გამოყენება</item>
+    </string-array>
+</resources>

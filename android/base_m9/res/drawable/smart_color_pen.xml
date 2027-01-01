@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="16.0dp" android:width="16.0dp" android:viewportWidth="16.0" android:viewportHeight="16.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/magazine_wallpaper_smart_color_pen_color" android:pathData="M8.26,3.92C8.65,3.53 9.284,3.53 9.674,3.92L10.275,4.523L12.895,1.904C13.493,1.306 14.463,1.306 15.062,1.904C15.66,2.503 15.66,3.473 15.062,4.071L12.443,6.69L12.856,7.102C13.246,7.493 13.246,8.126 12.856,8.517C12.465,8.908 11.832,8.907 11.442,8.517L11.028,8.104L4.299,14.833C4.049,15.083 3.71,15.224 3.356,15.223L2.409,15.223C2.04,15.224 1.742,14.926 1.743,14.557L1.742,13.609C1.742,13.256 1.883,12.917 2.133,12.667L8.861,5.937L8.26,5.335C7.87,4.944 7.869,4.311 8.26,3.92ZM9.568,6.644L2.84,13.374C2.777,13.437 2.742,13.521 2.742,13.61L2.742,14.224L3.356,14.224C3.445,14.224 3.529,14.189 3.592,14.126L10.321,7.397L9.568,6.644Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="nonZero" />
+</vector>

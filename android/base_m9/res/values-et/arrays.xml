@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Pühapäev</item>
+        <item>Esmaspäev</item>
+        <item>Teisipäev</item>
+        <item>Kolmapäev</item>
+        <item>Neljapäev</item>
+        <item>Reede</item>
+        <item>Laupäev</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Kasuta kodukuva taustapilti</item>
+        <item>Kasuta teisi taustapilte</item>
+    </string-array>
+</resources>

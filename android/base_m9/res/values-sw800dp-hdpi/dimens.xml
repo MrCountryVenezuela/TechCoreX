@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="celllayout_horizon_padding">24.0dp</dimen>
+    <dimen name="floating_icons_panel_height">150.0dp</dimen>
+    <dimen name="folderadd_item_height">130.0dp</dimen>
+    <dimen name="hotseat_cell_width">100.0dp</dimen>
+    <dimen name="overview_panel_buttonSpacing">50.0dp</dimen>
+    <dimen name="overview_panel_height">120.0dp</dimen>
+    <dimen name="small_wallpaper_height">352.0dp</dimen>
+    <dimen name="small_wallpaper_width">220.0dp</dimen>
+    <dimen name="sping_loaded_translate_y">155.0dp</dimen>
+    <dimen name="transitions_buttonSpacing">100.0dp</dimen>
+</resources>

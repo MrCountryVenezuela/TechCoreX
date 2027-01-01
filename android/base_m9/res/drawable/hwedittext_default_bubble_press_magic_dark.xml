@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/textfield_bubble_corner_radius" />
+            <solid android:color="@color/textfield_bubble_bg_color_dark" />
+            <hnRoundType />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="@dimen/textfield_bubble_corner_radius" />
+            <solid android:color="@color/magic_clickeffic_default_color_dark" />
+            <hnRoundType />
+        </shape>
+    </item>
+</layer-list>

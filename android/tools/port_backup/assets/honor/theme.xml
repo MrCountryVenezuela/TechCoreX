@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- color home-->
+    <color name="alphaindexer_selected_alpha_color">#00ACC1</color>
+    <color name="launcher_hw_privacy_policy">#00ACC1</color>
+
+    <!-- color home_pinch_in_gesture-->
+    <color name="home_pinch_in_gesture_color">#00ACC1</color>
+
+    <!-- color ic_home_bg_pressed-->
+    <color name="ic_home_bg_pressed_color">#00ACC1</color>
+
+    <color name="checked">#256FFF</color>
+    <color name="search_span_color">#00ACC1</color>
+    <color name="calendar_dynamic_date">#009fff</color>
+    <color name="calendar_dynamic">#333333</color>
+    <color name="icon_sh-adow">#00000000</color>
+    <color name="widget_text_color">#FFFFFFFF</color>
+    <color name="workspace_app_text_color">#FFFFFFFF</color>
+    <color name="workspace_app_text_shadowColor">#FF000000</color>
+
+    <color name="hifolder_selected_bg_color">#ff00acc1</color>
+    <color name="folder_badge_color">#00acc1</color>
+    <color name="magic_accent">#256FFF</color>
+    <color name="ic_home_bg_pressed_color">#256FFF</color>
+    <color name="drawer_select_letter">#256FFF</color>
+</resources>

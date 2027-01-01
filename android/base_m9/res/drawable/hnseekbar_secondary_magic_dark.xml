@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/hnseekbar_bg_height" />
+    <corners android:radius="@dimen/magic_corner_radius_button_small" />
+    <solid android:color="@color/hnseekbar_secondary_magic_color_dark" />
+</shape>

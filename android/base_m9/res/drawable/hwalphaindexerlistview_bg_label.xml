@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/magic_color_bg" />
+            <corners android:radius="@dimen/magic_corner_radius_mediums" />
+            <hnRoundType />
+            <hnUseGraphicsG2 />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/magic_control_normal" />
+            <corners android:radius="@dimen/magic_corner_radius_mediums" />
+            <hnRoundType />
+            <hnUseGraphicsG2 />
+        </shape>
+    </item>
+</layer-list>

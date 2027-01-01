@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/home_settings_header_height" android:drawable="@androidhnext:color/divider_horizontal_color_magic" android:start="@androidhnext:dimen/margin_l" android:end="@androidhnext:dimen/margin_l" />
+</layer-list>

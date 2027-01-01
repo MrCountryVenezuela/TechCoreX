@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/hwlistpattern_layout_linear" android:paddingTop="@dimen/magic_dimens_listcard_padding_top" android:paddingBottom="@dimen/magic_dimens_listcard_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="35.0dp" app:hwColumnType="card_type" app:hwCutoutMode="never"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/magic_text_size_body1" android:textColor="@color/magic_text_primary_inverse" android:id="@id/hwlistpattern_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/title_recommend_more" android:singleLine="true" android:layout_weight="9.0" android:fontFamily="@string/magic_text_font_family_medium" android:textDirection="locale" />
+</com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout>

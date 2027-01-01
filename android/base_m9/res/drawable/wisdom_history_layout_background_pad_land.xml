@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="58.0dp" android:width="84.0dp" android:viewportWidth="84.0" android:viewportHeight="58.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$wisdom_history_layout_background_pad_land__0" android:pathData="M84,6.41L84,51.59C84,53.819 83.768,54.627 83.332,55.442C82.896,56.257 82.257,56.896 81.442,57.332C80.627,57.768 79.819,58 77.59,58L6.41,58C4.181,58 3.373,57.768 2.558,57.332C1.743,56.896 1.104,56.257 0.668,55.442C0.232,54.627 0,53.819 0,51.59L0,6.41C0,4.181 0.232,3.373 0.668,2.558C1.104,1.743 1.743,1.104 2.558,0.668C3.373,0.232 4.181,0 6.41,0L77.59,0C79.819,0 80.627,0.232 81.442,0.668C82.257,1.104 82.896,1.743 83.332,2.558C83.768,3.373 84,4.181 84,6.41Z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

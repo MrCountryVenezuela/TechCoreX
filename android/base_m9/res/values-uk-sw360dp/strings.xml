@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_home_mode">Редагувати головну сторінку</string>
+    <string name="home_wallpaper">Фон. мал-к гол. екрана</string>
+    <string name="lock_screen_wallpaper">Шпалери екрану блокування</string>
+</resources>

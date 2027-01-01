@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center|bottom" android:orientation="vertical" android:id="@id/floating_panel_hostview" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.android.launcher.FloatingIconsPanel android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:id="@id/floating_panel" android:layout_width="match_parent" android:layout_height="@dimen/floating_icons_panel_height">
+        <com.hihonor.android.launcher.FloatingIconsCellLayout android:id="@id/floating_icons_cell" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.hihonor.android.launcher.FloatingIconsPanel>
+    <include android:layout_gravity="bottom" android:id="@id/floating_page_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/scroll_indicator" />
+</FrameLayout>

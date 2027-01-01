@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.wisdomlayout.view.WisdomLayoutOverviewPanel android:gravity="center" android:layout_gravity="center|bottom" android:orientation="vertical" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="@dimen/overview_panel_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout android:gravity="top" android:orientation="horizontal" android:id="@id/wisdom_layout_cell_button_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="?androidhnext:elementsMarginHorizontalM" android:layout_marginEnd="?androidhnext:elementsMarginHorizontalM">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/original_layout_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/original_layout" android:drawablePadding="?androidhnext:elementsMarginVerticalXS" android:layout_weight="1.0" style="@style/WisdomLayoutTransitionButton" />
+        <Space android:id="@id/space1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/breathable_layout_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/breathable_layout" android:drawablePadding="?androidhnext:elementsMarginVerticalXS" android:layout_weight="1.0" style="@style/WisdomLayoutTransitionButton" />
+        <Space android:id="@id/space2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/category_layout_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/category_layout" android:drawablePadding="?androidhnext:elementsMarginVerticalXS" android:layout_weight="1.0" style="@style/WisdomLayoutTransitionButton" />
+        <Space android:id="@id/space3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/color_layout_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/color_layout" android:drawablePadding="?androidhnext:elementsMarginVerticalXS" android:layout_weight="1.0" style="@style/WisdomLayoutTransitionButton" />
+        <Space android:id="@id/space4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/smart_surround_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/smart_surround_layout" android:drawablePadding="?androidhnext:elementsMarginVerticalXS" android:layout_weight="1.0" style="@style/WisdomLayoutTransitionButton" />
+    </com.hihonor.uikit.hwcolumnlayout.widget.HwColumnLinearLayout>
+</com.hihonor.android.launcher.wisdomlayout.view.WisdomLayoutOverviewPanel>

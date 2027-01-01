@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center_horizontal" android:id="@id/uncheck_ring" android:drawable="@drawable/hncheckbox_inner_circle_off_translucent" android:top="12.0dp" android:bottom="12.0dp" android:start="12.0dp" android:end="12.0dp" />
+    <item android:gravity="center" android:id="@id/circle_bg" android:drawable="@drawable/hncheckbox_circle_bg_translucent" android:top="12.0dp" android:bottom="12.0dp" android:start="12.0dp" android:end="12.0dp" />
+    <item android:id="@id/tick_inner" android:top="12.0dp" android:bottom="12.0dp" android:start="12.0dp" android:end="12.0dp">
+        <clip android:gravity="left" android:drawable="@drawable/hncheckbox_tick_inner_translucent" android:clipOrientation="horizontal" />
+    </item>
+</layer-list>

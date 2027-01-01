@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d alkalmazás található</item>
+        <item quantity="other">%1$d alkalmazás található</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d alkalmazás hozzáadva %2$s mappához.</item>
+        <item quantity="other">%1$d alkalmazás hozzáadva %2$s mappához.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d alkalmazás áthúzása</item>
+        <item quantity="other">%d alkalmazás áthúzása</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d alkalmazás a főképernyőre helyezve</item>
+        <item quantity="other">%d alkalmazás a főképernyőre helyezve</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">A(z) %1$s a főképernyőre (%2$d) helyezve: %3$s %4$s</item>
+        <item quantity="other">A(z) %1$s a főképernyőre (%2$d) helyezve: %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d alkalmazás</item>
+        <item quantity="other">%1$d alkalmazás</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d értesítés</item>
+        <item quantity="other">%1$d értesítés</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d értesítés</item>
+        <item quantity="other">%1$s, %2$s, %3$d értesítés</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">%d. oszlop</item>
+        <item quantity="other">%d. oszlop</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">%d. sor</item>
+        <item quantity="other">%d. sor</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Húzza a következőt a dokkoló %2$d. pozíciójára: %1$s.</item>
+        <item quantity="other">Húzza a következőt a dokkoló %2$d. pozíciójára: %1$s.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d értesítés</item>
+        <item quantity="other">%1$s, %2$d értesítés</item>
+    </plurals>
+</resources>

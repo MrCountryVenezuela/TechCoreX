@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/hwedittext_color_click" />
+            <corners android:topLeftRadius="@dimen/magic_corner_radius_inputbox" android:topRightRadius="0.0dp" android:bottomLeftRadius="@dimen/magic_corner_radius_inputbox" android:bottomRightRadius="0.0dp" />
+        </shape>
+    </item>
+</selector>

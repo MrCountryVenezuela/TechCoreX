@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.Cling android:background="@color/magic_focused_color_2" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingTop="@dimen/piching_tip_margin_top" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/piching_tip_margin_left">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/russia_piching_tip" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/piching_tip_show_text" android:layout_below="@id/img" android:layout_centerHorizontal="true" android:layout_marginStart="40.0dp" style="@style/ClingText" />
+    </RelativeLayout>
+</com.hihonor.android.launcher.Cling>

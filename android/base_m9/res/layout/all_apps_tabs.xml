@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.drawer.InterceptingViewPager android:layout_gravity="center|top" android:id="@id/all_apps_tabs_view_pager" android:paddingTop="@dimen/all_apps_header_top_padding" android:clipChildren="false" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/all_apps_tab_margin_top" launcher:pageIndicator="@id/tabs"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/all_apps_rv_layout" />
+    <include layout="@layout/all_apps_rv_layout" />
+</com.hihonor.android.launcher.drawer.InterceptingViewPager>

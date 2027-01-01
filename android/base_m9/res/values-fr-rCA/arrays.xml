@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="select_form">
+        <item>"Utiliser le fond d'écran d'accueil"</item>
+        <item>"Utiliser un autre fond d'écran"</item>
+    </string-array>
+</resources>

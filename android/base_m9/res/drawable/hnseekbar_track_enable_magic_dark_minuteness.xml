@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/background" android:drawable="@drawable/hnseekbar_bg_magic_dark_minuteness" />
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/secondaryProgress">
+        <scale android:drawable="@drawable/hnseekbar_secondary_magic_dark_minuteness" android:scaleWidth="100%" />
+    </item>
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/progress">
+        <scale android:drawable="@drawable/hnseekbar_primary_magic_dark_minuteness" android:scaleWidth="100%" />
+    </item>
+</layer-list>

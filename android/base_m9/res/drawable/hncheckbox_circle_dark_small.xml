@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:id="@id/uncheck_ring" android:drawable="@drawable/hncheckbox_circle_off_dark" />
+    <item android:gravity="center" android:id="@id/circle_bg" android:drawable="@drawable/hncheckbox_circle_bg_dark" />
+    <item android:id="@id/tick_inner">
+        <clip android:gravity="left" android:drawable="@drawable/hncheckbox_tick_inner_dark" android:clipOrientation="horizontal" />
+    </item>
+</layer-list>

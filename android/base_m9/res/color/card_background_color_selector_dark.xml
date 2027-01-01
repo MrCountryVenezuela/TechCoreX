@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:color="@color/magic_clickeffic_listcard_color_dark" />
+    <item android:state_selected="true" android:color="@color/magic_color_listcard_highlight_dark" />
+</selector>

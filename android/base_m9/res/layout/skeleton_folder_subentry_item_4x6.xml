@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.module.launcher.magiccube.view.Skeleton.FolderFrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_iconsize4x6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/skeleton_folder_item_4x6" />
+        <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/custom_magic_cube_skeleton_card_2dp" layout="@layout/skeleton_folder_item_4x6" />
+        <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/custom_magic_cube_skeleton_card_2dp" layout="@layout/skeleton_folder_item_4x6" />
+    </LinearLayout>
+</com.hihonor.android.module.launcher.magiccube.view.Skeleton.FolderFrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/hntickradiobutton_size" android:width="@dimen/hntickradiobutton_size" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="tick_half1" android:fillColor="@color/magic_accent" android:pathData="M10.8322,16.4547C10.7165,16.5703 10.543,16.7438 10.3117,16.9752C9.9971,17.2898 9.4935,17.3003 9.1664,17.0066L9.1292,16.9712L3.2004,11.0424C3.0377,10.8797 3.0377,10.6159 3.2004,10.4532L3.7897,9.8639C3.9438,9.7098 4.1887,9.7017 4.3524,9.8396L4.3789,9.8639L9.7223,15.2075" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    <path android:name="tick_half2" android:fillColor="@color/magic_accent" android:pathData="M9.7223,15.2075L19.6169,5.3129C19.7796,5.1502 20.0434,5.1502 20.2062,5.3129L20.7954,5.9022C20.9581,6.0649 20.9581,6.3287 20.7954,6.4914L10.3117,16.9752C9.9971,17.2898 9.4935,17.3003 9.1664,17.0066L9.1292,16.9712C8.8911,16.7331 8.7126,16.5546 8.5935,16.4356" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

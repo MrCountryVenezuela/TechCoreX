@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="widget_big">
+            <animator name="animpara">
+                <parameter name="stiffness" val="600" />
+                <parameter name="damping" val="26" />
+                <parameter name="duration" val="800" />
+            </animator>
+            <animator name="ripple">
+                <parameter name="impactRadius" val="2000" />
+                <parameter name="amplitudeCoefficient" val="40" />
+                <parameter name="velocity" val="1.8" />
+                <parameter name="duration" val="700" />
+            </animator>
+        </target>
+        <target name="widget_small">
+            <animator name="animpara">
+                <parameter name="stiffness" val="600" />
+                <parameter name="damping" val="30" />
+                <parameter name="duration" val="800" />
+            </animator>
+            <animator name="ripple">
+                <parameter name="impactRadius" val="1200" />
+                <parameter name="amplitudeCoefficient" val="30" />
+                <parameter name="velocity" val="1.5" />
+                <parameter name="duration" val="650" />
+            </animator>
+        </target>
+        <target name="icon_normal">
+            <animator name="animpara">
+                <parameter name="stiffness" val="600" />
+                <parameter name="damping" val="35" />
+                <parameter name="duration" val="800" />
+            </animator>
+            <animator name="ripple">
+                <parameter name="impactRadius" val="500" />
+                <parameter name="amplitudeCoefficient" val="20" />
+                <parameter name="velocity" val="1.8" />
+                <parameter name="duration" val="600" />
+            </animator>
+        </target>
+    </level>
+</scene>

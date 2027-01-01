@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/set_shortcut_linear_layout" android:background="@drawable/curvature_bg_drawable" android:layout_width="190.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwrecyclerview.widget.HwRecyclerView android:id="@id/set_shortcut_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:outlineSpotShadowColor="@color/magic_color_traffic_5" />
+</LinearLayout>

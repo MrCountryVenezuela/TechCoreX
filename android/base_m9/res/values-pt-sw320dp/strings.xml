@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folder_top_apps">"Aplocat
+Top"</string>
+    <string name="home_wallpaper">Tela inicial</string>
+    <string name="lock_screen_wallpaper">Tela de bloqueio</string>
+</resources>

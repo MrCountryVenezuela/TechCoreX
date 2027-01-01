@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d sovellus löytyi</item>
+        <item quantity="other">%1$d sovellusta löytyi</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d sovellus lisättiin kohteeseen %2$s.</item>
+        <item quantity="other">%1$d sovellus lisättiin kohteeseen %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Vedetään %d sovellusta</item>
+        <item quantity="other">Vedetään %d sovellusta</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d sovellus asetettu aloitusnäytölle</item>
+        <item quantity="other">%d sovellusta asetettu aloitusnäytölle</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s asetettu aloitusnäytölle %2$d kohteeseen %3$s, %4$s</item>
+        <item quantity="other">%1$s asetettu aloitusnäytölle %2$d kohteeseen %3$s, %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d sovellus</item>
+        <item quantity="other">%1$d sovellusta</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d ilmoitus</item>
+        <item quantity="other">%1$d ilmoitusta</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d ilmoitus</item>
+        <item quantity="other">%1$s, %2$s, %3$d ilmoitusta</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Sarake %d</item>
+        <item quantity="other">sarake %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Rivi %d</item>
+        <item quantity="other">rivi %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Vedä %1$s palkin kohtaan %2$d.</item>
+        <item quantity="other">Vedä %1$s palkin kohtaan %2$d.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d uusi ilmoitus</item>
+        <item quantity="other">%d uutta ilmoitusta</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d ilmoitus</item>
+        <item quantity="other">%1$s, %2$d ilmoitukset</item>
+    </plurals>
+</resources>

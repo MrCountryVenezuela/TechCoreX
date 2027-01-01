@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>ഞായറാഴ്‌ച</item>
+        <item>തിങ്കളാഴ്‌ച</item>
+        <item>ചൊവ്വാഴ്‌ച</item>
+        <item>ബുധനാഴ്‌ച</item>
+        <item>വ്യാഴാഴ്‌ച</item>
+        <item>വെള്ളിയാഴ്‌ച</item>
+        <item>ശനിയാഴ്‌ച</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>ഉപയോക്തൃ ഹോം സ്ക്രീൻ വാൾപേപ്പർ</item>
+        <item>മറ്റ് വാൾപേപ്പറുകൾ ഉപയോഗിക്കുക</item>
+    </string-array>
+</resources>

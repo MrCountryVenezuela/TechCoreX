@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.extension.hndesktop.DesktopLinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center" android:id="@id/desktop_mode_button_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.android.launcher.BubbleTextView android:layout_gravity="center" android:id="@id/desktop_mode_button" android:layout_width="@dimen/custom_desktop_button_size" android:layout_height="@dimen/custom_desktop_button_size" android:layout_marginBottom="@dimen/custom_desktop_button_margin" />
+        <com.hihonor.android.launcher.BubbleTextView android:layout_gravity="center" android:id="@id/desktop_exit_button" android:visibility="invisible" android:layout_width="@dimen/custom_desktop_button_size" android:layout_height="@dimen/custom_desktop_button_size" android:layout_marginBottom="@dimen/custom_desktop_button_margin" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:id="@id/desktop_template_button_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.android.launcher.BubbleTextView android:layout_gravity="center" android:id="@id/desktop_template_button" android:layout_width="@dimen/custom_desktop_button_size" android:layout_height="@dimen/custom_desktop_button_size" android:layout_marginBottom="@dimen/custom_desktop_button_margin" />
+    </LinearLayout>
+</com.hihonor.android.launcher.extension.hndesktop.DesktopLinearLayout>

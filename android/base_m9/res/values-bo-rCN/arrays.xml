@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>གཟའ་ཉི་མ།</item>
+        <item>གཟའ་ཟླ་བ།</item>
+        <item>གཟའ་མིག་དམར།</item>
+        <item>གཟའ་ལྷག་པ།</item>
+        <item>གཟའ་ཕུར་བུ།</item>
+        <item>གཟའ་པ་སངས།</item>
+        <item>གཟའ་སྤེན་པ།</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>ཅོག་ངོས་ལྡེབས་ཤོག་སྤྱོད་པ།</item>
+        <item>ལྡེབས་ཤོག་གཞན་སྤྱོད་པ།</item>
+    </string-array>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/hwswitch_thumb_height" android:width="@dimen/hwswitch_thumb_height" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/hnswitch_disable_thumb_round_first_layer_dark" android:pathData="M10,10m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <path android:name="thumb" android:fillColor="@color/magic_color_fg_inverse_dark" android:pathData="M10,10m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" android:fillAlpha="@dimen/hnswitch_bg_alpha_dark" />
+</vector>

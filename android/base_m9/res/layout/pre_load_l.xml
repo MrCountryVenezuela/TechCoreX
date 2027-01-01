@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="40.0dp" layout="@layout/pre_load_top_layout" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:layout_marginStart="?androidhnext:elementsMarginVerticalM2" android:layout_marginEnd="?androidhnext:elementsMarginVerticalM2">
+            <include android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" layout="@layout/pre_load_l_content" />
+            <include android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="?androidhnext:elementsMarginVerticalM2" layout="@layout/pre_load_l_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginBottom="?androidhnext:elementsMarginVerticalM2" android:layout_weight="1.0" android:layout_marginStart="?androidhnext:elementsMarginVerticalM2" android:layout_marginEnd="?androidhnext:elementsMarginVerticalM2">
+            <include android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" layout="@layout/pre_load_l_content" />
+            <include android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="?androidhnext:elementsMarginVerticalM2" layout="@layout/pre_load_l_content" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

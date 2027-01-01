@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.servicecore.recall.widget.roundimage.RoundedImageView android:layout_gravity="center" android:id="@id/recall_icon" android:layout_width="@dimen/dip_72" android:layout_height="@dimen/dip_72" android:layout_marginTop="@dimen/dip_20" android:scaleType="centerCrop" app:riv_corner_radius="@dimen/magic_corner_radius_card" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body1" android:textColor="@color/magic_color_text_primary" android:gravity="center" android:layout_gravity="center" android:id="@id/recall_context" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dip_12" android:layout_marginBottom="@dimen/magic_dimens_element_vertical_middle" android:fontFamily="@string/magic_text_font_family_regular" android:layout_marginStart="@dimen/magic_dimens_default_top" android:layout_marginEnd="@dimen/magic_dimens_default_top" />
+</LinearLayout>

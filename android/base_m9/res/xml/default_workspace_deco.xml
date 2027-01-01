@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<favorites
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <favorite launcher:className="com.android.contacts.activities.DialtactsActivity" launcher:container="-100" launcher:packageName="com.android.contacts" launcher:screen="0" launcher:x="0" launcher:y="0" />
+    <favorite launcher:className="com.hihonor.camera" launcher:container="-100" launcher:packageName="com.hihonor.camera" launcher:screen="0" launcher:x="1" launcher:y="0" />
+    <favorite launcher:className="com.hihonor.android.totemweather.WeatherHome" launcher:container="-100" launcher:packageName="com.hihonor.android.totemweather" launcher:screen="0" launcher:x="2" launcher:y="0" />
+    <favorite launcher:className="com.android.calendar.AllInOneActivity" launcher:container="-100" launcher:packageName="com.hihonor.calendar" launcher:screen="0" launcher:x="0" launcher:y="1" />
+    <favorite launcher:className="com.android.deskclock.AlarmsMainActivity" launcher:container="-100" launcher:packageName="com.hihonor.deskclock" launcher:screen="0" launcher:x="1" launcher:y="1" />
+    <favorite launcher:className="com.hihonor.calculator.Calculator" launcher:container="-100" launcher:packageName="com.hihonor.calculator" launcher:screen="0" launcher:x="2" launcher:y="1" />
+    <favorite launcher:className="com.hihonor.notes.NotePadActivity" launcher:container="-100" launcher:packageName="com.hihonor.notepad" launcher:screen="0" launcher:x="0" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.health.splash.SplashActivity" launcher:container="-100" launcher:packageName="com.hihonor.health" launcher:screen="0" launcher:x="1" launcher:y="2" />
+    <favorite launcher:className="com.netease.cloudmusic.activity.MainActivity" launcher:container="-100" launcher:packageName="com.hihonor.cloudmusic" launcher:screen="0" launcher:x="2" launcher:y="2" />
+</favorites>

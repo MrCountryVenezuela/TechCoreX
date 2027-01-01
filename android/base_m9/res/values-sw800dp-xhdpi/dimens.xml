@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_icon_drawable_padding">5.0dp</dimen>
+    <dimen name="app_icon_padding_left">2.5dp</dimen>
+    <dimen name="button_bar_height_plus_padding">150.0dp</dimen>
+    <dimen name="custom_point_navigation_space_long">17.0dp</dimen>
+    <dimen name="docker_container_width_hor">6.5dp</dimen>
+    <dimen name="docker_line_area_width">34.0dp</dimen>
+    <dimen name="docker_line_height">35.0dp</dimen>
+    <dimen name="docker_line_width">4.0dp</dimen>
+    <dimen name="hotseat_cell_height">175.0dp</dimen>
+    <dimen name="naviview_position_offset_y">13.0dp</dimen>
+    <dimen name="point_navigation_size_scale">1.5</dimen>
+    <dimen name="workspace_top_padding_offset">21.0dp</dimen>
+</resources>

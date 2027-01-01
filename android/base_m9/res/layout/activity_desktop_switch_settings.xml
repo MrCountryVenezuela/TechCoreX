@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/magic_color_bg_cardview" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.widget.HwToolbar android:id="@id/desktop_settings_toolbar" android:background="@color/magic_color_bg_cardview" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+    <com.hihonor.uikit.hwscrollview.widget.HwScrollView android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/desktop_settings_toolbar">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:gravity="center" android:orientation="vertical" android:id="@id/desktop_introduce_content" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" layout="@layout/desktop_switch_settings_introduce_layout" />
+            <com.hihonor.android.launcher.extension.hndesktop.switchsetting.DesktopSwitchContainer android:orientation="horizontal" android:id="@id/desktop_mode_switch" android:background="@drawable/bg_cardview_border" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/magic_dimens_element_vertical_large" android:baselineAligned="false" android:layout_marginStart="@dimen/magic_dimens_element_horizontal_middle_2" android:layout_marginEnd="@dimen/magic_dimens_element_horizontal_middle_2" app:layout_constraintTop_toBottomOf="@id/desktop_introduce_content">
+                <include layout="@layout/hwlistpattern_singleline_with_right_switch" />
+            </com.hihonor.android.launcher.extension.hndesktop.switchsetting.DesktopSwitchContainer>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.hihonor.uikit.hwscrollview.widget.HwScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/ic_launcher_clear_normal_holo_bg" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="@dimen/delete_zone_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody3" android:ellipsize="end" android:gravity="center" android:id="@id/hat_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="?androidhnext:textFontFamilyRegular" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/selected_num_tip_text_size" android:textColor="@color/default_text_color" android:gravity="center" android:id="@id/selected_num_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="?androidhnext:textFontFamilyRegular" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody3" android:textColor="@color/default_text_color" android:gravity="center" android:id="@id/selected_additional_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="?androidhnext:textFontFamilyRegular" />
+</LinearLayout>

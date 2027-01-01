@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/textfield_bubble_corner_radius" />
+    <solid android:color="@color/textfield_bubble_bg_color" />
+    <padding android:left="@dimen/textfield_bubble_left_distance" android:top="@dimen/textfield_bubble_top_distance" android:right="@dimen/textfield_bubble_left_distance" android:bottom="@dimen/textfield_bubble_top_distance" />
+</shape>

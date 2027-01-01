@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="icon_normal">
+            <animator name="animpara">
+                <parameter name="stiffness" val="215" />
+                <parameter name="damping" val="16" />
+                <parameter name="duration" val="650" />
+            </animator>
+            <animator name="ripple">
+                <parameter name="impactRadius" val="500" />
+                <parameter name="amplitudeCoefficient" val="9" />
+                <parameter name="velocity" val="1" />
+                <parameter name="duration" val="500" />
+            </animator>
+        </target>
+    </level>
+</scene>

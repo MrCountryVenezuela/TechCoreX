@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:viewportWidth="96.0" android:viewportHeight="96.0" app:firstLayerGradientColor="@color/squeeze_effect_gradient_test_2" app:iconSrc="@drawable/icsvg_hnlauncher_squeeze_current_filled" app:tint="@color/selector_tint" app:width="32.0dp" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

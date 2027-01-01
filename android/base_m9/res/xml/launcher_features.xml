@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LauncherFeature>
+    <OwnFeature>
+        <Feature>
+            <Name>locateWidgetWithAnimation</Name>
+            <IsAvailable>true</IsAvailable>
+            <Description>YOYO建议添卡入口动态呈现</Description>
+        </Feature>
+        <Feature>
+            <Name>isSupportHAppClone</Name>
+            <IsAvailable>true</IsAvailable>
+            <Description>H应用克隆</Description>
+        </Feature>
+        <Feature>
+            <Name>CardBackground_blur</Name>
+            <IsAvailable>true</IsAvailable>
+            <Description>卡片背景模糊</Description>
+        </Feature>
+        <Feature>
+            <Name>GestureRecentsTransitionWhenMove</Name>
+            <IsAvailable>true</IsAvailable>
+            <Description>move事件中注册recents远程动效</Description>
+        </Feature>
+        <Feature>
+            <Name>StackRecentsStyle</Name>
+            <Checker>com.hihonor.android.launcher.feature.checker.StackRecentsChecker</Checker>
+            <IsAvailable>true</IsAvailable>
+            <Domain>最近任务</Domain>
+            <Description>最近任务堆叠样式</Description>
+        </Feature>
+    </OwnFeature>
+    <ExternalFeature>
+        <Feature>
+            <Name>TransparentWeather</Name>
+            <Checker>com.hihonor.android.launcher.feature.checker.TransparentWeatherChecker</Checker>
+            <IsAvailable>true</IsAvailable>
+            <Domain>天气</Domain>
+            <Description>透明天气风格</Description>
+            <UpdateApkChange>com.hihonor.android.totemweather</UpdateApkChange>
+        </Feature>
+    </ExternalFeature>
+</LauncherFeature>

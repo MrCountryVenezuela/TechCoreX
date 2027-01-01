@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>ថ្ងៃអាទិត្យ</item>
+        <item>ថ្ងៃច័ន្ទ</item>
+        <item>ថ្ងៃអង្គារ</item>
+        <item>ថ្ងៃពុធ</item>
+        <item>ថ្ងៃព្រហស្បតិ៍</item>
+        <item>ថ្ងៃសុក្រ</item>
+        <item>ថ្ងៃសៅរ៍</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>ប្រើផ្ទៃលម្អអេក្រង់ទំព័រដើម</item>
+        <item>ប្រើផ្ទៃលម្អអេក្រង់ផ្សេងទៀត</item>
+    </string-array>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.cardstyle.customize.CustomizeBottomSheet android:gravity="bottom" android:id="@id/card_sliding_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:hwDragContentView="@id/dragviewContent" app:hwDragView="@id/card_fragment_dragView" app:hwEnableAnchor="false" app:hwEnableSafeBottom="false" app:hwEnableSafeHorizontal="false" app:hwInitialState="expanded" app:hwUsedInLauncher="true" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="vertical" android:id="@id/bottomBgView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.hihonor.android.launcher.cardstyle.customize.CardFragmentDragView android:orientation="vertical" android:id="@id/card_fragment_dragView" android:focusable="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/service_card_top_margin">
+        <View android:id="@id/bottomCardBgView" android:layout_width="match_parent" android:layout_height="0.0dp" />
+        <FrameLayout android:id="@id/dragviewContent" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.hihonor.android.launcher.cardstyle.customize.CardFragmentDragView>
+</com.hihonor.android.launcher.cardstyle.customize.CustomizeBottomSheet>

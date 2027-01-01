@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwimageview.widget.HwImageView android:id="@id/calendars_card_view_top_1" android:background="@drawable/ic_top_calendars_pad" android:layout_width="match_parent" android:layout_height="@dimen/yoyo_ui_16dp" />
+    <com.hihonor.uikit.hwimageview.widget.HwImageView android:id="@id/calendars_card_view_top_2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/yoyo_ui_12dp" android:layout_marginBottom="@dimen/yoyo_ui_16dp" android:src="@drawable/ic_calendars_left_pad" android:layout_below="@id/calendars_card_view_top_1" />
+    <com.hihonor.uikit.hwimageview.widget.HwImageView android:id="@id/notepad_top_circle" android:layout_width="@dimen/yoyo_ui_16dp" android:layout_height="@dimen/yoyo_ui_16dp" android:layout_marginBottom="@dimen/service_card_top_margin" android:src="@drawable/circle_calendars_pad" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/yoyo_ui_24dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

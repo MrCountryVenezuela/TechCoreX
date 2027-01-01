@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.views.GroupedTaskView android:focusable="true" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:defaultFocusHighlightEnabled="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:androidprv="http://schemas.android.com/apk/prv/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/recents_task_view_header" />
+    <View android:id="@id/background" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.android.quickstep.views.TaskThumbnailView android:id="@id/snapshot" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/recents_task_view_header_height" />
+    <com.android.quickstep.views.TaskThumbnailView android:id="@id/bottomright_snapshot" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/lock_to_app_fab" android:background="@drawable/recents_lock_to_task_button_bg" android:visibility="invisible" android:layout_width="@dimen/recents_lock_to_app_size" android:layout_height="@dimen/recents_lock_to_app_size" android:contentDescription="@string/recents_lock_to_app_button_label" android:alpha="0.0" android:translationZ="3.0dp">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center" android:layout_width="@dimen/recents_lock_to_app_icon_size" android:layout_height="@dimen/recents_lock_to_app_icon_size" android:src="@drawable/recents_lock_to_app_pin" />
+    </FrameLayout>
+    <com.android.quickstep.views.IconView android:id="@id/icon" android:focusable="false" android:layout_width="@dimen/task_thumbnail_icon_size" android:layout_height="@dimen/task_thumbnail_icon_size" android:importantForAccessibility="no" />
+    <com.android.quickstep.views.IconView android:id="@id/bottomRight_icon" android:focusable="false" android:layout_width="@dimen/task_thumbnail_icon_size" android:layout_height="@dimen/task_thumbnail_icon_size" android:importantForAccessibility="no" />
+</com.android.quickstep.views.GroupedTaskView>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">%1$d개의 앱 찾음</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="other">%1$d개 애플리케이션이 %2$s에 추가되었습니다.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">%d 앱 드래그 중</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">%d 앱이 홈 화면에 배치됨</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$s 앱이 %3$s %4$s의 %2$d 홈 화면에 배치됨</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">%1$d개의 앱</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">%1$d개의 알림</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">%1$s, %2$s, %3$d개 알림</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">%d열</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">%d행</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">%1$s을(를) 드래그하여 도크의 %2$d에 배치하십시오.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">새 알림 %d개</item>
+        <item quantity="other">새 알림 %d개</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s, %2$d 알림</item>
+    </plurals>
+</resources>

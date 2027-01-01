@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="HwViewPager">
+            <animator name="HwSpringAnimator">
+                <parameter name="stiffness" val="228.0" />
+                <parameter name="damping" val="30.0" />
+                <parameter name="minFlingVelocity" val="1200.0" />
+                <parameter name="pageThreshold" val="0.5" />
+            </animator>
+        </target>
+    </level>
+</scene>

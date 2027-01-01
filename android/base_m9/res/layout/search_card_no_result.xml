@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/search_card_no_result" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/magic_dimens_element_horizontal_large" android:layout_marginEnd="@dimen/magic_dimens_element_horizontal_large"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center" android:background="@drawable/card_list_search_no_result_icon" android:layout_width="@dimen/card_list_search_no_result_icon_size" android:layout_height="@dimen/card_list_search_no_result_icon_size" android:scaleType="center" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody2" android:textColor="@color/honor_magic_color_text_secondary" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="?androidhnext:elementsMarginVerticalM" android:text="@string/add_app_search_no_data" android:fontFamily="?androidhnext:textFontFamilyRegular" />
+</LinearLayout>

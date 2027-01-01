@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Sekmadienis</item>
+        <item>Pirmadienis</item>
+        <item>Antradienis</item>
+        <item>Trečiadienis</item>
+        <item>Ketvirtadienis</item>
+        <item>Penktadienis</item>
+        <item>Šeštadienis</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Naudoti pradžios rodinio foną</item>
+        <item>Naudoti kitus fonus</item>
+    </string-array>
+</resources>

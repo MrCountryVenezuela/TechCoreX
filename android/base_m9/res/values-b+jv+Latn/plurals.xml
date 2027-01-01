@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">Apl %1$d ditemokake</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="other">%1$d aplikasi ditambahake menyang %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">Nyeret %d apl</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">%d apl diselehake ing layar ngarep</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$s diselehake ana ing layar ngarep %2$d jam %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">%1$d apl</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">%1$d notifikasi</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">Notifikasi %1$s, %2$s, %3$d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">Kolom %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">Larik %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">Seret %1$s menyang posisi %2$d ing dok.</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s, %2$d notifikasi</item>
+    </plurals>
+</resources>

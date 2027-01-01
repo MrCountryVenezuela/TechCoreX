@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="string" name="cell_height_factor" format="float">1.56</item>
+    <item type="string" name="cell_width_factor" format="float">1.61</item>
+    <item type="string" name="icon_padding_top_factor" format="float">0.05</item>
+</resources>

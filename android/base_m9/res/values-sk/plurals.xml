@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Počet nájdených aplikácií: %1$d</item>
+        <item quantity="few">Počet nájdených aplikácií: %1$d</item>
+        <item quantity="many">Počet nájdených aplikácií: %1$d</item>
+        <item quantity="other">Počet nájdených aplikácií: %1$d</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d aplikácia pridaná do %2$s.</item>
+        <item quantity="few">%1$d aplikácie pridaného do %2$s.</item>
+        <item quantity="many">%1$d aplikácie pridaného do %2$s.</item>
+        <item quantity="other">%1$d aplikácie pridaného do %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Ťahá sa %d aplikácia</item>
+        <item quantity="few">Ťahajú sa %d aplikácie</item>
+        <item quantity="many">Ťahá sa %d aplikácií</item>
+        <item quantity="other">Ťahá sa %d aplikácií</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">Na domovskú obrazovku bola umiestnená %d aplikácia</item>
+        <item quantity="few">Na domovskú obrazovku boli umiestnené %d aplikácie</item>
+        <item quantity="many">Na domovskú obrazovku bolo umiestnených %d aplikácií</item>
+        <item quantity="other">Na domovskú obrazovku bolo umiestnených %d aplikácií</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">Aplikácia %1$s bola umiestnená na domovskú obrazovku %2$d do umiestnenia %3$s a %4$s</item>
+        <item quantity="few">Aplikácia %1$s bola umiestnená na domovskú obrazovku %2$d do umiestnenia %3$s a %4$s</item>
+        <item quantity="many">Aplikácia %1$s bola umiestnená na domovskú obrazovku %2$d do umiestnenia %3$s a %4$s</item>
+        <item quantity="other">Aplikácia %1$s bola umiestnená na domovskú obrazovku %2$d do umiestnenia %3$s a %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplikácia</item>
+        <item quantity="few">%1$d aplikácie</item>
+        <item quantity="many">%1$d aplikácií</item>
+        <item quantity="other">%1$d aplikácií</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d upozornenie</item>
+        <item quantity="few">%1$d upozornenia</item>
+        <item quantity="many">%1$d upozornení</item>
+        <item quantity="other">%1$d upozornení</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d upozornenie</item>
+        <item quantity="few">%1$s, %2$s, %3$d upozornenia</item>
+        <item quantity="many">%1$s, %2$s, %3$d upozornení</item>
+        <item quantity="other">%1$s, %2$s, %3$d upozornení</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Stĺpec %d</item>
+        <item quantity="few">Stĺpec %d</item>
+        <item quantity="many">Stĺpec %d</item>
+        <item quantity="other">Stĺpec %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Riadok %d</item>
+        <item quantity="few">Riadok %d</item>
+        <item quantity="many">Riadok %d</item>
+        <item quantity="other">Riadok %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Potiahnite položku %1$s na miesto %2$d v paneli.</item>
+        <item quantity="few">Potiahnite položku %1$s na miesto %2$d v paneli.</item>
+        <item quantity="many">Potiahnite položku %1$s na miesto %2$d v paneli.</item>
+        <item quantity="other">Potiahnite položku %1$s na miesto %2$d v paneli.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nové upozornenie</item>
+        <item quantity="few">%d nové upozornenia</item>
+        <item quantity="many">%d new notifications</item>
+        <item quantity="other">%d nových upozornení</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d notifikácia</item>
+        <item quantity="few">%1$s, počet notifikácií: %2$d</item>
+        <item quantity="many">%1$s, počet notifikácií: %2$d</item>
+        <item quantity="other">%1$s, počet notifikácií: %2$d</item>
+    </plurals>
+</resources>

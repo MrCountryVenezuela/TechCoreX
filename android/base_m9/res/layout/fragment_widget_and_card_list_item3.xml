@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/magic_color_subheader_divider" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeSubTitle3" android:textColor="@color/magic_color_text_secondary" android:gravity="center_vertical" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/application_card" android:fontFamily="?androidhnext:textFontFamilyMedium" android:layout_marginStart="?androidhnext:maxPaddingStart" android:layout_marginEnd="?androidhnext:maxPaddingEnd" />
+</LinearLayout>

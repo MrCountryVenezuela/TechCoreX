@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Знайдено %1$d програму</item>
+        <item quantity="few">Знайдено програми (%1$d)</item>
+        <item quantity="many">Знайдено програми (%1$d)</item>
+        <item quantity="other">Знайдено програми (%1$d)</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d програму додано в %2$s.</item>
+        <item quantity="few">Додано програм до папки %2$s: %1$d.</item>
+        <item quantity="many">Додано програм до папки %2$s: %1$d.</item>
+        <item quantity="other">Додано програм до папки %2$s: %1$d.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Перетягування %d додатка</item>
+        <item quantity="few">Перетягування %d додатків</item>
+        <item quantity="many">Перетягування %d додатків</item>
+        <item quantity="other">Перетягування %d додатка</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d додаток розміщено на головному екрані</item>
+        <item quantity="few">%d додатки розміщено на головному екрані</item>
+        <item quantity="many">%d додатків розміщено на головному екрані</item>
+        <item quantity="other">%d додатка розміщено на головному екрані</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">Додаток %1$s розміщено на головному екрані %2$d: %3$s, %4$s</item>
+        <item quantity="few">Додаток %1$s розміщено на головному екрані %2$d: %3$s, %4$s</item>
+        <item quantity="many">Додаток %1$s розміщено на головному екрані %2$d: %3$s, %4$s</item>
+        <item quantity="other">Додаток %1$s розміщено на головному екрані %2$d: %3$s, %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d додаток</item>
+        <item quantity="few">%1$d додатки</item>
+        <item quantity="many">%1$d додатків</item>
+        <item quantity="other">%1$d додатка</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d сповіщення</item>
+        <item quantity="few">%1$d сповіщення</item>
+        <item quantity="many">%1$d сповіщень</item>
+        <item quantity="other">%1$d сповіщення</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d сповіщення</item>
+        <item quantity="few">%1$s, %2$s, %3$d сповіщення</item>
+        <item quantity="many">%1$s, %2$s, %3$d сповіщень</item>
+        <item quantity="other">%1$s, %2$s, %3$d сповіщення</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">стовпець %d</item>
+        <item quantity="few">стовпець %d</item>
+        <item quantity="many">стовпець %d</item>
+        <item quantity="other">стовпець %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">рядок %d</item>
+        <item quantity="few">рядок %d</item>
+        <item quantity="many">рядок %d</item>
+        <item quantity="other">рядок %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Перетягніть %1$s у положення %2$d на док-панелі.</item>
+        <item quantity="few">Перетягніть %1$s у положення %2$d на док-панелі.</item>
+        <item quantity="many">Перетягніть %1$s у положення %2$d на док-панелі.</item>
+        <item quantity="other">Перетягніть %1$s у положення %2$d на док-панелі.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d нове сповіщення</item>
+        <item quantity="few">%d нові сповіщення</item>
+        <item quantity="many">%d нових сповіщень</item>
+        <item quantity="other">%d нового сповіщення</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%2$d сповіщення від додатка \"%1$s\"</item>
+        <item quantity="few">%2$d сповіщення від додатка \"%1$s\"</item>
+        <item quantity="many">%2$d сповіщень від додатка \"%1$s\"</item>
+        <item quantity="other">%2$d сповіщення від додатка \"%1$s\"</item>
+    </plurals>
+</resources>

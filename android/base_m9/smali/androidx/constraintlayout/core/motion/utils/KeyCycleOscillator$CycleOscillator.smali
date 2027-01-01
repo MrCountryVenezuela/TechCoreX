@@ -1,0 +1,512 @@
+.class public Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;
+.super Ljava/lang/Object;
+.source "KeyCycleOscillator.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "CycleOscillator"
+.end annotation
+
+
+# instance fields
+.field public final OFFST:I
+
+.field public final PHASE:I
+
+.field public final VALUE:I
+
+.field public mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
+
+.field public mOffset:[F
+
+.field public mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+.field public mPathLength:F
+
+.field public mPeriod:[F
+
+.field public mPhase:[F
+
+.field public mPosition:[D
+
+.field public mScale:[F
+
+.field public mSplineSlopeCache:[D
+
+.field public mSplineValueCache:[D
+
+.field public mValues:[F
+
+.field public final mVariesBy:I
+
+.field public mWaveShape:I
+
+
+# direct methods
+.method public constructor <init>(ILjava/lang/String;II)V
+    .locals 2
+
+    .line 321
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 304
+    new-instance v0, Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    invoke-direct {v0}, Landroidx/constraintlayout/core/motion/utils/Oscillator;-><init>()V
+
+    iput-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    const/4 v1, 0x0
+
+    iput v1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->OFFST:I
+
+    const/4 v1, 0x1
+
+    iput v1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->PHASE:I
+
+    const/4 v1, 0x2
+
+    iput v1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->VALUE:I
+
+    iput p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mWaveShape:I
+
+    iput p3, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mVariesBy:I
+
+    .line 324
+    invoke-virtual {v0, p1, p2}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->setType(ILjava/lang/String;)V
+
+    .line 325
+    new-array p1, p4, [F
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mValues:[F
+
+    .line 326
+    new-array p1, p4, [D
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPosition:[D
+
+    .line 327
+    new-array p1, p4, [F
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPeriod:[F
+
+    .line 328
+    new-array p1, p4, [F
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOffset:[F
+
+    .line 329
+    new-array p1, p4, [F
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPhase:[F
+
+    .line 330
+    new-array p1, p4, [F
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mScale:[F
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getSlope(F)D
+    .locals 13
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x2
+
+    const/4 v3, 0x1
+
+    if-eqz v0, :cond_0
+
+    float-to-double v4, p1
+
+    iget-object v6, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineSlopeCache:[D
+
+    .line 354
+    invoke-virtual {v0, v4, v5, v6}, Landroidx/constraintlayout/core/motion/utils/CurveFit;->getSlope(D[D)V
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
+
+    iget-object v6, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    .line 355
+    invoke-virtual {v0, v4, v5, v6}, Landroidx/constraintlayout/core/motion/utils/CurveFit;->getPos(D[D)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineSlopeCache:[D
+
+    const-wide/16 v4, 0x0
+
+    .line 357
+    aput-wide v4, v0, v1
+
+    .line 358
+    aput-wide v4, v0, v3
+
+    .line 359
+    aput-wide v4, v0, v2
+
+    :goto_0
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    float-to-double v5, p1
+
+    iget-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    .line 361
+    aget-wide v7, p1, v3
+
+    invoke-virtual {v0, v5, v6, v7, v8}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->getValue(DD)D
+
+    move-result-wide v11
+
+    iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    iget-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    .line 362
+    aget-wide v7, p1, v3
+
+    iget-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineSlopeCache:[D
+
+    aget-wide v9, p1, v3
+
+    invoke-virtual/range {v4 .. v10}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->getSlope(DDD)D
+
+    move-result-wide v3
+
+    iget-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineSlopeCache:[D
+
+    .line 363
+    aget-wide v0, p1, v1
+
+    aget-wide v5, p1, v2
+
+    mul-double/2addr v11, v5
+
+    add-double/2addr v0, v11
+
+    iget-object p0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    aget-wide p0, p0, v2
+
+    mul-double/2addr v3, p0
+
+    add-double/2addr v0, v3
+
+    return-wide v0
+.end method
+
+.method public getValues(F)D
+    .locals 9
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    if-eqz v0, :cond_0
+
+    float-to-double v4, p1
+
+    iget-object v6, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    .line 335
+    invoke-virtual {v0, v4, v5, v6}, Landroidx/constraintlayout/core/motion/utils/CurveFit;->getPos(D[D)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOffset:[F
+
+    .line 337
+    aget v4, v4, v3
+
+    float-to-double v4, v4
+
+    aput-wide v4, v0, v3
+
+    iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPhase:[F
+
+    .line 338
+    aget v4, v4, v3
+
+    float-to-double v4, v4
+
+    aput-wide v4, v0, v2
+
+    iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mValues:[F
+
+    .line 339
+    aget v4, v4, v3
+
+    float-to-double v4, v4
+
+    aput-wide v4, v0, v1
+
+    :goto_0
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    .line 342
+    aget-wide v3, v0, v3
+
+    .line 343
+    aget-wide v5, v0, v2
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    float-to-double v7, p1
+
+    .line 344
+    invoke-virtual {v0, v7, v8, v5, v6}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->getValue(DD)D
+
+    move-result-wide v5
+
+    iget-object p0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    .line 345
+    aget-wide p0, p0, v1
+
+    mul-double/2addr v5, p0
+
+    add-double/2addr v3, v5
+
+    return-wide v3
+.end method
+
+.method public setPoint(IIFFFF)V
+    .locals 5
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPosition:[D
+
+    int-to-double v1, p2
+
+    const-wide/high16 v3, 0x4059000000000000L    # 100.0
+
+    div-double/2addr v1, v3
+
+    .line 374
+    aput-wide v1, v0, p1
+
+    iget-object p2, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPeriod:[F
+
+    .line 375
+    aput p3, p2, p1
+
+    iget-object p2, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOffset:[F
+
+    .line 376
+    aput p4, p2, p1
+
+    iget-object p2, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPhase:[F
+
+    .line 377
+    aput p5, p2, p1
+
+    iget-object p0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mValues:[F
+
+    .line 378
+    aput p6, p0, p1
+
+    return-void
+.end method
+
+.method public setup(F)V
+    .locals 9
+
+    iput p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPathLength:F
+
+    iget-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPosition:[D
+
+    .line 383
+    array-length p1, p1
+
+    const/4 v0, 0x3
+
+    filled-new-array {p1, v0}, [I
+
+    move-result-object p1
+
+    sget-object v0, Ljava/lang/Double;->TYPE:Ljava/lang/Class;
+
+    invoke-static {v0, p1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;[I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [[D
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mValues:[F
+
+    .line 384
+    array-length v1, v0
+
+    const/4 v2, 0x2
+
+    add-int/2addr v1, v2
+
+    new-array v1, v1, [D
+
+    iput-object v1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineValueCache:[D
+
+    .line 385
+    array-length v0, v0
+
+    add-int/2addr v0, v2
+
+    new-array v0, v0, [D
+
+    iput-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mSplineSlopeCache:[D
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPosition:[D
+
+    const/4 v1, 0x0
+
+    .line 386
+    aget-wide v3, v0, v1
+
+    const-wide/16 v5, 0x0
+
+    cmpl-double v0, v3, v5
+
+    if-lez v0, :cond_0
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    iget-object v3, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPeriod:[F
+
+    .line 387
+    aget v3, v3, v1
+
+    invoke-virtual {v0, v5, v6, v3}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->addPoint(DF)V
+
+    :cond_0
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPosition:[D
+
+    .line 389
+    array-length v3, v0
+
+    const/4 v4, 0x1
+
+    sub-int/2addr v3, v4
+
+    .line 390
+    aget-wide v5, v0, v3
+
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
+
+    cmpg-double v0, v5, v7
+
+    if-gez v0, :cond_1
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    iget-object v5, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPeriod:[F
+
+    .line 391
+    aget v3, v5, v3
+
+    invoke-virtual {v0, v7, v8, v3}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->addPoint(DF)V
+
+    :cond_1
+    move v0, v1
+
+    .line 394
+    :goto_0
+    array-length v3, p1
+
+    if-ge v0, v3, :cond_2
+
+    .line 395
+    aget-object v3, p1, v0
+
+    iget-object v5, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOffset:[F
+
+    aget v5, v5, v0
+
+    float-to-double v5, v5
+
+    aput-wide v5, v3, v1
+
+    iget-object v5, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPhase:[F
+
+    .line 396
+    aget v5, v5, v0
+
+    float-to-double v5, v5
+
+    aput-wide v5, v3, v4
+
+    iget-object v5, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mValues:[F
+
+    .line 397
+    aget v5, v5, v0
+
+    float-to-double v5, v5
+
+    aput-wide v5, v3, v2
+
+    iget-object v3, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    iget-object v5, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPosition:[D
+
+    .line 398
+    aget-wide v5, v5, v0
+
+    iget-object v7, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPeriod:[F
+
+    aget v7, v7, v0
+
+    invoke-virtual {v3, v5, v6, v7}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->addPoint(DF)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mOscillator:Landroidx/constraintlayout/core/motion/utils/Oscillator;
+
+    .line 402
+    invoke-virtual {v0}, Landroidx/constraintlayout/core/motion/utils/Oscillator;->normalize()V
+
+    iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mPosition:[D
+
+    .line 403
+    array-length v2, v0
+
+    if-le v2, v4, :cond_3
+
+    .line 404
+    invoke-static {v1, v0, p1}, Landroidx/constraintlayout/core/motion/utils/CurveFit;->get(I[D[[D)Landroidx/constraintlayout/core/motion/utils/CurveFit;
+
+    move-result-object p1
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
+
+    goto :goto_1
+
+    :cond_3
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
+
+    :goto_1
+    return-void
+.end method

@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog$$ExternalSyntheticLambda6;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog$$ExternalSyntheticLambda6;->f$0:Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog$$ExternalSyntheticLambda6;->f$0:Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog;
+
+    invoke-static {p0, p1, p2}, Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog;->$r8$lambda$_O7GMAr4Sdg43vX-NeSybXnAS6M(Lcom/hihonor/android/launcher/uninstall/UninstallAppDialog;Landroid/content/DialogInterface;I)V
+
+    return-void
+.end method

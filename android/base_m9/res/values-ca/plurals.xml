@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d aplicació trobada</item>
+        <item quantity="other">%1$d aplicacions trobades</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">"S'ha afegit %1$d aplicació a %2$s."</item>
+        <item quantity="other">"S'han afegit %1$d aplicacions a %2$s."</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">"S'està arrossegant %d aplicació"</item>
+        <item quantity="other">"S'estan arrossegant %d aplicacions"</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d aplicació col·locada a la pantalla inicial</item>
+        <item quantity="other">%d aplicacions col·locades a la pantalla inicial</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">"%1$s s'ha col·locat a la pantalla inicial %2$d, %3$s, %4$s"</item>
+        <item quantity="other">"%1$s s'ha col·locat a la pantalla inicial %2$d, %3$s, %4$s"</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplicació</item>
+        <item quantity="other">%1$d aplicacions</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d notificació</item>
+        <item quantity="other">%1$d notificacions</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d notificació</item>
+        <item quantity="other">%1$s, %2$s, %3$d notificacions</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Columna %d</item>
+        <item quantity="other">Columna %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Fila %d</item>
+        <item quantity="other">Fila %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">"Arrossegueu %1$s a la posició %2$d de l'acoblament."</item>
+        <item quantity="other">"Arrossegueu %1$s a la posició %2$d de l'acoblament."</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificació nova</item>
+        <item quantity="other">%d notificacions noves</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">Notificació de %1$s, %2$d</item>
+        <item quantity="other">Notificacions de %1$s, %2$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.cardstyle.customize.ClassicWidgetView android:orientation="vertical" android:id="@id/classic_widget_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/widget_preview_content" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:scaleType="centerInside" android:importantForAccessibility="noHideDescendants">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/widget_preview" android:background="@drawable/classic_widget_bg" android:paddingTop="@dimen/yoyo_ui_4dp" android:paddingBottom="@dimen/yoyo_ui_4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher_application" android:scaleType="centerInside" android:paddingStart="@dimen/yoyo_ui_10dp" android:paddingEnd="@dimen/yoyo_ui_10dp" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/widget_preview_highlight" android:background="@drawable/classic_widget_highlight_background" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.0" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/widget_text_contain" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody3" android:textColor="@color/custom_card_text_color" android:ellipsize="end" android:layout_gravity="center" android:id="@id/item_widget_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="?androidhnext:textFontFamilyMedium" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody3" android:textColor="@color/magic_color_text_secondary" android:layout_gravity="center" android:id="@id/item_widget_subTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="?androidhnext:textFontFamilyMedium" />
+    </LinearLayout>
+</com.hihonor.android.launcher.cardstyle.customize.ClassicWidgetView>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Trovata %1$d app</item>
+        <item quantity="other">Trovate %1$d app</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d applicazione aggiunta alla %2$s.</item>
+        <item quantity="other">%1$d applicazioni aggiunte alla %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Trascinamento di %d app</item>
+        <item quantity="other">Trascinamento %d app</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d app posizionata sulla schermata Home</item>
+        <item quantity="other">%d app posizionate sulla schermata Home</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s posizionata sulla schermata Home %2$d nella %3$s %4$s</item>
+        <item quantity="other">%1$s posizionata sulla schermata Home %2$d nella %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d app</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d notifica</item>
+        <item quantity="other">%1$d notifiche</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d notifica</item>
+        <item quantity="other">%1$s, %2$s, %3$d notifiche</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Colonna %d</item>
+        <item quantity="other">Colonna %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Riga %d</item>
+        <item quantity="other">Riga %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Trascina %1$s nella posizione %2$d nel Menu veloce.</item>
+        <item quantity="other">Trascina %1$s nella posizione %2$d nel Menu veloce.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nuova notifica</item>
+        <item quantity="other">%d nuove notifiche</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">Notifica - %1$s, %2$d</item>
+        <item quantity="other">Notifiche - %1$s, %2$d</item>
+    </plurals>
+</resources>

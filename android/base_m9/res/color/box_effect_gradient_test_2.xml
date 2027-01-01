@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:angle="0.0" android:type="linear" android:startX="8.0" android:startY="48.0" android:endX="38.0" android:endY="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/box_effect_color" android:offset="0.0" />
+    <item android:color="@color/magic_primary_inverse" android:offset="1.0" />
+</gradient>

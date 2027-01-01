@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d პროგრამა მოიძებნა</item>
+        <item quantity="other">%1$d პროგრამა მოიძებნა</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d პროგრამა დამატებულია %2$s-ში.</item>
+        <item quantity="other">%1$d პროგრამა დამატებულია %2$s-ში.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d აპის გადატანა</item>
+        <item quantity="other">%d აპის გადატანა</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d აპი მოთავსდა საწყის ეკრანზე</item>
+        <item quantity="other">%d აპი მოთავსდა საწყის ეკრანზე</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s მოთავსდა საწყის ეკრანზე %2$d %3$s %4$s-ში</item>
+        <item quantity="other">%1$s მოთავსდა საწყის ეკრანზე %2$d %3$s %4$s-ში</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d აპი</item>
+        <item quantity="other">%1$d აპი</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d შეტყობინება</item>
+        <item quantity="other">%1$d შეტყობინება</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d შეტყობინება</item>
+        <item quantity="other">%1$s, %2$s, %3$d შეტყობინება</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">სვეტი %d</item>
+        <item quantity="other">სვეტი %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">სტრიქონი %d</item>
+        <item quantity="other">სტრიქონი %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">გადაიტანეთ %1$s პოზიციაზე %2$d დოკში.</item>
+        <item quantity="other">გადაიტანეთ %1$s პოზიციაზე %2$d დოკში.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ახალი შეტყობინება</item>
+        <item quantity="other">%d ახალი შეტყობინება</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d შეტყობინება</item>
+        <item quantity="other">%1$s, %2$d შეტყობინებები</item>
+    </plurals>
+</resources>

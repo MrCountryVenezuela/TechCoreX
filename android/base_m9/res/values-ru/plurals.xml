@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Найдено %1$d приложение</item>
+        <item quantity="few">Найдено %1$d приложения</item>
+        <item quantity="many">Найдено %1$d приложений</item>
+        <item quantity="other">Найдено %1$d приложения</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d приложение добавлено в папку %2$s.</item>
+        <item quantity="few">%1$d приложения добавлено в папку %2$s.</item>
+        <item quantity="many">%1$d приложения добавлено в папку %2$s.</item>
+        <item quantity="other">%1$d приложения добавлено в папку %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Перетаскивание %d приложения</item>
+        <item quantity="few">Перетаскивание %d приложений</item>
+        <item quantity="many">Перетаскивание %d приложений</item>
+        <item quantity="other">Перетаскивание %d приложений</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d приложение размещено на рабочем экране</item>
+        <item quantity="few">%d приложения размещено на рабочем экране</item>
+        <item quantity="many">%d приложений размещено на рабочем экране</item>
+        <item quantity="other">%d приложения размещено на рабочем экране</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s: помещено на рабочий экран %2$d в %3$s %4$s</item>
+        <item quantity="few">%1$s: помещено на рабочий экран %2$d в %3$s %4$s</item>
+        <item quantity="many">%1$s: помещено на рабочий экран %2$d в %3$s %4$s</item>
+        <item quantity="other">%1$s: помещено на рабочий экран %2$d в %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d приложение</item>
+        <item quantity="few">%1$d приложения</item>
+        <item quantity="many">%1$d приложений</item>
+        <item quantity="other">%1$d приложения</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d уведомление</item>
+        <item quantity="few">%1$d уведомления</item>
+        <item quantity="many">%1$d уведомлений</item>
+        <item quantity="other">%1$d уведомления</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d уведомление</item>
+        <item quantity="few">%1$s, %2$s, %3$d уведомления</item>
+        <item quantity="many">%1$s, %2$s, %3$d уведомлений</item>
+        <item quantity="other">%1$s, %2$s, %3$d уведомления</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Столбец %d</item>
+        <item quantity="few">Столбец %d</item>
+        <item quantity="many">Столбец %d</item>
+        <item quantity="other">Столбец %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Ряд %d</item>
+        <item quantity="few">Ряд %d</item>
+        <item quantity="many">Ряд %d</item>
+        <item quantity="other">Ряд %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Перетащите %1$s на место %2$d на нижней панели.</item>
+        <item quantity="few">Перетащите %1$s на место %2$d на нижней панели.</item>
+        <item quantity="many">Перетащите %1$s на место %2$d на нижней панели.</item>
+        <item quantity="other">Перетащите %1$s на место %2$d на нижней панели.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d уведомление</item>
+        <item quantity="few">%1$s, %2$d уведомления</item>
+        <item quantity="many">%1$s, %2$d уведомлений</item>
+        <item quantity="other">%1$s, %2$d уведомления</item>
+    </plurals>
+</resources>

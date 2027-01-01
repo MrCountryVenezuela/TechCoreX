@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.privacymoment.PrivacyMomentBubbleTextView android:id="@id/privacy_time_modle_view_item_application" android:background="@drawable/focusable_view_bg" android:drawablePadding="@dimen/power_save_padding" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" style="@style/WorkspaceIcon.Portrait"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

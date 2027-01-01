@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d proqram tapıldı</item>
+        <item quantity="other">%1$d proqram tapıldı</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d proqram %2$s-ə əlavə edildi.</item>
+        <item quantity="other">%1$d proqram %2$s-ə əlavə edildi.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d proqram sürüklənir</item>
+        <item quantity="other">%d proqram sürüklənir</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d proqram əsas ekrana yerləşdirilib</item>
+        <item quantity="other">%d proqram əsas ekrana yerləşdirilib</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s proqram əsas ekranda (%2$d) buraya yerləşdirildi: %3$s %4$s</item>
+        <item quantity="other">%1$s proqram əsas ekranda (%2$d) buraya yerləşdirildi: %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d proqram</item>
+        <item quantity="other">%1$d proqram</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d bildiriş</item>
+        <item quantity="other">%1$d bildiriş</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d bildiriş</item>
+        <item quantity="other">%1$s, %2$s, %3$d bildiriş</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Sütun %d</item>
+        <item quantity="other">Sütun %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Sıra %d</item>
+        <item quantity="other">Sıra %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">%1$s elementini lövhədə bu mövqeyə sürükləyin: %2$d.</item>
+        <item quantity="other">%1$s elementini lövhədə bu mövqeyə sürükləyin: %2$d.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildiriş</item>
+        <item quantity="other">%d yeni bildiriş</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d bildiriş</item>
+        <item quantity="other">%1$s, %2$d bildiriş</item>
+    </plurals>
+</resources>

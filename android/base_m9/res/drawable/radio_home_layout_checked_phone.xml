@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/radio_home_layout_color_solid" />
+    <corners android:radius="@dimen/magic_corner_radius_button" />
+</shape>

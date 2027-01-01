@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d Imepata programu</item>
+        <item quantity="other">%1$d Imepata programu</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">App %1$d imeongezwa kwa %2$s.</item>
+        <item quantity="other">App %1$d zimeongezwa kwa %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Inakokota programu %d</item>
+        <item quantity="other">Inakokota programu %d</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">Programu %d imewekwa kwenye skrini ya mwanzo</item>
+        <item quantity="other">Programu %d zimewekwa kwenye skrini ya mwanzo</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s imewekwa kwenye skrini ya mwanzo ya %2$d kwenye %3$s na %4$s</item>
+        <item quantity="other">%1$s imewekwa kwenye skrini ya mwanzo ya %2$d kwenye %3$s na %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">Programu %1$d</item>
+        <item quantity="other">Programu %1$d</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">Taarifa %1$d</item>
+        <item quantity="other">Taarifa %1$d</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, taarifa %3$d</item>
+        <item quantity="other">%1$s, %2$s, taarifa %3$d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Safu wima ya %d</item>
+        <item quantity="other">Safu wima ya %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Safu mlalo ya %d</item>
+        <item quantity="other">Safu mlalo ya %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Kokota %1$s hadi kwenye mkao wa %2$d ndani ya kituo.</item>
+        <item quantity="other">Kokota %1$s hadi kwenye mkao wa %2$d ndani ya kituo.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">Arifa %d mpya</item>
+        <item quantity="other">Arifa %d mpya</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">Arifa ya %1$s, %2$d</item>
+        <item quantity="other">Arifa za %1$s, %2$d</item>
+    </plurals>
+</resources>

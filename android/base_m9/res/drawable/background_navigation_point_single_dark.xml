@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/custom_recent_background_color_dark" />
+    <corners android:radius="@dimen/custom_navigation_background_radius" />
+    <size android:height="@dimen/custom_navigation_background_height" android:width="@dimen/custom_navigation_background_width_single_point" />
+</shape>

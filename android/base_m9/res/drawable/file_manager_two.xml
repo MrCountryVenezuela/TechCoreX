@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/magic_color_11_500" />
+    <size android:height="@dimen/hwlistpattern_item_margin_32" android:width="@dimen/hwlistpattern_item_margin_32" />
+    <corners android:radius="@dimen/yoyo_ui_6dp" />
+</shape>

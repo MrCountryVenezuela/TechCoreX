@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="big_icon_folder_reflection_bound_bottom">38</integer>
+    <integer name="big_icon_folder_reflection_bound_left">12</integer>
+    <integer name="big_icon_folder_reflection_bound_rigth">33</integer>
+    <integer name="workspace_cell_count_Y">4</integer>
+</resources>

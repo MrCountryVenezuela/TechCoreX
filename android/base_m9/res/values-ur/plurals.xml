@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">‏%1$d ایپ ملا</item>
+        <item quantity="other">‏%1$d ایپس ملے</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">‏%1$d ایپلیکیشن %2$s میں شامل کی گئی ہے۔</item>
+        <item quantity="other">‏%1$d ایپلیکیشنز %2$s میں شامل کی گئی ہیں۔</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">‏%d ایپ گھسیٹ رہا ہے</item>
+        <item quantity="other">‏%d ایپس گھسیٹ رہا ہے</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">‏%d ایپ ہوم اسکرین پر رکھ دی گئی ہے</item>
+        <item quantity="other">‏%d ایپس ہوم اسکرین پر رکھ دی گئی ہیں</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">‏%1$s ہوم اسکرین %2$d پر %3$s %4$s پر رکھ دئیے گئے ہیں</item>
+        <item quantity="other">‏%1$s ہوم اسکرین %2$d پر %3$s %4$s پر رکھ دئیے گئے ہیں</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">‏%1$d ایپ</item>
+        <item quantity="other">‏%1$d ایپس</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">‏%1$d اطلاع</item>
+        <item quantity="other">‏%1$d اطلاعات</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">‏%1$s، %2$s، %3$d اطلاع</item>
+        <item quantity="other">‏%1$s، %2$s، %3$d اطلاعات</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">کالم %d</item>
+        <item quantity="other">کالم %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">سطر %d</item>
+        <item quantity="other">سطر %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">‏%1$s کو ڈاک میں پوزیشن %2$d پر گھسیٹیں۔</item>
+        <item quantity="other">‏%1$s کو ڈاک میں پوزیشن %2$d پر گھسیٹیں۔</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d نئی اطلاع</item>
+        <item quantity="other">%d نئی اطلاعات</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">‏%1$s، %2$d اطلاع</item>
+        <item quantity="other">‏%1$s، %2$d اطلاعات</item>
+    </plurals>
+</resources>

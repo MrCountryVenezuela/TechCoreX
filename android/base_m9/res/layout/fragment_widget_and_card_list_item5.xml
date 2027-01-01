@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="?androidhnext:colorSubheaderDivider" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item5_classic_widget" android:background="@drawable/app_card_list_item_bg" android:layout_width="match_parent" android:layout_height="48.0dp" android:paddingStart="?androidhnext:maxPaddingStart" android:paddingEnd="?androidhnext:maxPaddingEnd">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody1" android:textColor="@color/custom_card_text_color" android:layout_gravity="start|center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/classic_widget_title" android:layout_weight="1.0" android:fontFamily="?androidhnext:textFontFamilyMedium" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/item5_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/honor_subheader_ic_public_arrow" />
+    </LinearLayout>
+    <View android:id="@id/item5_bottom_line" android:background="@color/magic_color_divider_horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginStart="?androidhnext:maxPaddingStart" android:layout_marginEnd="?androidhnext:maxPaddingEnd" />
+</LinearLayout>

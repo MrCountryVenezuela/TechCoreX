@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.drawer.DrawerLinearLayout android:orientation="vertical" android:background="@drawable/drawer_app_background" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.dynamicicon.DynamicIcon android:gravity="center" android:layout_gravity="center" android:id="@id/drawer_icon_dynamic" android:background="@drawable/focusable_view_bg" android:paddingTop="@dimen/all_apps_icon_top_bottom_padding" android:paddingBottom="@dimen/all_apps_icon_top_bottom_padding" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawablePadding="@dimen/all_apps_icon_drawable_padding" />
+</com.hihonor.android.launcher.drawer.DrawerLinearLayout>

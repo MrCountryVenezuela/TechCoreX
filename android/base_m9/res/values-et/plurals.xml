@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Leiti %1$d rakendus</item>
+        <item quantity="other">Leiti %1$d rakendust</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">Üksusesse %2$s on lisatud %1$d rakendus.</item>
+        <item quantity="other">Üksusesse %2$s on lisatud %1$d rakendust.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">%d rakenduse lohistamine</item>
+        <item quantity="other">%d rakenduse lohistamine</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d rakendus paigutati avakuvale</item>
+        <item quantity="other">%d rakendust paigutati avakuvale</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s paigutati avakuvale %2$d asukohta %3$s %4$s</item>
+        <item quantity="other">%1$s paigutati avakuvale %2$d asukohta %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d rakendus</item>
+        <item quantity="other">%1$d rakendust</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d teavitus</item>
+        <item quantity="other">%1$d teavitust</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">Kaustade %1$s, %2$s, %3$d teavitus</item>
+        <item quantity="other">Kaustade %1$s, %2$s, %3$d teavitused</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Veerg %d</item>
+        <item quantity="other">Veerg %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Rida %d</item>
+        <item quantity="other">Rida %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Lohistage %1$s dokis kohta %2$d.</item>
+        <item quantity="other">Lohistage %1$s dokis kohta %2$d.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d uus märguanne</item>
+        <item quantity="other">%d uut märguannet</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d teade</item>
+        <item quantity="other">%1$s, %2$d teadet</item>
+    </plurals>
+</resources>

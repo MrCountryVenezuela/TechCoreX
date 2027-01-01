@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="?androidhnext:elementsMarginHorizontalM2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/shape_system_font_item" android:layout_width="162.0dp" android:layout_height="110.0dp">
+        <ImageView android:id="@id/font_sample" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.hihonor.uikit.phone.hwcheckbox.widget.HwCheckBox android:id="@id/font_check_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="?androidhnext:elementsMarginHorizontalS" android:singleLine="true" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <TextView android:textSize="?androidhnext:textSizeBody3" android:textColor="#cc000000" android:layout_gravity="center_horizontal" android:id="@id/font_type_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="?androidhnext:elementsMarginHorizontalS" android:layout_marginBottom="14.0px" android:text="默认" android:fontFamily="?androidhnext:textFontFamilyMedium" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.outsidelauncher.OutsideHomeAllAppsContainer android:layout_gravity="start|top" android:orientation="vertical" android:id="@id/outside_all_apps_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwoverscrolllayout.widget.HwOverScrollLayout android:id="@id/outside_all_apps_scrollview" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.android.launcher.outsidelauncher.OutsideHomeAllAppsRecyclerView android:layout_gravity="start|top" android:id="@id/outside_apps_list_view" android:focusable="true" android:scrollbars="none" android:clipChildren="false" android:clipToPadding="false" android:descendantFocusability="afterDescendants" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.hihonor.uikit.hwoverscrolllayout.widget.HwOverScrollLayout>
+</com.hihonor.android.launcher.outsidelauncher.OutsideHomeAllAppsContainer>

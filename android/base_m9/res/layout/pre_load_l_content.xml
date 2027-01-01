@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.cardstyle.jscard.preload.FrameLayoutShape android:layout_width="match_parent" android:layout_height="80.0dp" app:colorFill="?androidhnext:colorControlNormal2" app:radiusCorner="?androidhnext:defaultCornerRadiusS" />
+    <com.hihonor.android.launcher.cardstyle.jscard.preload.FrameLayoutShape android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginTop="?androidhnext:elementsMarginVerticalM2" app:colorFill="?androidhnext:colorControlNormal2" app:radiusCorner="?androidhnext:defaultCornerRadiusS" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginTop="?androidhnext:elementsMarginVerticalM">
+        <com.hihonor.android.launcher.cardstyle.jscard.preload.FrameLayoutShape android:layout_width="0.0dp" android:layout_height="8.0dp" android:layout_weight="1.0" app:colorFill="?androidhnext:colorControlNormal2" app:radiusCorner="?androidhnext:defaultCornerRadiusS" />
+        <com.hihonor.android.launcher.cardstyle.jscard.preload.FrameLayoutShape android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="8.0dp" android:layout_weight="1.0" app:colorFill="?androidhnext:colorControlNormal2" app:radiusCorner="?androidhnext:defaultCornerRadiusS" />
+    </LinearLayout>
+</LinearLayout>

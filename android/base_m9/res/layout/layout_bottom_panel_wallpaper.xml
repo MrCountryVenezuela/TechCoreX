@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/wallpaper_item_container" android:layout_width="match_parent" android:layout_height="@dimen/custom_magic_cube_main_bottom_theme_height" android:contentDescription="@string/main_bottom_panel_wallpaper"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/wallpaper_layout_text_max_height">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="@dimen/custom_magic_cube_theme_text_size_body3" android:textColor="@color/main_bottom_panel_wallpaper_title" android:ellipsize="end" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_bottom_panel_wallpaper" android:maxLines="1" android:autoSizeMinTextSize="@dimen/custom_magic_cube_theme_recommend_title_small_size" android:layout_marginHorizontal="@dimen/magic_dimens_element_horizontal_middle_2" android:textFontWeight="700" />
+    </LinearLayout>
+    <Space android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/wallpaper_item_list_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/magic_dimens_element_horizontal_middle">
+        <LinearLayout android:orientation="vertical" android:id="@id/wallpaper_control_foot_desktop_color_picker" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/wallpaper_control_foot_desktop_color_dc" android:layout_width="@dimen/wallpaper_button_bg_width" android:layout_height="@dimen/wallpaper_button_bg_height">
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_color_bt" android:background="@drawable/bg_desktop_wallpaper_circle_color_button" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:hwClipToOutline="true" />
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_bt_stroke_color" android:background="@drawable/wallpaper_button_stroke" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" />
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_button_default_bg_color" android:background="@drawable/bg_wallpaper_button_default_icon" android:layout_width="@dimen/wallpaper_button_default_icon_size" android:layout_height="@dimen/wallpaper_button_default_icon_size" android:layout_centerInParent="true" />
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_color_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_wallpaper_color_ic" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/wallpaper_color_tv" android:text="@string/main_bottom_panel_wallpaper_color" android:hyphenationFrequency="normalFast" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0dp" android:autoSizeMinTextSize="@dimen/custom_magic_cube_theme_recommend_title_small_size" style="@style/MagicCubePanelWallpaperTextView" />
+        </LinearLayout>
+        <Space android:layout_width="@dimen/magic_dimens_element_horizontal_xsmall" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/wallpaper_follow_lock_Layout" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/wallpaper_follow_lock_click" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/wallpaper_follow_lock_fl" android:layout_width="@dimen/wallpaper_button_bg_width" android:layout_height="@dimen/wallpaper_button_bg_height">
+                    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_follow_lock_bg" android:background="@drawable/bg_desktop_wallpaper_circle_color_button_new" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:hwClipToOutline="true" />
+                    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_bt_stroke_lock" android:background="@drawable/wallpaper_button_stroke" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_button_default_bg_lock" android:layout_width="@dimen/wallpaper_button_default_icon_size" android:layout_height="@dimen/wallpaper_button_default_icon_size" android:src="@drawable/bg_wallpaper_button_default_icon" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/wallpaper_follow_lock_tv" android:text="@string/main_bottom_panel_wallpaper_follow_lock" android:hyphenationFrequency="normalFast" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0dp" android:autoSizeMinTextSize="@dimen/custom_magic_cube_theme_recommend_title_small_size" style="@style/MagicCubePanelWallpaperTextView" />
+            </LinearLayout>
+        </FrameLayout>
+        <Space android:layout_width="@dimen/magic_dimens_element_horizontal_xsmall" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="vertical" android:id="@id/wallpaper_select_fl" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/wallpaper_select_ws" android:layout_width="@dimen/wallpaper_button_bg_width" android:layout_height="@dimen/wallpaper_button_bg_height">
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_combine" android:background="@drawable/bg_desktop_wallpaper_circle_color_button_new" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:hwClipToOutline="true" />
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_bt_stroke_select" android:background="@drawable/wallpaper_button_stroke" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_button_default_bg_select" android:background="@drawable/bg_wallpaper_button_default_icon" android:layout_width="@dimen/wallpaper_button_default_icon_size" android:layout_height="@dimen/wallpaper_button_default_icon_size" android:layout_centerInParent="true" />
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_masking_layer" android:background="@drawable/bg_gallery_wallpaper_icon_masking_layer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_select_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_wallpaper_add_ic" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/wallpaper_select_tv" android:text="@string/main_bottom_panel_wallpaper_custom" android:hyphenationFrequency="normalFast" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0dp" android:autoSizeMinTextSize="@dimen/custom_magic_cube_theme_recommend_title_small_size" style="@style/MagicCubePanelWallpaperTextView" />
+        </LinearLayout>
+        <Space android:layout_width="@dimen/magic_dimens_element_horizontal_xsmall" android:layout_height="match_parent" />
+        <FrameLayout android:id="@id/wallpaper_blur_Layout" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/wallpaper_blur_click" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/wallpaper_blur_fl" android:background="@drawable/selector_wallpaper_blur_bg" android:layout_width="@dimen/wallpaper_button_bg_width" android:layout_height="@dimen/wallpaper_button_bg_height">
+                    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_bt_stroke_blur" android:background="@drawable/wallpaper_button_stroke" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/wallpaper_blur_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_wallpaper_blur_ic" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/wallpaper_blur_tv" android:text="@string/main_bottom_panel_wallpaper_blur" android:hyphenationFrequency="normalFast" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1.0dp" android:autoSizeMinTextSize="@dimen/custom_magic_cube_theme_recommend_title_small_size" style="@style/MagicCubePanelWallpaperTextView" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<favorites
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <favorite launcher:className="com.thirdparty.rsetest.MainActivity" launcher:packageName="com.thirdparty.rsetest" launcher:screen="0" launcher:x="0" launcher:y="0" />
+    <favorite launcher:className="com.hihonor.manufacture.wificonnect.WifiConnectActivity" launcher:packageName="com.hihonor.manufacture.wificonnect" launcher:screen="0" launcher:x="1" launcher:y="1" />
+    <favorite launcher:className="com.android.hwmirror.Mirror" launcher:packageName="com.android.hwmirror" launcher:screen="0" launcher:x="2" launcher:y="1" />
+    <favorite launcher:className="com.hihonor.mirror.Mirror" launcher:packageName="com.hihonor.mirror" launcher:screen="0" launcher:x="2" launcher:y="1" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestAutoSimple" launcher:packageName="com.hihonor.mmitest" launcher:screen="0" launcher:x="1" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.android.projectmenu.job.BatteryCharge$BatteryChargeActivity" launcher:packageName="com.hihonor.android.projectmenu" launcher:screen="0" launcher:x="2" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestManuNormal" launcher:packageName="com.hihonor.mmitest" launcher:screen="0" launcher:x="3" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.android.projectmenu.entry.SoftwareUpgradeEntry" launcher:packageName="com.hihonor.android.projectmenu" launcher:screen="0" launcher:x="0" launcher:y="3" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestFactoryExtend" launcher:packageName="com.hihonor.mmitest" launcher:screen="0" launcher:x="1" launcher:y="3" />
+    <favorite launcher:className="com.hihonor.android.rftest.mt.MTActivity" launcher:packageName="com.hihonor.android.rftest" launcher:screen="0" launcher:x="2" launcher:y="3" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestAudioSimple" launcher:packageName="com.hihonor.mmitest" launcher:screen="0" launcher:x="3" launcher:y="3" />
+    <favorite launcher:className="com.westalgo.factorycamera.CameraActivity" launcher:packageName="com.westalgo.factorycamera" launcher:screen="0" launcher:x="1" launcher:y="4" />
+    <favorite launcher:className="com.Dualcamera.Calibration.Activity.MainActivity" launcher:packageName="com.Dualcamera.Calibration.Activity" launcher:screen="0" launcher:x="2" launcher:y="5" />
+    <favorite launcher:className="com.hihonor.android.projectmenu.ProjectMenuActivity" launcher:packageName="com.hihonor.android.projectmenu" launcher:screen="1" launcher:x="0" launcher:y="0" />
+    <favorite launcher:className="com.hihonor.android.calibrationtest.tppressure.TPPressure" launcher:packageName="com.android.hihonor.projectmenu" launcher:screen="1" launcher:x="1" launcher:y="0" />
+    <favorite launcher:className="com.hihonor.runningtestii.RunningTestII" launcher:packageName="com.hihonor.runningtestii" launcher:screen="1" launcher:x="1" launcher:y="2" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestBackupBoard" launcher:packageName="com.hihonor.mmitest" launcher:screen="1" launcher:x="3" launcher:y="1" />
+    <appwidget launcher:className="com.hihonor.mmiautotest.widgets.BsnWidgetProvider" launcher:packageName="com.hihonor.mmiautotest" launcher:screen="0" launcher:spanX="1" launcher:spanY="1" launcher:x="2" launcher:y="4" />
+</favorites>

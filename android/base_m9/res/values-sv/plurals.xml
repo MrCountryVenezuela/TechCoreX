@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d app hittad</item>
+        <item quantity="other">%1$d appar hittade</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d applikationer tillagda till %2$s.</item>
+        <item quantity="other">%1$d applikationer tillagda till %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Dra %d app</item>
+        <item quantity="other">Dra %d appar</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d app placerad på startsidan</item>
+        <item quantity="other">%d appar placerade på startsidan</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s placerades på startsida %2$d i %3$s %4$s</item>
+        <item quantity="other">%1$s placerades på startsida %2$d i %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d appar</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d avisering</item>
+        <item quantity="other">%1$d aviseringar</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d avisering</item>
+        <item quantity="other">%1$s, %2$s, %3$d aviseringar</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Kolumn %d</item>
+        <item quantity="other">Kolumn %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Rad %d</item>
+        <item quantity="other">Rad %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Dra %1$s till position %2$d i dockan.</item>
+        <item quantity="other">Dra %1$s till position %2$d i dockan.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny avisering</item>
+        <item quantity="other">%d nya aviseringar</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d meddelande</item>
+        <item quantity="other">%1$s, %2$d aviseringar</item>
+    </plurals>
+</resources>

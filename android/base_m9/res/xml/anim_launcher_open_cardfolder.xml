@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="icon">
+            <animator name="translate">
+                <parameter name="duration" val="500" />
+                <parameter name="folderIconBackDuration" val="400" />
+            </animator>
+            <animator name="scale">
+                <parameter name="duration" val="500" />
+                <parameter name="folderIconBackDuration" val="400" />
+            </animator>
+            <animator name="showalpha">
+                <parameter name="duration" val="500" />
+                <parameter name="fromAlpha" val="0" />
+                <parameter name="toAlpha" val="1" />
+                <parameter name="folderIconBackDuration" val="400" />
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_20_80" />
+            </animator>
+            <animator name="hidealpha">
+                <parameter name="duration" val="150" />
+                <parameter name="fromAlpha" val="1" />
+                <parameter name="toAlpha" val="0" />
+            </animator>
+        </target>
+        <target name="backGround">
+            <animator name="translate">
+                <parameter name="duration" val="500" />
+                <parameter name="folderIconBackDuration" val="400" />
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_20_80" />
+            </animator>
+            <animator name="alpha">
+                <parameter name="duration" val="200" />
+                <parameter name="fromAlpha" val="1" />
+                <parameter name="toAlpha" val="0" />
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_20_80" />
+            </animator>
+            <animator name="blur">
+                <parameter name="use_space_hierarchy_anim" val="false" />
+            </animator>
+        </target>
+        <target name="text">
+            <animator name="alpha">
+                <parameter name="duration" val="250" />
+                <parameter name="fromAlpha" val="0" />
+                <parameter name="toAlpha" val="1" />
+                <parameter name="startOffset" val="150" />
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_20_80" />
+            </animator>
+        </target>
+        <target name="folderName">
+            <animator name="alpha">
+                <parameter name="duration" val="10" />
+                <parameter name="fromAlpha" val="1" />
+                <parameter name="toAlpha" val="0" />
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_20_80" />
+            </animator>
+        </target>
+        <target name="previewIcon">
+            <animator name="alpha">
+                <parameter name="duration" val="100" />
+            </animator>
+        </target>
+        <target name="frame">
+            <animator name="alpha">
+                <parameter name="duration" val="400" />
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_20_80" />
+            </animator>
+        </target>
+        <target name="cellAnim">
+            <animator name="translate">
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_20_80" />
+            </animator>
+        </target>
+    </level>
+</scene>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwimageview.widget.HwImageView android:id="@id/file_manager_view_bottom" android:paddingTop="@dimen/yoyo_ui_4dp" android:paddingBottom="@dimen/yoyo_ui_4dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/file_manager_one" android:alpha="0.05" android:paddingStart="@dimen/yoyo_ui_4dp" android:paddingEnd="@dimen/yoyo_ui_4dp" />
+    <include android:id="@id/file_manager_view" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/file_manager_all_top_dark" />
+</RelativeLayout>

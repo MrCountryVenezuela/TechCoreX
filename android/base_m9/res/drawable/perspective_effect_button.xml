@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable android:viewportWidth="96.0" android:viewportHeight="96.0" app:firstLayerGradientColor="@color/perspective_effect_gradient_test_2" app:iconSrc="@drawable/icsvg_hnlauncher_prespective_current_filled" app:secondLayerGradientColor="@color/perspective_effect_gradient_test_3" app:tint="@color/selector_tint" app:width="32.0dp" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

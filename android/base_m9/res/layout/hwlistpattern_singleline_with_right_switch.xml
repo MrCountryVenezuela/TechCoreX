@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/hwlistpattern_layout_linear" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/hwlistpattern_preferreditem_heightsmall" android:paddingStart="@dimen/magic_dimens_max_start" android:paddingEnd="@dimen/magic_dimens_default_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hihonor.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/magic_text_size_body1" android:textColor="@color/magic_selector_text_primary" android:ellipsize="end" android:id="@id/hwlistpattern_text" android:duplicateParentState="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/hwlistpattern_item_margin_12" android:layout_marginBottom="@dimen/hwlistpattern_item_margin_12" android:singleLine="true" android:layout_weight="1.0" android:fontFamily="@string/magic_text_font_family_medium" android:textDirection="locale" />
+    <include layout="@layout/hwlistpattern_only_right_switch" />
+</LinearLayout>

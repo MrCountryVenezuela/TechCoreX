@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/preview_screen" android:layout_width="@dimen/custom_magic_cube_skeleton_background_singlewidth" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/custom_magic_cube_skeleton_card_64dp">
+            <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_cardstyle_width_4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_cardstyle_height_4x6">
+                <com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardStyleFrameLayout android:layout_gravity="center" android:id="@id/skeleton_weather" android:background="@drawable/skeleton_weather_background" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:background="@drawable/skeleton_weather_time" android:layout_width="@dimen/custom_magic_cube_skeleton_card_62dp" android:layout_height="@dimen/custom_magic_cube_skeleton_card_122dp" android:layout_marginStart="@dimen/custom_magic_cube_skeleton_card_6dp" />
+                </com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardStyleFrameLayout>
+            </FrameLayout>
+            <Space android:layout_width="@dimen/custom_magic_cube_skeleton_card_space_4x6" android:layout_height="match_parent" />
+            <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_cardstyle_width_4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_cardstyle_height_4x6">
+                <com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardBackgroundFrameLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardFrameLayout android:background="@drawable/shape_skeleton_default_background" android:layout_width="match_parent" android:layout_height="@dimen/custom_magic_cube_skeleton_card_66dp" />
+                    <com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardFrameLayout android:layout_gravity="bottom" android:background="@drawable/shape_skeleton_default_background" android:layout_width="match_parent" android:layout_height="@dimen/custom_magic_cube_skeleton_card_66dp" />
+                </com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardBackgroundFrameLayout>
+            </FrameLayout>
+            <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/custom_magic_cube_skeleton_card_36dp">
+            <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_cardstyle_width_4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_cardstyle_height_4x6">
+                <com.hihonor.android.module.launcher.magiccube.view.Skeleton.CardFrameLayout android:layout_gravity="center" android:background="@drawable/shape_skeleton_default_background" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </FrameLayout>
+            <Space android:layout_width="@dimen/custom_magic_cube_skeleton_card_space_4x6" android:layout_height="match_parent" />
+            <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_cardstyle_width_4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_cardstyle_height_4x6">
+                <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/skeleton_bigfolder_subentry_item_4x6" />
+            </FrameLayout>
+            <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/custom_magic_cube_skeleton_card_40dp">
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_iconsize4x6">
+                    <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/skeleton_folder_subentry_item_4x6" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_marginStart="@dimen/custom_magic_cube_skeleton_icon_space_4x6">
+                    <include android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/skeleton_folder_subentry_item_4x6" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_marginStart="@dimen/custom_magic_cube_skeleton_icon_space_4x6">
+                    <com.hihonor.android.module.launcher.magiccube.view.Skeleton.IconFrameLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" />
+                </FrameLayout>
+                <FrameLayout android:layout_width="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_height="@dimen/custom_magic_cube_skeleton_iconsize4x6" android:layout_marginStart="@dimen/custom_magic_cube_skeleton_icon_space_4x6">
+                    <com.hihonor.android.module.launcher.magiccube.view.Skeleton.IconFrameLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/custom_magic_cube_skeleton_card_40dp">
+            <include android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/skeleton_four_subentry_item_4x6" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/space" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</FrameLayout>

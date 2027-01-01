@@ -1,0 +1,22 @@
+version: 3.0.3
+apkFileName: base_m9_HnLauncher6.apk
+usesFramework:
+  ids:
+  - 1
+  - 2
+sdkInfo:
+  minSdkVersion: 29
+  targetSdkVersion: 35
+versionInfo:
+  versionCode: 16010221
+  versionName: 16.0.10.221
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- dex
+- png
+- so
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

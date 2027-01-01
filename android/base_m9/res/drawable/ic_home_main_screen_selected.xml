@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/magic_primary_inverse" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/magic_cube_share_icon_width" android:width="@dimen/magic_cube_share_icon_width">
+        <drawable app:autoMirrored="true" app:firstLayerColor="@color/magic_activated" app:iconSrc="@drawable/icsvg_public_home" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

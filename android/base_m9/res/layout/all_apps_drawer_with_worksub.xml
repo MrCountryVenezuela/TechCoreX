@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.drawer.AllAppsContainerView android:orientation="vertical" android:id="@id/apps_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/apps_content_sub" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/all_apps_title" />
+            <include layout="@layout/all_apps_suggest_list" />
+            <include layout="@layout/all_apps_slide_work_tab" />
+        </LinearLayout>
+        <include layout="@layout/all_apps_letter_list" />
+    </FrameLayout>
+</com.hihonor.android.launcher.drawer.AllAppsContainerView>

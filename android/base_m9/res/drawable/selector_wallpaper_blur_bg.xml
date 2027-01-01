@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/wallpaper_button_corner_radius" />
+            <solid android:color="@color/magic_card_bg" />
+        </shape>
+    </item>
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/wallpaper_button_corner_radius" />
+            <solid android:color="@color/icon_style_color_style_selected_bg" />
+        </shape>
+    </item>
+</selector>

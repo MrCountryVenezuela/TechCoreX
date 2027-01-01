@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/theme_item_error_layout" android:background="@drawable/shape_system_font_item" android:padding="12.0dp" android:visibility="gone" android:layout_width="284.0dp" android:layout_height="138.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/icsvg_public_photos_filled" />
+        <com.hihonor.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/dimen_12dp" android:textColor="@color/magic_primary" android:gravity="center" android:id="@id/theme_item_error_tips" android:layout_width="118.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/magiccube_content_load_fail" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="@dimen/dimen_1dp" android:autoSizeMinTextSize="@dimen/dimen_9dp" />
+        <com.hihonor.uikit.hwtextview.widget.HwTextView android:textSize="@dimen/dimen_14dp" android:textColor="@color/magic_functional_blue" android:gravity="center" android:id="@id/theme_item_error_tryagain" android:layout_width="118.0dp" android:layout_height="wrap_content" android:layout_marginTop="?androidhnext:elementsMarginVerticalXS" android:text="@string/magiccube_image_load_fail_click_again" android:color="?android:colorAccent" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="@dimen/dimen_1dp" android:autoSizeMinTextSize="@dimen/dimen_9dp" />
+    </LinearLayout>
+</RelativeLayout>

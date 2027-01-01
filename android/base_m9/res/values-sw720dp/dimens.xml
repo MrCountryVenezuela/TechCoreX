@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_picker_fab_margin">70.0dp</dimen>
+    <dimen name="app_picker_height">660.0dp</dimen>
+    <dimen name="app_picker_width">660.0dp</dimen>
+</resources>

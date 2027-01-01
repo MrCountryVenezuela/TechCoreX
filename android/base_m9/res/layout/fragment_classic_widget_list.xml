@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/title_back_content" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginStart="12.0dp">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/back_button" android:background="@drawable/app_card_ic_back_bg" android:layout_width="48.0dp" android:layout_height="match_parent" android:src="@drawable/ic_back" android:scaleType="centerInside" android:contentDescription="@string/icon_back" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_marginEnd="4.0dp" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeHeadline7" android:textColor="@color/custom_card_text_color" android:layout_gravity="center_vertical" android:id="@id/classic_widget_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/classic_widget_title" android:layout_weight="1.0" android:title="@string/classic_widget_title" android:fontFamily="?androidhnext:textFontFamilyMedium" />
+        <com.hihonor.uikit.phone.hwsearchview.widget.HwSearchView android:layout_gravity="center_vertical" android:id="@id/classic_widget_search_card_view" android:focusable="false" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:inputType="textFilter" android:imeOptions="actionDone" android:iconifiedByDefault="false" android:paddingEnd="@dimen/magic_dimens_element_horizontal_large_2" app:queryHint="@string/classic_widget_search_query_hint" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="center_vertical" android:id="@id/classic_widget_search_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_search" android:contentDescription="@string/search_enter_title" android:layout_marginEnd="@dimen/magic_dimens_element_horizontal_large" />
+    </LinearLayout>
+    <FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/search_card_no_result" />
+        <com.hihonor.uikit.phone.hwrecyclerview.widget.HwRecyclerView android:id="@id/classic_widget_recyclerview" android:focusable="true" android:clickable="true" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.hihonor.uikit.phone.hwrecyclerview.widget.HwRecyclerView android:id="@id/search_card_list_recyclerview" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include android:id="@id/widget_loading_layout" android:visibility="gone" layout="@layout/widget_loading_layout" />
+    </FrameLayout>
+</LinearLayout>

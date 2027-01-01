@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.Hotseat android:visibility="invisible" android:clipChildren="false" android:clipToPadding="false" launcher:cellCountX="4" launcher:cellCountY="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:layout_gravity="bottom" android:id="@id/bg_dock" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="center" />
+    <com.hihonor.android.launcher.HotseatContentContainer android:layout_gravity="center|bottom" android:id="@id/hotseat_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.android.launcher.HotseatCellLayout android:layout_gravity="center|bottom" android:id="@id/layout" android:paddingTop="@dimen/button_bar_height_top_padding" android:paddingBottom="@dimen/button_bar_height_bottom_padding" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/button_bar_width_left_padding" android:paddingEnd="@dimen/button_bar_width_right_padding" launcher:cellHeight="@dimen/hotseat_cell_height" launcher:cellWidth="@dimen/hotseat_cell_width" launcher:heightGap="@dimen/hotseat_height_gap" launcher:isHotseat="true" launcher:maxGap="@dimen/workspace_max_gap" launcher:widthGap="@dimen/hotseat_width_gap" />
+    </com.hihonor.android.launcher.HotseatContentContainer>
+</com.hihonor.android.launcher.Hotseat>

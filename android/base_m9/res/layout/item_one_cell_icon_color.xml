@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center" android:layout_gravity="center" android:id="@id/icon_color_item_root" android:layout_width="@dimen/dimens_44dp" android:layout_height="@dimen/dimens_44dp">
+        <com.hihonor.uikit.hncolorchooser.widget.HnColorChooser android:layout_gravity="center" android:id="@id/icon_color_item_color_choose" android:layout_width="@dimen/dimens_44dp" android:layout_height="@dimen/dimens_44dp" />
+        <View android:layout_gravity="center" android:background="@drawable/bg_wallpaper_fill_color_item_mask_stroke" android:layout_width="@dimen/dimens_36dp" android:layout_height="@dimen/dimens_36dp" />
+        <com.hihonor.uikit.hwimageview.widget.HwImageView android:layout_gravity="center" android:id="@id/icon_color_item_water_droplet" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_water_droplet" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="big_icon_folder_interval_percent">5</integer>
+    <integer name="big_icon_folder_reflection_bound_bottom">42</integer>
+    <integer name="big_icon_folder_reflection_bound_left">20</integer>
+    <integer name="big_icon_folder_reflection_bound_rigth">39</integer>
+    <integer name="big_icon_folder_reflection_height">128</integer>
+    <integer name="big_icon_folder_reflection_width">110</integer>
+    <integer name="workspace_cell_count_Y">5</integer>
+</resources>

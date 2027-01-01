@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <set android:ordering="sequentially">
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="50" android:valueFrom="0.0dp" android:valueTo="-2.5dp" android:valueType="floatType" android:propertyName="translationX" />
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="100" android:valueFrom="-2.5dp" android:valueTo="1.25dp" android:valueType="floatType" android:propertyName="translationX" />
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="100" android:valueFrom="1.25dp" android:valueTo="-0.63dp" android:valueType="floatType" android:propertyName="translationX" />
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="100" android:valueFrom="-0.63dp" android:valueTo="0.31000006dp" android:valueType="floatType" android:propertyName="translationX" />
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="100" android:valueFrom="0.31000006dp" android:valueTo="0" android:valueType="floatType" android:propertyName="translationX" />
+    </set>
+    <set>
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="100" android:valueFrom="1f" android:valueTo="1.2f" android:valueType="floatType" android:propertyName="scaleX" />
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="100" android:valueFrom="1f" android:valueTo="1.2f" android:valueType="floatType" android:propertyName="scaleY" />
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="150" android:startOffset="300" android:valueFrom="1.2f" android:valueTo="1f" android:valueType="floatType" android:propertyName="scaleX" />
+        <objectAnimator android:interpolator="@interpolator/cubic_bezier_interpolator_sharp" android:duration="150" android:startOffset="300" android:valueFrom="1.2f" android:valueTo="1.f" android:valueType="floatType" android:propertyName="scaleY" />
+    </set>
+</set>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folder_top_apps">Principais</string>
+    <string name="home_wallpaper">Papel de parede da tela inicial</string>
+    <string name="lock_screen_wallpaper">Papel de parede da tela de bloqueio</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.LauncherRootView android:id="@id/launcher_root_view" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.DragLayer android:id="@id/drag_layer" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.hihonor.android.launcher.Workspace android:id="@id/workspace" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" launcher:defaultScreen="2" launcher:pageSpacing="@dimen/workspace_page_spacing" launcher:scrollIndicatorPaddingLeft="@dimen/workspace_divider_padding_left" launcher:scrollIndicatorPaddingRight="@dimen/workspace_divider_padding_right" />
+        <include android:layout_gravity="center|bottom" android:id="@id/dock_divider" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/navigation_margin_bottom" layout="@layout/workspace_divider" />
+        <include android:layout_gravity="center|bottom" android:id="@id/desktop_search_enter" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/navigation_margin_bottom" layout="@layout/launcher_user_global_search_enter" />
+        <include android:layout_gravity="bottom" android:id="@id/hotseat" android:layout_width="match_parent" android:layout_height="@dimen/button_bar_height_plus_padding" layout="@layout/hotseat" />
+        <include android:id="@id/color_backgroud" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/color_backgroud" />
+        <include android:id="@id/overview_panel2_container" android:visibility="gone" layout="@layout/overview_panel2_container" />
+    </com.hihonor.android.launcher.DragLayer>
+    <include android:id="@id/one_step_view_container" android:visibility="gone" layout="@layout/one_step_window_entry" />
+</com.hihonor.android.launcher.LauncherRootView>

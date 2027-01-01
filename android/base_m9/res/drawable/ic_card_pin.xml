@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="28.0dp" android:width="28.0dp" />
+            <solid android:color="@color/ic_card_pin_color_alpha" />
+            <stroke android:width="@dimen/custom_svg_stroke_width" android:color="@color/black_color_alpha_19" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="16.0dp" android:width="16.0dp">
+        <drawable android:height="112.0dp" android:width="112.0dp" android:viewportWidth="112.0" android:viewportHeight="112.0" app:autoMirrored="true" app:firstLayerColor="@color/magic_activated" app:iconSrc="@drawable/icsvg_public_pin_filled" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

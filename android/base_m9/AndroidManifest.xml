@@ -1,0 +1,689 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" android:isolatedSplits="true" android:minSdkVersion="29" android:sharedUserLabel="@string/app_name" package="com.hihonor.android.launcher.mod" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <permission android:name="com.hihonor.launcher.permission.ACCESS_REMOTE_CALL.mod" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.hihonor.android.thememanager.permission.THEMEMANAGER_INTERFACE"/>
+    <uses-permission android:name="com.hihonor.android.thememanager.permission.ACCESS_CHANGE_WALLPAPAER"/>
+    <uses-permission android:name="com.hihonor.android.thememanager.permission.THEME_PROVIDER_ACCESS"/>
+    <uses-permission android:name="com.hihonor.appmarket.permission.downloadmanager"/>
+    <uses-permission android:name="com.hihonor.appmarket.provider.readPermission"/>
+    <uses-permission android:name="com.hihonor.appmarket.permission.imageservice"/>
+    <uses-permission android:name="com.hihonor.appmarket.permission.THIRD_PROVIDER_SERVICE"/>
+    <uses-permission android:name="com.hihonor.appmarket.oobe.permission.SEND_SETUP_WIZARD_EVENTS"/>
+    <uses-permission android:name="com.hihonor.gamecenter.permission.downloadmanager"/>
+    <uses-permission android:name="com.hihonor.gamecenter.permission.imageservice"/>
+    <uses-permission android:name="com.hihonor.hifolder.permission.ACCESS_IMAGE_SERVICE"/>
+    <uses-permission android:name="com.hihonor.hifolder.permission.READ_HISTORY_APP_SERVICE"/>
+    <uses-permission android:name="com.hihonor.hifolder.permission.WRITE_HISTORY_APP_SERVICE"/>
+    <uses-permission android:name="com.hihonor.hifolder.permission.ACCESS_HIFOLDER_SERVICE"/>
+    <uses-permission android:name="com.hihonor.launcher.permission.ACCESS_REMOTE_CALL.mod"/>
+    <uses-permission android:name="com.android.settings.thememanager.permission.THEME_PROVIDER_ACCESS"/>
+    <uses-permission android:name="android.permission.ACCESS_CONTEXTUAL_SEARCH"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.CHANGE_VLIFE_WALLPAPER.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.SEND_DOWNLOAD_CANCEL.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.CHANGE_POWERMODE.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.CHANGE_STK_NAME.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.EDIT_MODE.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.SEND_MATCH_CARD.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:description="@string/permdesc_install_shortcut" android:label="@string/permlab_install_shortcut" android:name="com.android.launcher.permission.INSTALL_SHORTCUT.mod" android:protectionLevel="normal"/>
+    <permission android:description="@string/permdesc_read_settings" android:label="@string/permlab_read_settings" android:name="com.hihonor.android.launcher.mod.permission.READ_SETTINGS.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:description="@string/permdesc_write_settings" android:label="@string/permlab_write_settings" android:name="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.WALLPAPERSETTING.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.ONEKEYCLEAN.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.permission.BIND_QUICK_ACTION_SERVICE.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:description="@string/search_permission_normal_description" android:label="@string/search_permission_normal_title" android:name="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE_NORMAL.mod" android:protectionLevel="normal"/>
+    <permission android:name="com.android.launcher.permission.RECEIVE_LAUNCH_BROADCASTS.mod" android:protectionLevel="signature"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.STOP_LAUNCHER.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.launcher.permission.SEND_BROADCAST_TO_LAUNCHER.mod" android:protectionLevel="signature"/>
+    <permission android:description="@string/gesture_navigation_permission_normal_description" android:label="@string/gesture_navigation_permission_normal_title" android:name="com.hihonor.android.launcher.mod.permission.HW_MOTION.mod" android:protectionLevel="normal"/>
+    <permission android:name="com.hihonor.launcher.permission.ACCESS_PREVIEW.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.CHANGE_PRIVACY_MOMENT_MODE.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.LAUNCHER_RELOAD.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.ADD_ITEM_ACTIVITY.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.CHANGE_ICON.mod" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.hihonor.android.launcher.mod.permission.LOADING_ANIMATION_SERVICE.mod" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.hihonor.android.permission.PROTECTAREA"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.LOADING_ANIMATION_SERVICE.mod"/>
+    <uses-permission android:name="android.permission.CHANGE_OVERLAY_PACKAGES"/>
+    <uses-permission android:name="com.hihonor.gameassistant.permission.READ_GAME_LIST"/>
+    <uses-permission android:name="com.hihonor.systemserver.interaction.permission.ACCESS_HONOR_INTERACTION_SERVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.MONITOR_INPUT"/>
+    <uses-permission android:name="android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS"/>
+    <uses-permission android:name="android.permission.DEVICE_POWER"/>
+    <uses-permission android:name="android.permission.READ_DEVICE_CONFIG"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.INPUT_CONSUMER"/>
+    <uses-permission android:name="com.hihonor.suggestion.permission.HISUGGESTION_SERVICE"/>
+    <uses-permission android:name="android.permission.MANAGE_ACTIVITY_STACKS"/>
+    <uses-permission android:name="android.permission.START_TASKS_FROM_RECENTS"/>
+    <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL"/>
+    <uses-permission android:name="com.android.launcher.permission.RECEIVE_LAUNCH_BROADCASTS.mod"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE_NORMAL.mod"/>
+    <uses-permission android:name="com.hihonor.permission.ACTIVITY_NOTIFIER_PERMISSION"/>
+    <uses-permission android:name="com.hihonor.android.permission.BIND_QUICK_ACTION_SERVICE.mod"/>
+    <uses-permission android:name="com.android.email.permission.READ_PRE_INSTALLED"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.ONEKEYCLEAN.mod"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.HW_MOTION.mod"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.READ_SEARCH_INDEXABLES"/>
+    <uses-permission android:name="com.hihonor.wallpaperservcie.permission.SET_WALLPAPER_OFFSET"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_HINTS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.BIND_APPWIDGET"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.hihonor.permission.sec.ACCESS_UDID"/>
+    <uses-permission android:name="com.hihonor.ridemode.ACCESS"/>
+    <permission android:name="com.android.launcher.permission.LAUNCHER_ANIMATION.mod" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.android.launcher.permission.LAUNCHER_ANIMATION.mod"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.INJECT_EVENTS"/>
+    <uses-permission android:name="com.android.stk.permission.READ_STK_STATUS"/>
+    <uses-permission android:name="com.hihonor.permission.SECURITY_ACTIVITY"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+    <uses-permission android:name="android.permission.GET_TOP_ACTIVITY_INFO"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="com.hihonor.systemmanager.permission.ACCESS_INTERFACE"/>
+    <uses-permission android:name="com.hihonor.android.totemweather.permission.ACCESS_WEATHERCLOCK_PROVIDER"/>
+    <uses-permission android:name="android.permission.STOP_APP_SWITCHES"/>
+    <uses-permission android:name="android.permission.GLOBAL_SEARCH"/>
+    <uses-permission android:name="com.android.phone.permission.CALLFORWARD_WIDGET"/>
+    <uses-permission android:name="com.hihonor.notepad.provider.readPermission"/>
+    <uses-permission android:name="android.permission.DELETE_PACKAGES"/>
+    <uses-permission android:name="com.android.calendar.hihonor.permission.CALENDAR_RECESS"/>
+    <uses-permission android:name="com.hihonor.calendar.permission.WIDGET_CARD_BROADCAST"/>
+    <uses-permission android:name="android.permission.REAL_GET_TASKS"/>
+    <uses-permission android:name="android.permission.STATUS_BAR"/>
+    <uses-permission android:name="android.permission.GET_DETAILED_TASKS"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="android.permission.REMOVE_TASKS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACTIVITY_TASKS"/>
+    <uses-permission android:name="android.permission.START_ANY_ACTIVITY"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.READ_FRAME_BUFFER"/>
+    <uses-permission android:name="android.permission.MANAGE_APP_TOKENS"/>
+    <uses-permission android:name="com.hihonor.motion.permission.START_MOTION_SERVICE"/>
+    <uses-permission android:name="com.hihonor.motion.permission.READ_DATA"/>
+    <uses-permission android:name="com.hihonor.motion.permission.WRITE_DATA"/>
+    <uses-permission android:name="com.android.email.permission.GLOBAL_SEARCH"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.SEND_DOWNLOAD_CANCEL.mod"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="com.hihonor.motion.permission.MOTION_ACTION_OPERATE"/>
+    <uses-permission android:name="com.hihonor.motion.permission.MOTION_ACTION_RECOGNITION"/>
+    <uses-permission android:name="com.hihonor.contacts.permission.HW_CONTACTS_ALL"/>
+    <uses-permission android:name="android.permission.CHANGE_COMPONENT_ENABLED_STATE"/>
+    <uses-permission android:name="com.android.stk.permission.READ_STK_PROVIDER"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.EDIT_MODE.mod"/>
+    <uses-permission android:name="hihonor.android.permission.HW_SIGNATURE_OR_SYSTEM"/>
+    <uses-permission android:name="com.hihonor.motion.permission.ACCESS_MOTION"/>
+    <uses-permission android:name="com.hihonor.contacts.permission.CHOOSE_SUBSCRIPTION"/>
+    <uses-permission android:name="com.hihonor.contacts.permission.CHOOSE_SUBSCRIPTION_HONOR"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.CHANGE_POWERMODE.mod"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE.mod"/>
+    <uses-permission android:name="com.hihonor.parentcontrol.permission.provider"/>
+    <uses-permission android:name="android.permission.MANAGE_DEVICE_ADMINS"/>
+    <uses-permission android:name="com.hihonor.intelligent.permission.ACCESS_REMOTE_CALL"/>
+    <uses-permission android:name="com.hihonor.intelligent.permission.READ_INTELLIGENT_PROVIDER"/>
+    <uses-permission android:name="com.hihonor.intelligent.permission.WRITE_INTELLIGENT_PROVIDER"/>
+    <uses-permission android:name="com.hihonor.intelligent.permission.WRITE_PENDING_PROVIDER"/>
+    <uses-permission android:name="com.hihonor.intelligent.permission.READ_PENDING_PROVIDER"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="com.hihonor.alarm.provider.readPermission"/>
+    <uses-permission android:name="com.hihonor.alarm.provider.writePermission"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="com.hihonor.totemweather.permission.THIRD_REQUEST_WEATHER"/>
+    <uses-permission android:name="com.hihonor.android.totemweather.permission.home_city_weather"/>
+    <uses-permission android:name="com.hihonor.permission.PC_MANAGER_API"/>
+    <uses-permission android:name="com.hihonor.systemserver.permission.PLUGIN_SERVICE"/>
+    <uses-permission android:name="com.hihonor.permission.MANAGE_TRUSTSPACE"/>
+    <uses-permission android:name="android.permission.MANAGE_USERS"/>
+    <uses-permission android:name="android.permission.REGISTER_WINDOW_MANAGER_LISTENERS"/>
+    <uses-permission android:name="android.permission.SET_ORIENTATION"/>
+    <uses-permission android:name="android.permission.CONTROL_REMOTE_APP_TRANSITION_ANIMATIONS"/>
+    <uses-permission android:name="com.hihonor.gallery.wallpaper.permission"/>
+    <uses-permission android:name="com.hihonor.camera.permission.PREFERENCE_PROVIDER"/>
+    <uses-permission android:name="android.permission.STATUS_BAR_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_VR_MANAGER"/>
+    <uses-permission android:name="android.permission.ACCESS_VR_STATE"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.STOP_LAUNCHER.mod"/>
+    <uses-permission android:name="com.hihonor.permission.recent.READ_LOCK_STATE"/>
+    <uses-permission android:name="com.hihonor.permission.recent.WRITE_LOCK_STATE"/>
+    <uses-permission android:name="com.android.systemui.permission.removeTask"/>
+    <uses-permission android:name="com.hihonor.desktop.systemui.permission.SELF"/>
+    <uses-permission android:name="com.hihonor.android.hnouc.permission.UPDATE_SETTINGS"/>
+    <uses-permission android:name="android.permission.INTERNAL_SYSTEM_WINDOW"/>
+    <uses-permission android:name="android.permission.ACCESS_SURFACE_FLINGER"/>
+    <uses-permission android:name="android.permission.VIEW_INSTANT_APPS"/>
+    <uses-permission android:name="com.hihonor.permission.MANAGE_FOLD_SCREEN"/>
+    <uses-permission android:name="com.hihonor.associateassistant.permission.WRITE_DATA_AND_OPEN"/>
+    <uses-permission android:name="com.hihonor.virtualinput.permission.WRITE_READ_DATA"/>
+    <uses-permission android:name="com.hihonor.hnouc.permission.CLOUD_INSTALL"/>
+    <uses-permission android:name="com.hihonor.permission.SET_WINDOW_MODE"/>
+    <uses-permission android:name="jp.co.nttdocomo.carriermail.permission.EXTERNAL_APPLINK_PROVIDER"/>
+    <uses-permission android:name="com.hihonor.launcher.permission.SEND_BROADCAST_TO_LAUNCHER.mod"/>
+    <uses-permission android:name="com.hihonor.permission.SET_ACTIVITY_VISIABLE_FINGER_BOOST"/>
+    <uses-permission android:name="com.hihonor.batteryservice.permission.WIRELESS_TX_STATUS_CHANGE"/>
+    <uses-permission android:name="com.hihonor.assistant.permission.DISPLAY_CARD"/>
+    <uses-permission android:name="com.hihonor.assistant.permission.DISPLAY_CARD_WRITE"/>
+    <uses-permission android:name="com.hihonor.assistant.permission.SETTING_PAGE"/>
+    <uses-permission android:name="com.hihonor.permission.RECLAIM_MEMORY_TOUCHDOWN"/>
+    <uses-permission android:name="com.hihonor.servicecardcenter.permission.WRITE_SERVICECARD_PERMISSION"/>
+    <uses-permission android:name="com.hihonor.gallery.permission.SEARCH_STORY_ALBUMINFO"/>
+    <uses-permission android:name="com.hihonor.photos.permission.HIGHLIGHT_START_REFRESH"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.READ_SETTINGS.mod"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod"/>
+    <uses-permission android:name="com.hihonor.servicecenter.permission.READ_PROTOCOL_SWITCH_PERMISSION"/>
+    <uses-permission android:name="com.hihonor.servicecenter.permission.WRITE_PROTOCOL_SWITCH_PERMISSION"/>
+    <uses-permission android:name="com.hihonor.servicecenter.permission.START_COMPONENT"/>
+    <uses-permission android:name="android.permission.MANAGE_ROLE_HOLDERS"/>
+    <uses-permission android:name="com.hihonor.popularapps.action.notice.OPERATE"/>
+    <uses-permission android:name="com.hihonor.popularapps.permission.ACCESS_HIFOLDER_BROADCAST"/>
+    <uses-permission android:name="com.hihonor.popularapps.service.downloadservice.Receiver"/>
+    <uses-permission android:name="com.hihonor.popularapps.service.removeservice.Receiver"/>
+    <uses-permission android:name="com.hihonor.handoff.permission.LaunchApp"/>
+    <uses-permission android:name="com.hihonor.search.permission.GlobalSearchGestureService"/>
+    <uses-permission android:name="com.hihonor.search.permission.START_HONOR_SEARCH_HOME"/>
+    <uses-permission android:name="com.hihonor.search.window"/>
+    <uses-permission android:name="com.hihonor.servicerecommend.permission.ACCESS_REMOTE_CALL"/>
+    <uses-permission android:name="com.hihonor.gallery.permission.CAPTURE_NOTIFY"/>
+    <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES"/>
+    <uses-permission android:name="com.hihonor.controlcenter.permission.ACCESS_CONTROL_CENTER"/>
+    <uses-permission android:name="com.hihonor.iaware.DATABASE_READ_PERMISSION"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_DIM_AMOUNT"/>
+    <uses-permission android:name="com.hihonor.indexsearch.permission.INDEX_SEARCH_SERVICE"/>
+    <uses-permission android:name="com.hihonor.permission.PERMISSION_DROP_DOWN_GESTURE"/>
+    <uses-permission android:name="com.hihonor.permission.UPDATE_MONITOR_AREA"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.permission.ADD_ITEM_ACTIVITY.mod"/>
+    <uses-permission android:name="android.permission.GET_INTENT_SENDER_INTENT"/>
+    <uses-permission android:name="android.permission.SATELLITE_COMMUNICATION"/>
+    <uses-permission android:name="hihonor.permission.RECEIVE_CLOUD_OTA_UPDATA"/>
+    <queries>
+        <package android:name="com.hihonor.servicecenter"/>
+        <package android:name="com.hihonor.appmarket"/>
+        <provider android:authorities="content://com.hihonor.appmarket.common.third"/>
+        <package android:name="com.hihonor.quickengine"/>
+        <provider android:authorities="com.hihonor.id.router.routercontentprovider" android:name="com.hihonor.id.router.RouterContentProvider"/>
+        <package android:name="com.hihonor.systemappsupdater"/>
+    </queries>
+    <queries>
+        <provider android:authorities="com.hihonor.mms.operationservicekit.provider.DesktopDataProvider"/>
+    </queries>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="com.hihonor.gallery.permission.GALLERY_PROVIDER"/>
+    <uses-permission android:name="com.android.hihonor.keyguard.clockPreview.permission.READ"/>
+    <uses-permission android:name="com.hihonor.gallery.wallpaper.permission.BIND_WALLPAPER_LOCKSCREEN_SERVICE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="com.hihonor.appmarket.permission.ACCESS_SECURITY_API"/>
+    <uses-permission android:name="com.hihonor.assistant.permission.CONFIGURATION_CHANGED"/>
+    <uses-permission android:name="com.hihonor.assistant.permission.DISPLAY_EVENT"/>
+    <uses-permission android:name="com.hihonor.assistant.permission.SWITCH_STATE"/>
+    <uses-permission android:name="com.hihonor.assistant.permission.SWITCH_STATE_WRITE"/>
+    <uses-permission android:name="com.hihonor.brain.permission.ACCESS"/>
+    <permission android:name="com.hihonor.android.launcher.mod.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.hihonor.android.launcher.mod.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.hihonor.systemappsupdater.activity.applist"/>
+    <uses-permission android:name="com.hihonor.systemappsupdater.permission.service"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:defaultToDeviceProtectedStorage="true" android:directBootAware="true" android:extractNativeLibs="false" android:hardwareAccelerated="true" android:icon="@drawable/ic_launcher_home" android:label="@string/app_name" android:largeHeap="@bool/config_largeHeap" android:maxAspectRatio="2.4" android:name="com.hihonor.android.launcher.LauncherApplication" android:supportsRtl="true">
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.globalsearch.SearchLocalAppsActivity" android:permission="com.hihonor.launcher.permission.ACCESS_REMOTE_CALL.mod" android:taskAffinity=".search" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Translucent.NoTitleBar"/>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.hihonor.android.launcher.SEARCH_APPS_CLICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="android.app.searchable" android:resource="@xml/search_all_apps"/>
+        </activity>
+        <meta-data android:name="support_disable_search" android:value="true"/>
+        <provider android:authorities="com.hihonor.android.launcher.mod.globalsearch.AllAppsProvider.mod" android:exported="true" android:name="com.hihonor.android.launcher.globalsearch.AllAppsProvider" android:readPermission="com.hihonor.launcher.permission.ACCESS_REMOTE_CALL.mod" android:writePermission="com.hihonor.launcher.permission.ACCESS_REMOTE_CALL.mod"/>
+        <provider android:authorities="com.hihonor.android.launcher.mod.settings.mod;com.android.badge.mod" android:exported="true" android:name="com.hihonor.android.launcher.LauncherProvider" android:readPermission="com.hihonor.android.launcher.mod.permission.READ_SETTINGS.mod" android:writePermission="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod">
+            <path-permission android:pathPrefix="/badge/" android:writePermission="android.permission.INTERNET"/>
+            <path-permission android:pathPrefix="/getAppWidgetWithAdded/" android:readPermission="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE.mod"/>
+            <path-permission android:pathPrefix="/setAppBadgeCount/" android:writePermission="android.permission.INTERNET"/>
+            <path-permission android:pathPrefix="/lock/" android:readPermission="com.android.launcher.permission.LAUNCHER_ANIMATION.mod"/>
+        </provider>
+        <uses-library android:name="com.hihonor.cloudservice.security.security-enc2" android:required="true"/>
+        <meta-data android:name="avoid_rro_relaunch" android:value="true"/>
+        <meta-data android:name="support_hisearch_activity" android:value="true"/>
+        <meta-data android:name="support_hiboard_rtl" android:value="true"/>
+        <meta-data android:name="android.min_aspect" android:value="1.0"/>
+        <meta-data android:name="support_add_launcher_cardset_size" android:value="M"/>
+        <meta-data android:name="com.amap.api.v2.apikey" android:value="08b1f52661829684862e4804acfac4b1"/>
+        <meta-data android:name="support_display_mode" android:value="default"/>
+        <meta-data android:name="hw.theme_type" android:value="273"/>
+        <meta-data android:name="minMagicSdk" android:value="40"/>
+        <meta-data android:name="hihonor.gestnav_extra_flags" android:value="1"/>
+        <meta-data android:name="hihonor.gesnav_proxy" android:value="false"/>
+        <meta-data android:name="support_hwkidsmode_auto_sort_kidsapp" android:value="1"/>
+        <meta-data android:name="launcher.return_home_anim_time" android:value="560"/>
+        <meta-data android:name="support_full_appsuggestion_hisearch" android:value="true"/>
+        <meta-data android:name="supportJump" android:value="1"/>
+        <meta-data android:name="support_lock_screen" android:value="true"/>
+        <meta-data android:name="support_servicecenter_add_card_animation" android:value="true"/>
+        <meta-data android:name="permission.reason.android.permission-group.PHONE" android:resource="@string/launcher_permission_reason_phone"/>
+        <meta-data android:name="permission.reason.android.permission-group.CALL_LOG" android:resource="@string/launcher_permission_reason_call_log"/>
+        <meta-data android:name="permission.reason.android.permission-group.SMS" android:resource="@string/launcher_permission_reason_sms"/>
+        <meta-data android:name="permission.reason.android.permission-group.STORAGE" android:resource="@string/launcher_permission_reason_storage"/>
+        <meta-data android:name="permission.reason.android.permission-group.CALENDAR" android:resource="@string/launcher_permission_reason_calendar"/>
+        <meta-data android:name="permission.reason.android.permission-group.CONTACTS" android:resource="@string/launcher_permission_reason_contacts"/>
+        <meta-data android:name="permission.reason.android.permission-group.READ_MEDIA_VISUAL" android:resource="@string/launcher_permission_reason_read_media_images"/>
+        <meta-data android:name="support_add_multi_cards" android:value="true"/>
+        <meta-data android:name="support_edit_JS_card" android:value="true"/>
+        <meta-data android:name="com.hihonor.popularapps.SupportAppMarketDownloadService" android:value="true"/>
+        <meta-data android:name="support_magic_cube" android:value="true"/>
+        <meta-data android:name="plugin_compatibility_version" android:value="2"/>
+        <meta-data android:name="plugin_sdk_version" android:value="15"/>
+        <meta-data android:name="support_YOYOCardStackPlugin" android:value="true"/>
+        <meta-data android:name="hiboard_slide_in_animation_support_type" android:value="1,0"/>
+        <meta-data android:name="support_game_space_hide_game_icon_version" android:value="1"/>
+        <uses-library android:name="com.hihonor.postcamera" android:required="false"/>
+        <uses-library android:name="com.google.android" android:required="false"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:hardwareAccelerated="@bool/config_hardwareAccelerated" android:label="@string/drawerui_lable" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.drawer.DrawerLauncher" android:resizeableActivity="true" android:resumeWhilePausing="true" android:screenOrientation="unspecified" android:stateNotNeeded="true" android:theme="@style/ThemeHoloLightWallpaperNotitler" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <meta-data android:name="hwc-navi" android:value="ro.config.hn_navi_launcher"/>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Wallpaper.NoTitleBar"/>
+            <meta-data android:name="honor_flodScreenMultiOrientation" android:value="1:-1"/>
+            <meta-data android:name="honor.display_deco_mode" android:value="1"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="android.intent.action.SHOW_WORK_APPS"/>
+                <action android:name="com.hihonor.android.launcher.action.MAGIC_CUBE"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.MONKEY"/>
+                <category android:name="android.intent.category.LAUNCHER_APP"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" android:enabled="false" android:exported="true" android:hardwareAccelerated="@bool/config_hardwareAccelerated" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.newsimpleui.NewSimpleLauncher" android:resizeableActivity="true" android:resumeWhilePausing="true" android:screenOrientation="unspecified" android:stateNotNeeded="true" android:theme="@style/ThemeHoloLightWallpaperNotitler" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <meta-data android:name="hwc-navi" android:value="ro.config.hn_navi_launcher"/>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Wallpaper.NoTitleBar"/>
+            <meta-data android:name="honor.display_deco_mode" android:value="1"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.MONKEY"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:label="@string/home_settings" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.HomeMoreSettings" android:permission="com.hihonor.android.launcher.mod.permission.WALLPAPERSETTING.mod" android:resizeableActivity="false" android:taskAffinity=".homemoresettings" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="honor_screenOrientation" android:value="1:-1"/>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic"/>
+            <meta-data android:name="android.notch_support" android:value="true"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.hihonor.launcher.launcher_setting"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.hihonor.android.launcher.HomeMoreSettingsLinkAlias" android:permission="com.hihonor.permission.external_app_settings.USE_COMPONENT" android:targetActivity="com.hihonor.android.launcher.HomeMoreSettings">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.hihonor.launcher.more.setting" android:scheme="app"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:name="com.hihonor.android.launcher.HomeMoreSettingsAlias" android:permission="com.hihonor.permission.external_app_settings.USE_COMPONENT" android:targetActivity="com.hihonor.android.launcher.HomeMoreSettings">
+            <meta-data android:name="com.android.settings.menutitle" android:resource="@string/home_settings"/>
+            <meta-data android:name="com.android.settings.menuicon" android:resource="@drawable/ic_launcher_home"/>
+            <meta-data android:name="com.android.settings.enhanced_search_config_file" android:resource="@xml/settings_search_items"/>
+            <meta-data android:name="com.android.settings.menu.category" android:value="com.hihonor.android.launcher.HomeMoreSettings"/>
+            <meta-data android:name="com.android.settings.menu_is_dynamic_show" android:value="true"/>
+            <meta-data android:name="com.android.settings.menu.provider" android:value="content://com.hihonor.android.launcher.settingsearch.LsSearchIndexablesProvider.mod"/>
+            <intent-filter>
+                <action android:name="com.android.settings.action.EXTRA_APP_SETTINGS"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:hardwareAccelerated="@bool/config_hardwareAccelerated" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.unihome.UniHomeLauncher" android:resizeableActivity="true" android:resumeWhilePausing="true" android:screenOrientation="unspecified" android:stateNotNeeded="true" android:theme="@style/ThemeHoloLightWallpaperNotitler" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <meta-data android:name="hwc-navi" android:value="ro.config.hn_navi_launcher"/>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Wallpaper.NoTitleBar"/>
+            <meta-data android:name="honor_flodScreenMultiOrientation" android:value="1:-1"/>
+            <meta-data android:name="honor.display_deco_mode" android:value="1"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="android.intent.action.SHOW_WORK_APPS"/>
+                <action android:name="com.hihonor.android.launcher.action.MAGIC_CUBE"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.MONKEY"/>
+                <category android:name="android.intent.category.LAUNCHER_APP"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:name="com.hihonor.android.launcher.mcp.LauncherMcpService" android:permission="com.hihonor.android.mcp.permission.BIND_MCP_SERVICE">
+            <intent-filter>
+                <action android:name="com.hihonor.android.mcp.AppMcpService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.hihonor.android.launcher.wisdomlayout.LoadingAnimationService" android:permission="com.hihonor.android.launcher.mod.permission.LOADING_ANIMATION_SERVICE.mod" android:process=":LoadingAnimationService"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:label="@string/home_application_title_new" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.outsidelauncher.OutsideAppSettingsActivity" android:permission="com.hihonor.permission.external_app_settings.USE_COMPONENT" android:resizeableActivity="false" android:theme="@android:style/Theme.Holo.Light" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <meta-data android:name="com.android.settings.menu.category" android:value="com.hihonor.android.launcher.outsidelauncher.OutsideAppSettingsActivity"/>
+            <meta-data android:name="com.android.settings.menutitle" android:resource="@string/home_application_title_new"/>
+            <meta-data android:name="com.android.settings.menuicon" android:resource="@drawable/ic_launcher_home"/>
+            <meta-data android:name="com.android.settings.menu_is_dynamic_show" android:value="true"/>
+            <meta-data android:name="com.android.settings.summary_is_dynamic" android:value="true"/>
+            <meta-data android:name="com.android.settings.enhanced_search_config_file" android:resource="@xml/settings_home_apps_search_items"/>
+            <meta-data android:name="com.android.settings.menu.provider" android:value="content://com.hihonor.android.launcher.outsidelauncher.OutsideAppsProvider.mod"/>
+            <meta-data android:name="honor_screenOrientation" android:value="1:-1"/>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.android.settings.action.EXTRA_APP_SETTINGS"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="navigation|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:label="@string/icon_size_title" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.iconsize.PreviewIconSizeActivity" android:permission="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE.mod" android:resizeableActivity="false" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoTitleBar"/>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|uiMode|screenSize" android:excludeFromRecents="true" android:exported="false" android:label="@string/more_settings_resource_library" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.resourcelib.activity.ResourceLibSettingActivity" android:permission="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE.mod" android:resizeableActivity="false" android:taskAffinity=".resourcelib.activity.ResourceLibSettingActivity" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoTitleBar"/>
+        </activity>
+        <provider android:authorities="com.hihonor.android.launcher.mod.library.mod" android:exported="true" android:name="com.hihonor.android.launcher.resourcelib.provider.ResourceLibProvider" android:readPermission="com.hihonor.android.launcher.mod.permission.READ_SETTINGS.mod" android:writePermission="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="mcc|mnc|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.newhomescreen.NewHomeIntroduceActivity" android:permission="hihonor.android.permission.HW_SIGNATURE_OR_SYSTEM" android:resizeableActivity="false" android:stateNotNeeded="true">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoTitleBar"/>
+            <meta-data android:name="hw.gesture_nav_options" android:value="524288"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.hihonor.android.launcher.mod.outsidelauncher.OutsideAppsProvider.mod" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.hihonor.android.launcher.outsidelauncher.OutsideAppsProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_SUPPORTED_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <provider android:authorities="com.hihonor.launcher.provider.DynamicIconProvider.mod" android:exported="true" android:name="com.hihonor.android.launcher.provider.DynamicIconProvider" android:readPermission="com.hihonor.android.launcher.mod.permission.READ_SETTINGS.mod" android:writePermission="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod"/>
+        <provider android:authorities="com.hihonor.launcher.provider.UpdatingAppContentProvider.mod" android:exported="true" android:name="com.hihonor.android.launcher.provider.UpdatingAppContentProvider" android:readPermission="com.hihonor.android.launcher.mod.permission.READ_SETTINGS.mod" android:writePermission="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod"/>
+        <provider android:authorities="com.hihonor.android.launcher.mod.provider.ueprovider.LauncherUeContentProvider.mod" android:exported="true" android:name="com.hihonor.android.launcher.provider.ueprovider.LauncherUeContentProvider" android:readPermission="android.permission.READ_SEARCH_INDEXABLES" android:writePermission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="com.hihonor.bd.intent.action.NOTIFY_COLLECT"/>
+            </intent-filter>
+        </provider>
+        <provider android:authorities="com.hihonor.launcher.provider.gridoptionsprovider.GridOptionsProvider.mod" android:exported="true" android:name="com.hihonor.android.launcher.provider.gridoptionsprovider.GridOptionsProvider" android:readPermission="hihonor.android.permission.HW_SIGNATURE_OR_SYSTEM" android:writePermission="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod">
+            <path-permission android:path="/launcherPreview" android:readPermission="com.hihonor.launcher.permission.ACCESS_PREVIEW.mod"/>
+        </provider>
+        <provider android:authorities="com.hihonor.launcher.provider.itemoperationsprovider.ItemOperationsProvider.mod" android:exported="true" android:name="com.hihonor.android.launcher.provider.itemoperationsprovider.ItemOperationsProvider" android:readPermission="hihonor.android.permission.HW_SIGNATURE_OR_SYSTEM" android:writePermission="com.hihonor.android.launcher.mod.permission.WRITE_SETTINGS.mod"/>
+        <provider android:authorities="com.hihonor.android.launcher.mod.settingsearch.LsSearchIndexablesProvider.mod" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.hihonor.android.launcher.settingsearch.LsSearchIndexablesProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_SUPPORTED_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <provider android:authorities="com.hihonor.android.launcher.mod.sentience.SentienceIconProvider.mod" android:exported="true" android:name="com.hihonor.android.launcher.sentience.SentienceIconProvider" android:permission="com.hihonor.android.launcher.mod.permission.CHANGE_ICON.mod"/>
+        <receiver android:exported="true" android:name="com.hihonor.android.launcher.ChangeLiveWallpaperReceiver" android:permission="com.hihonor.android.launcher.mod.permission.CHANGE_VLIFE_WALLPAPER.mod">
+            <intent-filter>
+                <action android:name="set_thirdparty_livewallpaper"/>
+            </intent-filter>
+        </receiver>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.powersavemode.PowerSaveModeLauncher" android:screenOrientation="locked" android:stateNotNeeded="true" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoTitleBar"/>
+            <meta-data android:name="honor.display_deco_mode" android:value="1"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:name="com.hihonor.android.launcher.powersavemode.PowerSaveReceiver" android:permission="com.hihonor.android.launcher.mod.permission.CHANGE_POWERMODE.mod">
+            <intent-filter>
+                <action android:name="hihonor.intent.action.HWSYSTEMMANAGER_CHANGE_POWERMODE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.streetmode.StreetModeLauncher" android:screenOrientation="portrait" android:stateNotNeeded="true" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoTitleBar"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:label="@string/add_apps" android:name="com.hihonor.android.launcher.powersavemode.PowerSaveModeAdd" android:screenOrientation="portrait" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:name="com.hihonor.android.launcher.streetmode.StreetModeReceiver" android:permission="com.hihonor.ridemode.ACCESS">
+            <intent-filter>
+                <action android:name="hihonor.intent.action.HWRIDEMODE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="@string/widget_clean_title" android:name="com.hihonor.android.launcher.widget.OneKeyCleanWidget" android:permission="com.hihonor.android.launcher.mod.permission.ONEKEYCLEAN.mod">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/onkeyscan_widget_info"/>
+        </receiver>
+        <receiver android:exported="true" android:name="com.hihonor.android.launcher.widget.OneKeyCleanReceiver" android:permission="com.hihonor.android.launcher.mod.permission.ONEKEYCLEAN.mod">
+            <intent-filter>
+                <action android:name="com.hihonor.android.launcher.action.WIDGET_REQUEST_CLEAN_EXTRA"/>
+                <action android:name="com.hihonor.android.launcher.action.WIDGET_REQUEST_CLEAN"/>
+                <action android:name="com.hihonor.systemmanager.action.REPLY_ONEKEYCLEAN"/>
+                <action android:name="com.hihonor.android.launcher.action.WIDGET_REQUEST_GETMEMORY"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.hihonor.android.launcher.AppsUninstallResultRecevier" android:permission="android.permission.DELETE_PACKAGES">
+            <intent-filter android:priority="1">
+                <action android:name="com.hihonor.android.launcher.ACTION_GET_UNINSTALL_RESULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.hihonor.launcher.cust.RefreshLauncherLayoutReceiver" android:permission="com.hihonor.android.launcher.mod.permission.STOP_LAUNCHER.mod">
+            <intent-filter android:priority="1">
+                <action android:name="com.hihonor.android.launcher.STOP_LAUNCHER"/>
+            </intent-filter>
+        </receiver>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="com.hihonor.android.launcher.RequestPermissionActivity" android:permission="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE.mod" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Translucent.NoTitleBar"/>
+        </activity>
+        <service android:enabled="@bool/notification_badging_enabled" android:exported="true" android:name="com.hihonor.android.launcher.notification.NotificationListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <activity android:autoRemoveFromRecents="true" android:excludeFromRecents="true" android:exported="true" android:name="com.hihonor.android.launcher.dragndrop.AddItemActivity" android:permission="com.hihonor.android.launcher.mod.permission.ADD_ITEM_ACTIVITY.mod">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Translucent.NoTitleBar"/>
+            <intent-filter>
+                <action android:name="android.content.pm.action.CONFIRM_PIN_SHORTCUT"/>
+                <action android:name="android.content.pm.action.CONFIRM_PIN_APPWIDGET"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="locale|orientation|screenLayout|screenSize|smallestScreenSize|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.hihonor.android.launcher.splitscreen.SplitScreenAppActivity" android:permission="com.hihonor.android.launcher.mod.permission.ACCESS_INTERFACE.mod" android:screenOrientation="unspecified" android:theme="@style/ThemeHoloLightWallpaperNotitler">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Wallpaper.NoTitleBar"/>
+            <intent-filter>
+                <action android:name="com.hihonor.android.launcher.action.ACCESS_SPLIT_SCREEN_APP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:icon="@drawable/ic_allapps" android:label="Shortcuts" android:name="com.hihonor.launcher.cust.LauncherShortcutActivity" android:screenOrientation="unspecified" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.hihonor.internal.app.fileprovider.mod" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share_fileprovider"/>
+        </provider>
+        <meta-data android:name="com.android.launcher3.launcher_dump_provider" android:value="com.hihonor.android.launcher.LauncherProvider"/>
+        <service android:exported="true" android:name="com.hihonor.android.launcher.quickstep.TouchInteractionService" android:permission="android.permission.STATUS_BAR_SERVICE">
+            <intent-filter>
+                <action android:name="android.intent.action.QUICKSTEP_SERVICE"/>
+            </intent-filter>
+        </service>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.android.quickstep.RecentsActivity" android:resizeableActivity="false" android:resumeWhilePausing="true" android:screenOrientation="unspecified" android:stateNotNeeded="true" android:taskAffinity="">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Wallpaper.NoTitleBar"/>
+        </activity>
+        <activity android:autoRemoveFromRecents="true" android:clearTaskOnLaunch="true" android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTask" android:name="com.hihonor.android.launcher.privacymoment.PrivacyMomentModeLauncher" android:screenOrientation="portrait" android:stateNotNeeded="true" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoTitleBar"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:autoRemoveFromRecents="true" android:configChanges="orientation|screenLayout|uiMode|screenSize" android:exported="false" android:name="com.hihonor.android.launcher.privacymoment.view.PrivacyMomentAnimationActivity" android:screenOrientation="locked" android:theme="@android:style/Theme.Holo.Light">
+            <meta-data android:name="honor.display_deco_mode" android:value="1"/>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoTitleBar"/>
+        </activity>
+        <receiver android:exported="false" android:label="@string/card_set_label" android:name="com.hihonor.android.launcher.widget.CardSetBiggerAppWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/cardset_bigger_widget_info"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.hihonor.android.launcher.outsidelauncher.CloudParaUpdateReceiver" android:permission="hihonor.permission.RECEIVE_CLOUD_OTA_UPDATA">
+            <intent-filter>
+                <action android:name="hihonor.android.hnouc.intent.action.CFG_UPDATED"/>
+            </intent-filter>
+            <meta-data android:name="cfgDir" android:value="/outsidelaunchercard/"/>
+            <meta-data android:name="needRestart" android:value="false"/>
+            <meta-data android:name="installLocation" android:value="System"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.hihonor.android.launcher.extension.quickstep.PauseOptimizationReceiver" android:permission="hihonor.permission.RECEIVE_CLOUD_OTA_UPDATA">
+            <intent-filter>
+                <action android:name="hihonor.android.hnouc.intent.action.CFG_UPDATED"/>
+            </intent-filter>
+            <meta-data android:name="cfgDir" android:value="/pauseoptimization"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.hihonor.android.launcher.quickstep.anim.prestart.CloudConfigUpdateReceiver" android:permission="hihonor.permission.RECEIVE_CLOUD_OTA_UPDATA">
+            <intent-filter>
+                <action android:name="hihonor.android.hnouc.intent.action.CFG_UPDATED"/>
+            </intent-filter>
+            <meta-data android:name="cfgDir" android:value="/startresponseoptimze/"/>
+            <meta-data android:name="needRestart" android:value="false"/>
+            <meta-data android:name="installLocation" android:value="System"/>
+        </receiver>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:label="@string/outside_card_setting_title_new" android:name="com.hihonor.android.launcher.outsidelauncher.OutsideCardSettingActivity" android:permission="com.hihonor.permission.external_app_settings.USE_COMPONENT" android:resizeableActivity="false" android:theme="@android:style/Theme.Holo.Light" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic"/>
+            <meta-data android:name="com.android.settings.menu.category" android:value="com.hihonor.android.launcher.outsidelauncher.OutsideCardSettingActivity"/>
+            <meta-data android:name="com.android.settings.menutitle" android:resource="@string/outside_card_setting_title_new"/>
+            <meta-data android:name="com.android.settings.menuicon" android:resource="@drawable/ic_launcher_home"/>
+            <meta-data android:name="com.android.settings.menu_is_dynamic_show" android:value="true"/>
+            <meta-data android:name="com.android.settings.summary_is_dynamic" android:value="true"/>
+            <meta-data android:name="com.android.settings.enhanced_search_config_file" android:resource="@xml/settings_outside_card_search_items"/>
+            <meta-data android:name="com.android.settings.menu.provider" android:value="content://com.hihonor.android.launcher.outsidelauncher.OutsideCardsProvider.mod"/>
+            <meta-data android:name="honor_screenOrientation" android:value="1:-1"/>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.android.settings.action.EXTRA_APP_SETTINGS"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.hihonor.android.launcher.mod.outsidelauncher.OutsideCardsProvider.mod" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.hihonor.android.launcher.outsidelauncher.OutsideCardsProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_SUPPORTED_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <receiver android:exported="false" android:label="@string/wisdom_text_widget_title" android:name="com.hihonor.android.launcher.widget.textwidget.WisdomTextWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <state android:name="android.appwidget.action.APPWIDGET_UPDATE@ImplicitBroadcastExpand" android:value="WidgetStatus=ON"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/wisdom_text_widget_info"/>
+            <meta-data android:name="com.hihonor.android.launcher.widget_type" android:value="cardstyle"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_size" android:value="SM"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_background" android:value="none"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_content_fill" android:value="full"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_category" android:resource="@string/wisdom_text_widget_title"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_order" android:value="1"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_editpage" android:value="com.hihonor.android.launcher.mod/.widget.textwidget.TextWidgetSettingActivity"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_support_manual_stack" android:value="false"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_show_blur_background" android:value="false"/>
+        </receiver>
+        <receiver android:exported="false" android:label="@string/wisdom_text_widget_title" android:name="com.hihonor.android.launcher.widget.textwidget.WisdomMediumTextWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <state android:name="android.appwidget.action.APPWIDGET_UPDATE@ImplicitBroadcastExpand" android:value="WidgetStatus=ON"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/wisdom_medium_text_widget_info"/>
+            <meta-data android:name="com.hihonor.android.launcher.widget_type" android:value="cardstyle"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_size" android:value="M"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_background" android:value="none"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_content_fill" android:value="full"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_category" android:resource="@string/wisdom_text_widget_title"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_order" android:value="2"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_editpage" android:value="com.hihonor.android.launcher.mod/.widget.textwidget.TextWidgetSettingActivity"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_support_manual_stack" android:value="false"/>
+            <meta-data android:name="com.hihonor.android.launcher.card_show_blur_background" android:value="false"/>
+        </receiver>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.hihonor.android.launcher.widget.textwidget.TextWidgetSettingActivity">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Translucent"/>
+        </activity>
+        <activity android:configChanges="screenLayout|screenSize|smallestScreenSize" android:exported="false" android:minAspectRatio="1.0" android:name="com.hihonor.android.launcher.extension.hntaskbar.switchguide.TaskbarSwitchGuideMainActivity" android:resizeableActivity="false">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoActionBar"/>
+        </activity>
+        <activity-alias android:exported="true" android:minAspectRatio="1.0" android:name="com.hihonor.android.launcher.TaskbarSwitchGuideMainActivity2" android:permission="com.hihonor.permission.external_app_settings.USE_COMPONENT" android:resizeableActivity="false" android:targetActivity="com.hihonor.android.launcher.extension.hntaskbar.switchguide.TaskbarSwitchGuideMainActivity">
+            <intent-filter>
+                <action android:name="com.android.settings.action.EXTRA_APP_SETTINGS"/>
+            </intent-filter>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoActionBar"/>
+            <meta-data android:name="com.android.settings.menu.category" android:value="com.hihonor.android.launcher.extension.hntaskbar.switchguide.TaskbarSwitchGuideMainActivity"/>
+            <meta-data android:name="com.android.settings.menutitle" android:resource="@string/taskbar_dock_title"/>
+            <meta-data android:name="com.android.settings.menuicon" android:resource="@drawable/folder_add_checkbox_on"/>
+            <meta-data android:name="com.android.settings.search_config_file" android:resource="@xml/taskbar_switch_guide"/>
+            <meta-data android:name="com.android.settings.menu.provider" android:value="content://com.hihonor.android.launcher.extension.hntaskbar.switchguide.TaskbarSwitchGuideProvider.mod"/>
+            <meta-data android:name="com.android.settings.menu_is_dynamic_show" android:value="true"/>
+        </activity-alias>
+        <provider android:authorities="com.hihonor.android.launcher.mod.extension.hntaskbar.switchguide.TaskbarSwitchGuideProvider.mod" android:enabled="true" android:exported="true" android:name="com.hihonor.android.launcher.extension.hntaskbar.switchguide.TaskbarSwitchGuideProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_SUPPORTED_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="com.hihonor.android.launcher.OrientationTransitionActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="com.hihonor.launcher.SHOULD_PORTRAIT_ORIENTATION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:minAspectRatio="1.0" android:name="com.hihonor.android.launcher.extension.hndesktop.switchsetting.DesktopSwitchSettingsActivity" android:permission="com.hihonor.permission.external_app_settings.USE_COMPONENT" android:resizeableActivity="false">
+            <intent-filter>
+                <action android:name="com.android.settings.action.EXTRA_APP_SETTINGS"/>
+            </intent-filter>
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.NoActionBar"/>
+            <meta-data android:name="com.android.settings.menu.category" android:value="com.hihonor.android.launcher.extension.hndesktop.switchguide.DesktopSwitchSettingsActivity"/>
+            <meta-data android:name="com.android.settings.menutitle" android:resource="@string/desktop_mode_setting_title1"/>
+            <meta-data android:name="com.android.settings.menuicon" android:resource="@drawable/enter_desktop_icon"/>
+            <meta-data android:name="com.android.settings.menu_is_dynamic_show" android:value="true"/>
+            <meta-data android:name="com.android.settings.menu.provider" android:value="content://com.hihonor.android.launcher.extension.hndesktop.switchsetting.DesktopSwitchSettingsProvider.mod"/>
+            <meta-data android:name="com.android.settings.enhanced_search_config_file" android:resource="@xml/settings_desktop_mode_search_items"/>
+        </activity>
+        <provider android:authorities="com.hihonor.android.launcher.mod.extension.hndesktop.switchsetting.DesktopSwitchSettingsProvider.mod" android:enabled="true" android:exported="true" android:name="com.hihonor.android.launcher.extension.hndesktop.switchsetting.DesktopSwitchSettingsProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_SUPPORTED_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <provider android:authorities="com.hihonor.android.launcher.mod.provider.databaseFile.mod" android:exported="true" android:name="com.hihonor.android.launcher.provider.DatabaseFileProvider" android:permission="com.hihonor.systemmanager.permission.ACCESS_INTERFACE"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.hihonor.android.launcher.receiver.CloudConfigParaUpdateReceiver" android:permission="hihonor.permission.RECEIVE_CLOUD_OTA_UPDATA">
+            <intent-filter>
+                <action android:name="hihonor.android.hnouc.intent.action.CFG_UPDATED"/>
+            </intent-filter>
+            <meta-data android:name="cfgInfoUri" android:value="content://com.hihonor.android.launcher.cloudprovider.mod/cloudpara"/>
+        </receiver>
+        <provider android:authorities="com.hihonor.android.launcher.mod.cloudprovider.mod" android:exported="true" android:name="com.hihonor.android.launcher.provider.CloudParaProvider" android:permission="hihonor.android.permission.HW_SIGNATURE_OR_SYSTEM"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|density|colorMode" android:enabled="true" android:exported="true" android:launchMode="singleTop" android:name="com.android.launcher3.SecondaryDisplayLauncher" android:theme="@style/SecondaryLauncherTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.SECONDARY_HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="support_plugin" android:value="true"/>
+        <meta-data android:name="support_plugin_code" android:value="2"/>
+        <meta-data android:name="supportWidgetExposure" android:value="true"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.hihonor.servicecore.recall.activity.RecallDialogActivity" android:taskAffinity="com.hihonor.servicecore.recall">
+            <meta-data android:name="hwc-theme" android:value="androidhnext:style/Theme.Magic.Translucent"/>
+        </activity>
+        <meta-data android:name="com.hihonor.appmarket.topapps.VERSION_NAME" android:value="1.0.0.145"/>
+        <meta-data android:name="com.hihonor.appmarket.topapps.VERSION_CODE" android:value="10000145"/>
+        <provider android:authorities="com.hihonor.android.launcher.mod.androidx-startup.mod" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+            <activity android:name="com.hihonor.android.launcher.IconSizeSettingsActivity" android:exported="true" android:label="Tamaño de icono" android:theme="@android:style/Theme.DeviceDefault.DayNight" />
+    </application>
+</manifest>

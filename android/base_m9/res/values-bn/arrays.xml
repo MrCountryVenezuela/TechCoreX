@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>রবিবার</item>
+        <item>সোমবার</item>
+        <item>মঙ্গলবার</item>
+        <item>বুধবার</item>
+        <item>বৃহস্পতিবার</item>
+        <item>শুক্রবার</item>
+        <item>শনিবার</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>হোম স্ক্রিন ওয়ালপেপার ব্যবহার করুন</item>
+        <item>অন্যান্য ওয়ালপেপার ব্যবহার করুন</item>
+    </string-array>
+</resources>

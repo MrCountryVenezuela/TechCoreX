@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>ວັນອາທິດ</item>
+        <item>ວັນຈັນ</item>
+        <item>ອັງຄານ</item>
+        <item>ວັນພຸດ</item>
+        <item>ວັນພະຫັດ</item>
+        <item>ວັນສຸກ</item>
+        <item>ວັນເສົາ</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>​​ໃຊ້ພາບ​ພື້ນ​ຫຼັງໜ້າຈໍຫຼັກ</item>
+        <item>ໃຊ້ພາບ​ພື້ນ​ຫຼັງ​ອື່ນ</item>
+    </string-array>
+</resources>

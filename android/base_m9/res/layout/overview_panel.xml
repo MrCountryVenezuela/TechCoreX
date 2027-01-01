@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.OverviewPanel android:gravity="center" android:layout_gravity="center|bottom" android:orientation="horizontal" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="@dimen/overview_panel_height" app:iaware_x2c="standard"
+  xmlns:android="http://android.com" xmlns:app="http://android.com">
+    <LinearLayout android:gravity="top" android:orientation="horizontal" android:id="@id/cellbutton_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/wallpaper_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/choose_wallpaper" style="@style/CellButton" />
+        <Space android:id="@id/space1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/widget_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/desk_card" style="@style/CellButton" />
+        <Space android:id="@id/space2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/transition_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/choose_transition" style="@style/CellButton" />
+        <Space android:id="@id/space3" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/wisdom_layout_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/wisdom_layout" style="@style/CellButton" />
+        <Space android:id="@id/space4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:id="@id/more_settings_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edit_state_home_settings_text" android:hyphenationFrequency="normalFast" style="@style/CellButton" />
+
+    <LinearLayout
+        android:id="@+id/btn_icon_size_settings"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:onClick="onIconSizeSettingsClick"
+        android:background="?android:attr/selectableItemBackgroundBorderless">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_icon_size_mode"
+            android:contentDescription="Tamaño de icono" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Tamaño de icono"
+            android:textColor="#FFFFFFFF"
+            android:textSize="11sp"
+            android:maxLines="1"
+            android:ellipsize="end" />
+    </LinearLayout>
+</LinearLayout>
+</com.hihonor.android.launcher.OverviewPanel>

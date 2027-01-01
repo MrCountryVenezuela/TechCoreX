@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="bubble">
+            <animator name="bubbleAnim">
+                <parameter name="fromAlpha" val="0.0" />
+                <parameter name="toAlpha" val="1.0" />
+                <parameter name="fromScale" val="0.6" />
+                <parameter name="toScale" val="1.0" />
+                <parameter name="longDuration" val="android's:integer/hnbubble_anim_duration_long" />
+                <parameter name="scaleExitInterpolator" val="android's:anim/cubic_bezier_interpolator_scale_exit" />
+                <parameter name="alphaExitInterpolator" val="android's:anim/cubic_bezier_interpolator_alpha_exit" />
+            </animator>
+        </target>
+    </level>
+</scene>

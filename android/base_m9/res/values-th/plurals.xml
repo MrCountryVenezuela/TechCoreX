@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="other">พบ %1$d แอป</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="other">เพิ่ม %1$d แอปพลิเคชันใน %2$s แล้ว</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="other">กำลังลากแอป %d รายการ</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="other">แอป %d รายการวางอยู่บนหน้าจอหลัก</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="other">%1$s วางอยู่บนหน้าจอหลัก %2$d ที่ %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="other">%1$d แอป</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="other">การแจ้งเตือน %1$d รายการ</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="other">การแจ้งเตือนของ %1$s %2$s %3$d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="other">คอลัมน์ %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="other">แถว %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="other">ลาก %1$s ไปยังตำแหน่ง %2$d ในแท่น</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="other">%1$s, %2$d การแจ้งเตือน</item>
+    </plurals>
+</resources>

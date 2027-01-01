@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/hwclickeffic_default_color_magic_dark" />
+    <corners android:topLeftRadius="@dimen/magic_corner_radius_clicked" android:topRightRadius="@dimen/hwsearchview_close_button_clicked_bg_right_radius" android:bottomLeftRadius="@dimen/magic_corner_radius_clicked" android:bottomRightRadius="@dimen/hwsearchview_close_button_clicked_bg_right_radius" />
+</shape>

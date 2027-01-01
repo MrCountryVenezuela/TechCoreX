@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Ням гараг</item>
+        <item>Даваа гараг</item>
+        <item>Мягмар гараг</item>
+        <item>Лхагва гараг</item>
+        <item>Пүрэв гараг</item>
+        <item>Баасан гараг</item>
+        <item>Бямба гараг</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Үндсэн дэлгэцийн арын зургийг ашигла</item>
+        <item>Бусад дэлгэцийн зургийг ашиглах</item>
+    </string-array>
+</resources>

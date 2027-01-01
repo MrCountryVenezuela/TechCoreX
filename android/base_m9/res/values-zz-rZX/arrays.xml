@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>[XP_812781]_Sunday</item>
+        <item>[XP_812780]_Monday</item>
+        <item>[XP_812784]_Tuesday</item>
+        <item>[XP_812782]_Wednesday</item>
+        <item>[XP_812776]_Thursday</item>
+        <item>[XP_812775]_Friday</item>
+        <item>[XP_812777]_Saturday</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>[XP_813303]_Use home screen wallpaper</item>
+        <item>[XP_813307]_Use other wallpapers</item>
+    </string-array>
+</resources>

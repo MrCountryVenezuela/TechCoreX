@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="launcher">
+            <animator name="circularScale">
+                <parameter name="animType" val="0" />
+                <parameter name="startScaleRatio" val="1.8" />
+                <parameter name="delay" val="30" />
+                <parameter name="stiffness" val="350" />
+                <parameter name="damping" val="30" />
+                <parameter name="velocity" val="15" />
+                <parameter name="alpha" val="200" />
+                <parameter name="scaleRatioThreshold" val="0.002" />
+            </animator>
+        </target>
+    </level>
+</scene>

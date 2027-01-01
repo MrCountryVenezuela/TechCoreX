@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:paddingStart="0.0dp" android:paddingEnd="@dimen/hwspinner_triangle_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/transparent" />
+    <item android:gravity="end|center" android:drawable="@drawable/hwspinner_triangle_round" />
+</layer-list>

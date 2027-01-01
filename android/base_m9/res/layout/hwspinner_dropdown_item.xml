@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheckedTextView android:ellipsize="end" android:id="@android:id/text1" android:layout_width="match_parent" android:layout_height="@dimen/hwspinner_item_height" android:singleLine="true" style="@style/Widget.Magic.HwSpinner.HwDropDownItem"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

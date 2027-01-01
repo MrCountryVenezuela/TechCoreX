@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/yoyo_app_1" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_centerInParent="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_percent="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="1.0" layout="@layout/yoyo_app_top_dark_new" />
+    <include android:id="@id/yoyo_app_2" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_below="@id/yoyo_app_1" android:layout_centerInParent="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_percent="0.5" app:layout_constraintStart_toStartOf="parent" layout="@layout/yoyo_app_bottom_rec" />
+</androidx.constraintlayout.widget.ConstraintLayout>

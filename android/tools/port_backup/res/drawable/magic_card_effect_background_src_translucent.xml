@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/card_background">
+        <shape android:tint="@color/card_background_color_selector_translucent" android:shape="rectangle" android:tintMode="src_over">
+            <solid android:color="@color/magic_listcard_bg_translucent" />
+        </shape>
+    </item>
+    <item android:gravity="bottom" android:id="@id/card_divider" android:drawable="@drawable/magic_horizontal_divider_nopadding_dark" />
+</layer-list>

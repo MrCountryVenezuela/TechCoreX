@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<favorites
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <favorite launcher:className="com.hihonor.manufacture.wificonnect.WifiConnectActivity" launcher:packageName="com.hihonor.manufacture.wificonnect" launcher:screen="0" launcher:x="0" launcher:y="0" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestAutoSimple" launcher:packageName="com.hihonor.mmitest" launcher:screen="0" launcher:x="0" launcher:y="1" />
+    <favorite launcher:className="com.hihonor.android.projectmenu.job.BatteryCharge$BatteryChargeActivity" launcher:packageName="com.hihonor.android.projectmenu" launcher:screen="0" launcher:x="1" launcher:y="0" />
+    <favorite launcher:className="com.hihonor.android.rftest.mt.MTActivity" launcher:packageName="com.hihonor.android.rftest" launcher:screen="0" launcher:x="1" launcher:y="1" />
+    <favorite launcher:className="com.hihonor.android.projectmenu.ProjectMenuActivity" launcher:packageName="com.hihonor.android.projectmenu" launcher:screen="0" launcher:x="0" launcher:y="4" />
+    <favorite launcher:className="com.hihonor.android.calibrationtest.tppressure.TPPressure" launcher:packageName="com.android.hihonor.projectmenu" launcher:screen="0" launcher:x="1" launcher:y="4" />
+    <favorite launcher:className="com.hihonor.runningtestii.RunningTestII" launcher:packageName="com.hihonor.runningtestii" launcher:screen="0" launcher:x="1" launcher:y="6" />
+    <favorite launcher:className="com.hihonor.mmitest.MMITestBackupBoard" launcher:packageName="com.hihonor.mmitest" launcher:screen="0" launcher:x="2" launcher:y="5" />
+    <appwidget launcher:className="com.hihonor.mmiautotest.widgets.BsnWidgetProvider" launcher:packageName="com.hihonor.mmiautotest" launcher:screen="0" launcher:spanX="1" launcher:spanY="1" launcher:x="1" launcher:y="3" />
+</favorites>

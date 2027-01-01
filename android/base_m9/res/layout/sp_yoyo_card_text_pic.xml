@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_background" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <com.hihonor.assistant.cardmgrsdk.display.render.widget.SquareImageView android:id="@id/iv_illustration" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:layout_alignParentEnd="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/yoyo_ui_12dp" android:layout_marginEnd="@dimen/yoyo_ui_36dp">
+        <TextView android:textSize="@dimen/yoyo_ui_16dp" android:textColor="?android:textColorPrimary" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/magic_text_font_family_medium" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/yoyo_ui_2dp">
+            <com.hihonor.assistant.cardmgrsdk.display.render.widget.YOYORoundImageView android:layout_gravity="center_vertical" android:id="@id/iv_icon" android:layout_width="@dimen/custom_yoyo_ui_12dp" android:layout_height="@dimen/custom_yoyo_ui_12dp" android:scaleType="fitXY" android:layout_marginEnd="@dimen/yoyo_ui_4dp" />
+            <TextView android:textSize="@dimen/yoyo_ui_12dp" android:textColor="?android:textColorSecondary" android:id="@id/tv_sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/magic_text_font_family_regular" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

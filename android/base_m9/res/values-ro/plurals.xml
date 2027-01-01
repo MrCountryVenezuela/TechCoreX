@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">%1$d aplicație găsită</item>
+        <item quantity="few">%1$d aplicații găsite</item>
+        <item quantity="other">%1$d aplicații găsite</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d aplicație adăugată în %2$s.</item>
+        <item quantity="few">%1$d de aplicații adăugate în %2$s.</item>
+        <item quantity="other">%1$d de aplicații adăugate în %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Se glisează %d aplicație</item>
+        <item quantity="few">Se glisează %d aplicații</item>
+        <item quantity="other">Se glisează %d aplicații</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">%d aplicație plasată pe ecranul de pornire</item>
+        <item quantity="few">%d aplicații plasate pe ecranul de pornire</item>
+        <item quantity="other">%d aplicații plasate pe ecranul de pornire</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">%1$s a fost plasată pe ecranul de pornire %2$d la %3$s %4$s</item>
+        <item quantity="few">%1$s a fost plasată pe ecranul de pornire %2$d la %3$s %4$s</item>
+        <item quantity="other">%1$s a fost plasată pe ecranul de pornire %2$d la %3$s %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplicație</item>
+        <item quantity="few">%1$d aplicații</item>
+        <item quantity="other">%1$d de aplicații</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d notificare</item>
+        <item quantity="few">%1$d notificări</item>
+        <item quantity="other">%1$d de notificări</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d notificare</item>
+        <item quantity="few">%1$s, %2$s, %3$d notificări</item>
+        <item quantity="other">%1$s, %2$s, %3$d de notificări</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">Coloana %d</item>
+        <item quantity="few">Coloana %d</item>
+        <item quantity="other">Coloana %d</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">Rândul %d</item>
+        <item quantity="few">Rândul %d</item>
+        <item quantity="other">Rândul %d</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Glisați %1$s pe poziția %2$d în andocare.</item>
+        <item quantity="few">Glisați %1$s pe poziția %2$d în andocare.</item>
+        <item quantity="other">Glisați %1$s pe poziția %2$d în andocare.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+        <item quantity="other">%d de notificări noi</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d notificare</item>
+        <item quantity="few">%1$s, %2$d notificări</item>
+        <item quantity="other">%1$s, %2$d notificări</item>
+    </plurals>
+</resources>

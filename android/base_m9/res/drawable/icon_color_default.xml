@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/dimens_36dp" android:width="@dimen/dimens_36dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/magic_color_quaternary" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="22.0dp" android:width="22.0dp">
+        <drawable app:firstLayerColor="@color/magic_primary_inverse" app:iconSrc="@drawable/icsvg_public_allergies_filled" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/magic_color_yoyo_fg_1" />
+    <size android:height="@dimen/yoyo_ui_14dp" android:width="294.0dp" />
+    <corners android:radius="@dimen/card_hpadding_default" />
+</shape>

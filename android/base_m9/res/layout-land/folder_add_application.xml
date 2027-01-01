@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.FolderAddButton android:id="@id/folder_add_button_view" android:background="@drawable/focusable_view_bg" android:focusable="true" style="@style/WorkspaceIcon.AppInFolder"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

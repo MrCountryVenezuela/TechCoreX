@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="calendar_week">
+        <item>Minggu</item>
+        <item>Senen</item>
+        <item>Selasa</item>
+        <item>Rebo</item>
+        <item>Kemis</item>
+        <item>Jemuwah</item>
+        <item>Setu</item>
+    </string-array>
+    <string-array name="select_form">
+        <item>Nganggo wallpaper layar ngarep</item>
+        <item>Nganggo wallpaper liyane</item>
+    </string-array>
+</resources>

@@ -1,0 +1,51 @@
+.class final Lcom/hihonor/framework/common/ReflectionUtils$2;
+.super Ljava/lang/Object;
+.source "ReflectionUtils.java"
+
+# interfaces
+.implements Ljava/security/PrivilegedAction;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/hihonor/framework/common/ReflectionUtils;->getField(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/reflect/Field;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic val$field:Ljava/lang/reflect/Field;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/reflect/Field;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/hihonor/framework/common/ReflectionUtils$2;->val$field:Ljava/lang/reflect/Field;
+
+    .line 203
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()Ljava/lang/Object;
+    .locals 1
+
+    iget-object p0, p0, Lcom/hihonor/framework/common/ReflectionUtils$2;->val$field:Ljava/lang/reflect/Field;
+
+    const/4 v0, 0x1
+
+    .line 206
+    invoke-virtual {p0, v0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

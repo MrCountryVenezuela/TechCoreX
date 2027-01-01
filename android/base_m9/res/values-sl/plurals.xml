@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_drawer_search_apps">
+        <item quantity="one">Št. najdenih programov: %1$d</item>
+        <item quantity="two">Št. najdenih programov: %1$d</item>
+        <item quantity="few">Št. najdenih programov: %1$d</item>
+        <item quantity="other">Št. najdenih programov: %1$d</item>
+    </plurals>
+    <plurals name="add_hide_app_to_folder_toast">
+        <item quantity="one">%1$d program je bil dodan v %2$s.</item>
+        <item quantity="two">%1$d aplikacij je bilo dodanih v %2$s.</item>
+        <item quantity="few">%1$d aplikacij je bilo dodanih v %2$s.</item>
+        <item quantity="other">%1$d aplikacij je bilo dodanih v %2$s.</item>
+    </plurals>
+    <plurals name="dragged_some_apps">
+        <item quantity="one">Premikanje %d aplikacije</item>
+        <item quantity="two">Premikanje %d aplikacij</item>
+        <item quantity="few">Premikanje %d aplikacij</item>
+        <item quantity="other">Premikanje %d aplikacij</item>
+    </plurals>
+    <plurals name="dropped_on_screen">
+        <item quantity="one">Na začetni zaslon je postavljena %d aplikacija</item>
+        <item quantity="two">Na začetni zaslon sta postavljeni %d aplikaciji</item>
+        <item quantity="few">Na začetni zaslon so postavljene %d aplikacije</item>
+        <item quantity="other">Na začetni zaslon je postavljenih %d aplikacij</item>
+    </plurals>
+    <plurals name="dropped_on_screen_row_column">
+        <item quantity="one">Aplikacija %1$s je postavljena na začetni zaslon %2$d, %3$s, %4$s</item>
+        <item quantity="two">Aplikacija %1$s je postavljena na začetni zaslon %2$d, %3$s, %4$s</item>
+        <item quantity="few">Aplikacija %1$s je postavljena na začetni zaslon %2$d, %3$s, %4$s</item>
+        <item quantity="other">Aplikacija %1$s je postavljena na začetni zaslon %2$d, %3$s, %4$s</item>
+    </plurals>
+    <plurals name="folder_app_count">
+        <item quantity="one">%1$d aplikacija</item>
+        <item quantity="two">%1$d aplikaciji</item>
+        <item quantity="few">%1$d aplikacije</item>
+        <item quantity="other">%1$d aplikacij</item>
+    </plurals>
+    <plurals name="folder_notification_count">
+        <item quantity="one">%1$d obvestilo</item>
+        <item quantity="two">%1$d obvestili</item>
+        <item quantity="few">%1$d obvestila</item>
+        <item quantity="other">%1$d obvestil</item>
+    </plurals>
+    <plurals name="folder_unread_count">
+        <item quantity="one">%1$s, %2$s, %3$d obvestilo</item>
+        <item quantity="two">%1$s, %2$s, %3$d obvestili</item>
+        <item quantity="few">%1$s, %2$s, %3$d obvestila</item>
+        <item quantity="other">%1$s, %2$s, %3$d obvestil</item>
+    </plurals>
+    <plurals name="long_press_item_moving_column">
+        <item quantity="one">%d. stolpec</item>
+        <item quantity="two">%d. stolpec</item>
+        <item quantity="few">%d. stolpec</item>
+        <item quantity="other">%d. stolpec</item>
+    </plurals>
+    <plurals name="long_press_item_moving_row">
+        <item quantity="one">%d. vrstica</item>
+        <item quantity="two">%d. vrstica</item>
+        <item quantity="few">%d. vrstica</item>
+        <item quantity="other">%d. vrstica</item>
+    </plurals>
+    <plurals name="moving_to_dock">
+        <item quantity="one">Povlecite %1$s, da prestavite %2$d v sidrišče.</item>
+        <item quantity="two">Povlecite %1$s, da prestavite %2$d v sidrišče.</item>
+        <item quantity="few">Povlecite %1$s, da prestavite %2$d v sidrišče.</item>
+        <item quantity="other">Povlecite %1$s, da prestavite %2$d v sidrišče.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d novo obvestilo</item>
+        <item quantity="two">%d novi obvestili</item>
+        <item quantity="few">%d nova obvestila</item>
+        <item quantity="other">%d novih obvestil</item>
+    </plurals>
+    <plurals name="unread_count">
+        <item quantity="one">%1$s, %2$d obvestilo</item>
+        <item quantity="two">%1$s, %2$d obvestili</item>
+        <item quantity="few">%1$s, %2$d obvestila</item>
+        <item quantity="other">%1$s, %2$d obvestil</item>
+    </plurals>
+</resources>

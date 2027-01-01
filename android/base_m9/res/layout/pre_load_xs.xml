@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="match_parent" android:layout_height="36.0dp" layout="@layout/pre_load_top_layout" />
+    <com.hihonor.android.launcher.cardstyle.jscard.preload.FrameLayoutShape android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginBottom="?androidhnext:elementsMarginVerticalM2" android:layout_marginStart="?androidhnext:elementsMarginVerticalM2" android:layout_marginEnd="?androidhnext:elementsMarginVerticalM2" app:colorFill="?androidhnext:colorControlNormal2" app:radiusCorner="?androidhnext:defaultCornerRadiusS" />
+</LinearLayout>

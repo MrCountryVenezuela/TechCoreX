@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+    <level name="0">
+        <target name="dragIcon">
+            <animator name="translate">
+                <parameter name="duration" val="250" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="scale">
+                <parameter name="duration" val="500" />
+                <parameter name="overshootfactor" val="1.2" />
+            </animator>
+        </target>
+        <target name="previewIcon">
+            <animator name="alpha">
+                <parameter name="fromAlpha" val="0" />
+                <parameter name="toAlpha" val="1" />
+            </animator>
+            <animator name="animset">
+                <parameter name="interpolator" val="0x20800ad" />
+                <parameter name="startOffset" val="50" />
+                <parameter name="duration" val="250" />
+            </animator>
+        </target>
+        <target name="tenAndElevenIcon">
+            <animator name="translate">
+                <parameter name="duration" val="250" />
+                <parameter name="interpolator" val="0x20800ad" />
+            </animator>
+            <animator name="scale">
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_40_80" />
+            </animator>
+            <animator name="alpha">
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_40_80" />
+            </animator>
+        </target>
+        <target name="beyondElevenIcon">
+            <animator name="translate">
+                <parameter name="duration" val="400" />
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_40_80" />
+            </animator>
+            <animator name="scale">
+                <parameter name="duration" val="500" />
+                <parameter name="overshootfactor" val="1.2" />
+            </animator>
+            <animator name="alpha">
+                <parameter name="interpolator" val="androidhnext:interpolator/cubic_bezier_interpolator_type_33_33" />
+            </animator>
+        </target>
+    </level>
+</scene>

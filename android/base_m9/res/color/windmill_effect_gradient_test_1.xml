@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:angle="0.0" android:type="linear" android:startX="11.0" android:startY="52.0" android:endX="49.48" android:endY="46.25"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/windwill_effect_color" android:offset="0.0" />
+    <item android:color="@color/magic_primary_inverse" android:offset="1.0" />
+</gradient>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="@dimen/card_preview_indicator_height" android:width="@dimen/card_preview_indicator_height">
+        <drawable android:height="@dimen/card_preview_indicator_height" android:width="@dimen/card_preview_indicator_height" android:viewportWidth="@dimen/wisdom_layout_viewport_height" android:viewportHeight="@dimen/wisdom_layout_viewport_height" app:autoMirrored="true" app:firstLayerAlpha="0.4" app:firstLayerColor="@color/custom_white_color" app:iconSrc="@drawable/icsvg_wisdom_layout" app:tint="@color/magic_primary_inverse" class="com.hihonor.uikit.hniconvectordrawable.widget.HnIconVectorDrawable"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </item>
+</layer-list>

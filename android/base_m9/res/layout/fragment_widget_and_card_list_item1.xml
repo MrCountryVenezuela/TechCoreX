@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:iaware_x2c="standard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.cardstyle.view.HnShadowLayoutImpl android:id="@id/item1_card_shadowlayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/item1_card_imageview" android:background="@color/preview_card_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" />
+    </com.hihonor.android.launcher.cardstyle.view.HnShadowLayoutImpl>
+    <com.hihonor.uikit.phone.hwtextview.widget.HwTextView android:textSize="?androidhnext:textSizeBody2" android:textColor="@color/custom_card_text_color" android:gravity="center" android:id="@id/item1_card_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/app_card_customize_text_padding" android:layout_marginBottom="@dimen/app_card_customize_between_padding_v" android:fontFamily="?androidhnext:textFontFamilyRegular" />
+</LinearLayout>

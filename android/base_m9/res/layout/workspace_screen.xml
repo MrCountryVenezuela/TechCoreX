@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hihonor.android.launcher.WorkspaceCellLayout android:id="@id/workspace_screen" android:focusable="false" android:clipChildren="false" android:clipToPadding="false" android:hapticFeedbackEnabled="false" launcher:heightGap="@dimen/workspace_height_gap" app:iaware_x2c="standard" launcher:maxGap="@dimen/workspace_max_gap" launcher:supportDynamicCells="true" launcher:widthGap="@dimen/workspace_width_gap" style="@style/WorkspaceScreen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <com.hihonor.android.launcher.HomeIconContainer android:id="@id/default_screen_home_layout" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <com.hihonor.uikit.hwbutton.widget.HwButton android:id="@id/default_screen_home_icon" android:focusable="false" android:visibility="visible" android:layout_width="@dimen/home_bg_w" android:layout_height="@dimen/home_bg_h" android:layout_marginTop="@dimen/home_marginTop" android:contentDescription="@string/button_default_screen" android:alpha="0.0" style="@style/default_screen_home_style" />
+    </com.hihonor.android.launcher.HomeIconContainer>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <FrameLayout android:layout_gravity="end|top" android:id="@id/lockscreen_share" android:visibility="invisible" android:layout_width="@dimen/magic_cube_share_background_width" android:layout_height="@dimen/magic_cube_share_background_width">
+            <com.hihonor.uikit.hwbutton.widget.HwButton android:id="@id/lockscreen_share_bg" android:background="@drawable/bg_gallery_wallpaper_icon_background" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.hihonor.android.widget.HwTextView android:layout_gravity="center" android:id="@id/lockscreen_share_icon" android:background="@drawable/ic_public_share_filled" android:layout_width="@dimen/magic_cube_share_icon_width" android:layout_height="@dimen/magic_cube_share_icon_width" />
+        </FrameLayout>
+    </FrameLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/cell_minus" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/celllayout_minus_margin_top" android:layout_marginBottom="@dimen/celllayout_minus_margin_bottom" android:layout_alignParentBottom="true" android:onClick="onClickCellLayoutMinus" android:contentDescription="@string/button_delete_screen" android:layout_marginEnd="@dimen/celllayout_minus_margin_right" />
+        <com.hihonor.uikit.phone.hwimageview.widget.HwImageView android:id="@id/cell_add" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:onClick="onClickCellLayoutAdd" android:contentDescription="@string/add_new_screen" />
+    </RelativeLayout>
+</com.hihonor.android.launcher.WorkspaceCellLayout>
