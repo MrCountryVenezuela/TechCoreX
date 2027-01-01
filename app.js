@@ -255,11 +255,11 @@
       runHeroCountUp();
     }, 180);
 
-    // Dock logo cleanly into navbar and remove overlay right as glide lands
+    // Dock logo cleanly into navbar exactly 1 second after the 3s intro
     setTimeout(() => {
       document.body.classList.add('logo-docked');
       introSplash.classList.add('is-done');
-    }, 860);
+    }, 1000);
   }
 
   if (introSplash && !reducedMotion) {
