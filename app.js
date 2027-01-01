@@ -821,7 +821,7 @@
 
   // =========================================================================
   // Extended & Enhanced Background Soundtrack (85% volume, icon-only toggle)
-  // Dual-deck seamless crossfade loop + subtle Web Audio EQ/Limiter mastering
+  // Dual-deck seamless crossfade loop + safe Web Audio EQ/Limiter mastering
   // =========================================================================
   (function initBackgroundAudio() {
     const AUDIO_SRC = '/TechCoreX_final_al_ritmo_1080x1920_60fps.mp3';
@@ -834,33 +834,42 @@
     function makeDeck() {
       const a = new Audio(AUDIO_SRC);
       a.preload = 'auto';
-      a.crossOrigin = 'anonymous';
       a.playsInline = true;
       a.loop = false;
-      a.volume = 1;
+      a.volume = TARGET_VOLUME;
       return a;
     }
 
     const decks = [makeDeck(), makeDeck()];
     let activeIdx = 0;
-    let isEnabled = true; // Permanece activo por defecto
+    let isEnabled = true; // Activo por defecto
     let isPlaying = false;
     let isCrossfading = false;
     let crossfadeRaf = null;
     let monitorTimer = null;
 
-    // Web Audio API mastering chain (warmth + clarity + soft limiter)
+    // Web Audio API mastering chain (solo se conecta cuando AudioContext está 'running')
     let audioCtx = null;
     let masterGain = null;
     let deckGains = [];
     let webAudioReady = false;
 
-    function setupWebAudio() {
-      if (webAudioReady) return true;
+    async function ensureWebAudioIfRunning() {
+      if (webAudioReady) {
+        if (audioCtx && audioCtx.state === 'suspended') {
+          try { await audioCtx.resume(); } catch { /* ignore */ }
+        }
+        return audioCtx && audioCtx.state === 'running';
+      }
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
       if (!AudioCtx) return false;
       try {
-        audioCtx = new AudioCtx();
+        if (!audioCtx) audioCtx = new AudioCtx();
+        if (audioCtx.state === 'suspended') {
+          await audioCtx.resume();
+        }
+        // Nunca conectar createMediaElementSource si AudioContext no está running
+        if (audioCtx.state !== 'running') return false;
 
         const lowShelf = audioCtx.createBiquadFilter();
         lowShelf.type = 'lowshelf';
@@ -886,9 +895,10 @@
         compressor.release.value = 0.18;
 
         masterGain = audioCtx.createGain();
-        masterGain.gain.value = 0.0001;
+        masterGain.gain.value = TARGET_VOLUME;
 
         deckGains = decks.map((deck, i) => {
+          deck.volume = 1;
           const src = audioCtx.createMediaElementSource(deck);
           const g = audioCtx.createGain();
           g.gain.value = i === activeIdx ? 1 : 0;
@@ -920,22 +930,10 @@
       }
     }
 
-    function applyMasterVolume(rampSec = 0.45) {
-      if (webAudioReady && masterGain && audioCtx) {
-        const now = audioCtx.currentTime;
-        masterGain.gain.cancelScheduledValues(now);
-        masterGain.gain.setValueAtTime(Math.max(masterGain.gain.value, 0.0001), now);
-        masterGain.gain.linearRampToValueAtTime(TARGET_VOLUME, now + rampSec);
-      } else if (!isCrossfading) {
-        decks[activeIdx].volume = TARGET_VOLUME;
-        decks[1 - activeIdx].volume = 0;
-      }
-    }
-
     function updateUI() {
       toggleBtn.classList.toggle('is-on', isEnabled);
       toggleBtn.setAttribute('aria-pressed', String(isEnabled));
-      toggleBtn.setAttribute('aria-label', isEnabled ? 'Silenciar sonido de fondo' : 'Activar sonido de fondo');
+      toggleBtn.setAttribute('aria-label', isEnabled ? 'Pausar sonido de fondo' : 'Reproducir sonido de fondo');
     }
 
     function startCrossfadeToNextDeck() {
@@ -1008,37 +1006,35 @@
       });
     });
 
-    async function startOrResumePlayback() {
-      if (!isEnabled) return false;
-      if (isPlaying) return true;
-
-      setupWebAudio();
-      if (webAudioReady && audioCtx && audioCtx.state === 'suspended') {
-        try {
-          await audioCtx.resume();
-        } catch {
-          // Will retry on next user gesture
-        }
-      }
-
+    async function playMusic(fromGesture = false) {
       const activeDeck = decks[activeIdx];
-      // Si el deck terminó o no es válido, reinicia desde 0; si no, continúa donde se quedó
+      // Si terminó, reinicia desde 0; si estaba pausado, continúa donde se quedó
       if (activeDeck.ended || (activeDeck.duration && activeDeck.currentTime >= activeDeck.duration - 0.15)) {
         activeDeck.currentTime = 0;
       }
 
+      if (fromGesture) {
+        await ensureWebAudioIfRunning();
+      }
+
+      if (webAudioReady && masterGain && audioCtx) {
+        masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+        masterGain.gain.setValueAtTime(TARGET_VOLUME, audioCtx.currentTime);
+      }
       setDeckLevel(activeIdx, 1);
       setDeckLevel(1 - activeIdx, 0);
-      if (!webAudioReady) {
-        activeDeck.volume = TARGET_VOLUME;
-      }
 
       try {
         await activeDeck.play();
         isPlaying = true;
-        applyMasterVolume(0.55);
+        isEnabled = true;
         startLoopMonitor();
         removeUnlockListeners();
+        updateUI();
+        // Si arrancó en autoplay nativo, intenta activar ecualización si el contexto está disponible
+        if (!fromGesture) {
+          ensureWebAudioIfRunning();
+        }
         return true;
       } catch {
         isPlaying = false;
@@ -1046,30 +1042,19 @@
       }
     }
 
-    function pausePlayback() {
+    function pauseMusic() {
       isPlaying = false;
+      isEnabled = false;
       isCrossfading = false;
       clearInterval(monitorTimer);
       cancelAnimationFrame(crossfadeRaf);
+      removeUnlockListeners();
 
-      if (webAudioReady && masterGain && audioCtx) {
-        const now = audioCtx.currentTime;
-        masterGain.gain.cancelScheduledValues(now);
-        masterGain.gain.setValueAtTime(Math.max(masterGain.gain.value, 0.0001), now);
-        masterGain.gain.linearRampToValueAtTime(0.0001, now + 0.2);
-        setTimeout(() => {
-          if (!isPlaying) {
-            // Pausa preservando currentTime para continuar donde se quedó
-            decks[activeIdx].pause();
-            decks[1 - activeIdx].pause();
-            decks[1 - activeIdx].currentTime = 0;
-          }
-        }, 220);
-      } else {
-        decks[activeIdx].pause();
-        decks[1 - activeIdx].pause();
-        decks[1 - activeIdx].currentTime = 0;
-      }
+      // Pausa de inmediato preservando currentTime para reanudar donde se quedó
+      decks[activeIdx].pause();
+      decks[1 - activeIdx].pause();
+      decks[1 - activeIdx].currentTime = 0;
+      updateUI();
     }
 
     function onFirstGesture(e) {
@@ -1078,37 +1063,38 @@
         return;
       }
       if (e.target && toggleBtn.contains(e.target)) return;
-      startOrResumePlayback();
+      playMusic(true);
     }
 
     function addUnlockListeners() {
       window.addEventListener('pointerdown', onFirstGesture, { passive: true });
       window.addEventListener('touchstart', onFirstGesture, { passive: true });
+      window.addEventListener('click', onFirstGesture, { passive: true });
       window.addEventListener('keydown', onFirstGesture, { passive: true });
     }
 
     function removeUnlockListeners() {
       window.removeEventListener('pointerdown', onFirstGesture);
       window.removeEventListener('touchstart', onFirstGesture);
+      window.removeEventListener('click', onFirstGesture);
       window.removeEventListener('keydown', onFirstGesture);
     }
 
     toggleBtn.addEventListener('click', () => {
-      if (isEnabled) {
-        isEnabled = false;
-        removeUnlockListeners();
-        pausePlayback();
-        updateUI();
+      if (isPlaying) {
+        // Si está sonando -> pausa la música
+        pauseMusic();
       } else {
+        // Si estaba pausada o bloqueada por el navegador -> reproduce / continúa
         isEnabled = true;
         updateUI();
-        startOrResumePlayback();
+        playMusic(true);
       }
     });
 
-    // Inicia activo por defecto; si el navegador bloquea autoplay, arranca al primer toque/clic
+    // Inicia activo por defecto; intenta reproducir al cargar y desbloquea al primer toque si el navegador bloquea autoplay
     updateUI();
-    startOrResumePlayback().then((started) => {
+    playMusic(false).then((started) => {
       if (!started && isEnabled) {
         addUnlockListeners();
       }
