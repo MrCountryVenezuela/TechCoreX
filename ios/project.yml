@@ -32,6 +32,41 @@ targets:
       - path: Resources
         excludes:
           - Info.plist
+    info:
+      path: Resources/Info.plist
+      properties:
+        CADisableMinimumFrameRateOnPhone: true
+        CFBundleDevelopmentRegion: $(DEVELOPMENT_LANGUAGE)
+        CFBundleDisplayName: TechCore X
+        CFBundleExecutable: $(EXECUTABLE_NAME)
+        CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
+        CFBundleInfoDictionaryVersion: "6.0"
+        CFBundleLocalizations:
+          - en
+          - es
+        CFBundleName: $(PRODUCT_NAME)
+        CFBundlePackageType: $(PRODUCT_BUNDLE_PACKAGE_TYPE)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationQueriesSchemes:
+          - whatsapp
+          - https
+        LSRequiresIPhoneOS: true
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
+        NSLocationDefaultAccuracyReduced: true
+        NSLocationWhenInUseUsageDescription: TechCore X uses your approximate location to detect your country and adapt regional network bands and device variants.
+        UIAppFonts:
+          - original_surfer.ttf
+          - unbounded_extrabold.ttf
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIRequiredDeviceCapabilities:
+          - arm64
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
     settings:
       base:
         PRODUCT_NAME: TechCoreX

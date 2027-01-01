@@ -7,6 +7,10 @@ struct HardwareSnapshot {
     let modelName: String
     let modelIdentifier: String
     let iosVersion: String
+    let displayRefreshRateHz: Int
+    let displayRefreshRateText: String
+    let isProMotionDisplay: Bool
+    let isLowPowerMode: Bool
     let batteryPercentage: Int
     let batteryStateText: String
     let isCharging: Bool
@@ -21,6 +25,39 @@ struct HardwareSnapshot {
     let cpuCores: Int
 }
 
+/// Lightweight UIViewRepresentable bridge that reports the active view's UIScreen
+/// (`view.window?.windowScene?.screen ?? UIScreen.main`) to DeviceHardwareMonitor.
+struct HardwareScreenReader: UIViewRepresentable {
+    let onScreenResolved: (UIScreen) -> Void
+
+    func makeUIView(context: Context) -> ScreenObserverUIView {
+        let view = ScreenObserverUIView()
+        view.onScreenResolved = onScreenResolved
+        view.isUserInteractionEnabled = false
+        view.backgroundColor = .clear
+        return view
+    }
+
+    func updateUIView(_ uiView: ScreenObserverUIView, context: Context) {
+        uiView.onScreenResolved = onScreenResolved
+        uiView.reportScreen()
+    }
+
+    final class ScreenObserverUIView: UIView {
+        var onScreenResolved: ((UIScreen) -> Void)?
+
+        override func didMoveToWindow() {
+            super.didMoveToWindow()
+            reportScreen()
+        }
+
+        func reportScreen() {
+            let resolvedScreen = window?.windowScene?.screen ?? UIScreen.main
+            onScreenResolved?(resolvedScreen)
+        }
+    }
+}
+
 @MainActor
 final class DeviceHardwareMonitor: ObservableObject {
     @Published private(set) var snapshot: HardwareSnapshot
@@ -30,16 +67,27 @@ final class DeviceHardwareMonitor: ObservableObject {
     private var refreshTimer: Timer?
     private var currentNetworkText: String = L10n.tr("hw_net_wifi")
     private var isNetworkConnected: Bool = true
+    private weak var activeScreen: UIScreen?
 
     init() {
         UIDevice.current.isBatteryMonitoringEnabled = true
-        self.snapshot = Self.buildSnapshot(networkText: L10n.tr("hw_net_wifi"), connected: true)
+        self.snapshot = Self.buildSnapshot(
+            networkText: L10n.tr("hw_net_wifi"),
+            connected: true,
+            screen: nil
+        )
         startMonitoring()
     }
 
     deinit {
         pathMonitor.cancel()
         refreshTimer?.invalidate()
+    }
+
+    func updateScreen(_ screen: UIScreen) {
+        guard activeScreen !== screen else { return }
+        activeScreen = screen
+        refresh()
     }
 
     func startMonitoring() {
@@ -90,6 +138,14 @@ final class DeviceHardwareMonitor: ObservableObject {
             Task { @MainActor in self?.refresh() }
         }
 
+        NotificationCenter.default.addObserver(
+            forName: Notification.Name.NSProcessInfoPowerStateDidChange,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor in self?.refresh() }
+        }
+
         refreshTimer?.invalidate()
         refreshTimer = Timer.scheduledTimer(withTimeInterval: 4.0, repeats: true) { [weak self] _ in
             Task { @MainActor in self?.refresh() }
@@ -97,14 +153,43 @@ final class DeviceHardwareMonitor: ObservableObject {
     }
 
     func refresh() {
-        snapshot = Self.buildSnapshot(networkText: currentNetworkText, connected: isNetworkConnected)
+        snapshot = Self.buildSnapshot(
+            networkText: currentNetworkText,
+            connected: isNetworkConnected,
+            screen: activeScreen
+        )
     }
 
-    private static func buildSnapshot(networkText: String, connected: Bool) -> HardwareSnapshot {
+    private static func resolveActiveScreen(preferred: UIScreen?) -> UIScreen {
+        if let preferred {
+            return preferred
+        }
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        if let foreground = scenes.first(where: { $0.activationState == .foregroundActive }) {
+            return foreground.screen
+        }
+        return scenes.first?.screen ?? UIScreen.main
+    }
+
+    private static func buildSnapshot(
+        networkText: String,
+        connected: Bool,
+        screen: UIScreen?
+    ) -> HardwareSnapshot {
         let device = UIDevice.current
         let identifier = hardwareIdentifier()
         let friendlyModel = mapIdentifierToMarketingName(identifier)
         let iosVer = "\(device.systemName) \(device.systemVersion)"
+
+        // True native screen refresh rate (never drops to 30 Hz on idle unlike passive CADisplayLink)
+        let resolvedScreen = resolveActiveScreen(preferred: screen)
+        let maxFPS = max(60, resolvedScreen.maximumFramesPerSecond)
+        let lowPower = ProcessInfo.processInfo.isLowPowerModeEnabled
+        let isProMotion = maxFPS > 60
+        let effectiveHz = (lowPower && maxFPS > 60) ? 60 : maxFPS
+        let refreshRateText = (lowPower && maxFPS > 60)
+            ? L10n.tr("hw_refresh_low_power")
+            : "\(maxFPS) Hz"
 
         let rawBattery = device.batteryLevel
         let batteryPct = rawBattery < 0 ? 100 : Int(round(rawBattery * 100))
@@ -149,6 +234,10 @@ final class DeviceHardwareMonitor: ObservableObject {
             modelName: friendlyModel,
             modelIdentifier: identifier,
             iosVersion: iosVer,
+            displayRefreshRateHz: effectiveHz,
+            displayRefreshRateText: refreshRateText,
+            isProMotionDisplay: isProMotion,
+            isLowPowerMode: lowPower,
             batteryPercentage: batteryPct,
             batteryStateText: batteryStateStr,
             isCharging: isCharging,

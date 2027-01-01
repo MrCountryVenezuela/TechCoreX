@@ -72,6 +72,10 @@
 "hw_network" = "Network";
 "hw_memory" = "RAM";
 "hw_processor" = "CPU Cores";
+"hw_refresh_rate" = "Display";
+"hw_refresh_low_power" = "60 Hz (Low Power)";
+"hw_refresh_promotion" = "ProMotion";
+"hw_refresh_standard" = "Standard";
 "hw_battery_charging" = "Charging";
 "hw_battery_full" = "Full";
 "hw_battery_unplugged" = "On Battery";

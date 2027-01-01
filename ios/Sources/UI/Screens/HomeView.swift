@@ -142,20 +142,22 @@ struct HomeView: View {
                                     )
                                 }
 
-                                // Thermal & Network status row
-                                HStack(spacing: 12) {
-                                    HStack(spacing: 8) {
+                                // Thermal, Network & Display Refresh Rate status row
+                                HStack(spacing: 10) {
+                                    HStack(spacing: 7) {
                                         Image(systemName: "thermometer.medium")
                                             .foregroundColor(hw.thermalStateColor)
                                         VStack(alignment: .leading, spacing: 1) {
                                             Text(L10n.tr("hw_thermal"))
                                                 .font(.caption2)
                                                 .foregroundColor(palette.textSecondary)
+                                                .lineLimit(1)
                                             Text(hw.thermalStateText)
                                                 .font(.caption.weight(.bold))
                                                 .foregroundColor(hw.thermalStateColor)
+                                                .lineLimit(1)
                                         }
-                                        Spacer()
+                                        Spacer(minLength: 0)
                                     }
                                     .padding(10)
                                     .frame(maxWidth: .infinity)
@@ -164,18 +166,20 @@ struct HomeView: View {
                                             .fill(hw.thermalStateColor.opacity(0.12))
                                     )
 
-                                    HStack(spacing: 8) {
+                                    HStack(spacing: 7) {
                                         Image(systemName: hw.networkConnected ? "wifi" : "wifi.slash")
                                             .foregroundColor(hw.networkConnected ? palette.accent : Color(hex: 0xEF4444))
                                         VStack(alignment: .leading, spacing: 1) {
                                             Text(L10n.tr("hw_network"))
                                                 .font(.caption2)
                                                 .foregroundColor(palette.textSecondary)
+                                                .lineLimit(1)
                                             Text(hw.networkStatusText)
                                                 .font(.caption.weight(.bold))
                                                 .foregroundColor(palette.textPrimary)
+                                                .lineLimit(1)
                                         }
-                                        Spacer()
+                                        Spacer(minLength: 0)
                                     }
                                     .padding(10)
                                     .frame(maxWidth: .infinity)
@@ -184,6 +188,38 @@ struct HomeView: View {
                                             .fill(palette.accent.opacity(0.12))
                                     )
                                 }
+
+                                // Real Display Refresh Rate (ProMotion 120 Hz / 60 Hz / Low Power)
+                                HStack(spacing: 10) {
+                                    Image(systemName: "waveform.path.ecg")
+                                        .font(.subheadline.weight(.semibold))
+                                        .foregroundColor(hw.isProMotionDisplay && !hw.isLowPowerMode ? Color(hex: 0x38BDF8) : palette.secondaryAccent)
+                                    VStack(alignment: .leading, spacing: 1) {
+                                        Text(L10n.tr("hw_refresh_rate"))
+                                            .font(.caption2)
+                                            .foregroundColor(palette.textSecondary)
+                                        Text(hw.displayRefreshRateText)
+                                            .font(.caption.weight(.bold))
+                                            .foregroundColor(palette.textPrimary)
+                                    }
+                                    Spacer()
+                                    Text(hw.isProMotionDisplay ? L10n.tr("hw_refresh_promotion") : L10n.tr("hw_refresh_standard"))
+                                        .font(.caption2.weight(.bold))
+                                        .foregroundColor(hw.isProMotionDisplay ? palette.accent : palette.textSecondary)
+                                        .padding(.horizontal, 10)
+                                        .padding(.vertical, 4)
+                                        .background(
+                                            Capsule().fill(
+                                                (hw.isProMotionDisplay ? palette.accent : palette.textTertiary).opacity(0.16)
+                                            )
+                                        )
+                                }
+                                .padding(10)
+                                .frame(maxWidth: .infinity)
+                                .background(
+                                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                                        .fill(palette.secondaryAccent.opacity(0.12))
+                                )
                             }
                         }
 
@@ -280,6 +316,12 @@ struct HomeView: View {
             .navigationDestination(for: DeviceModel.self) { device in
                 DeviceDetailView(device: device)
             }
+        }
+        .background {
+            HardwareScreenReader { screen in
+                hardwareMonitor.updateScreen(screen)
+            }
+            .frame(width: 0, height: 0)
         }
         .onAppear {
             hardwareMonitor.refresh()

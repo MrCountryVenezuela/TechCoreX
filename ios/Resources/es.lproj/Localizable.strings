@@ -72,6 +72,10 @@
 "hw_network" = "Red";
 "hw_memory" = "RAM";
 "hw_processor" = "Núcleos CPU";
+"hw_refresh_rate" = "Pantalla";
+"hw_refresh_low_power" = "60 Hz (Ahorro)";
+"hw_refresh_promotion" = "ProMotion";
+"hw_refresh_standard" = "Estándar";
 "hw_battery_charging" = "Cargando";
 "hw_battery_full" = "Completa";
 "hw_battery_unplugged" = "Con batería";
