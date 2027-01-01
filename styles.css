@@ -35,6 +35,15 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.34, 1.48, 0.64, 1);
   --demo-scale: 1;
+
+  /* Negro-Azulejo Button Palette */
+  --btn-tile-bg: #0e2b35;
+  --btn-tile-bg-hover: #143a47;
+  --btn-tile-bg-deep: #091d25;
+  --btn-tile-fg: #2dd4bf;
+  --btn-tile-border: rgba(45, 212, 191, 0.24);
+  --btn-tile-border-hover: rgba(45, 212, 191, 0.5);
+  --btn-tile-glow: rgba(45, 212, 191, 0.3);
 }
 
 [data-theme="dark"] {
@@ -236,15 +245,16 @@ button {
   gap: 6px;
   height: 36px;
   min-width: 36px;
-  padding: 0 12px;
+  padding: 0 13px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  background: var(--btn-tile-bg);
+  border: 1px solid var(--btn-tile-border);
   font-size: 12px;
-  font-weight: 500;
-  color: var(--text-muted);
+  font-weight: 600;
+  color: var(--btn-tile-fg);
   white-space: nowrap;
   flex-shrink: 0;
-  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, transform 0.2s var(--ease-out), box-shadow 0.2s ease;
 }
 
 #theme-toggle {
@@ -253,12 +263,14 @@ button {
 }
 
 .icon-pill:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-  background: var(--bg-subtle);
+  color: var(--btn-tile-fg);
+  border-color: var(--btn-tile-border-hover);
+  background: var(--btn-tile-bg-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -10px var(--btn-tile-glow);
 }
 
-/* Primary Animated Download Button */
+/* Primary Animated Download Button (Negro-Azulejo) */
 .btn-download {
   position: relative;
   overflow: hidden;
@@ -266,16 +278,17 @@ button {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 9px 18px;
+  padding: 9px 19px;
   border-radius: 999px;
-  background: var(--accent);
-  color: var(--accent-fg);
+  background: var(--btn-tile-bg);
+  border: 1px solid var(--btn-tile-border);
+  color: var(--btn-tile-fg);
   font-size: 13.5px;
   font-weight: 600;
   letter-spacing: -0.01em;
   white-space: nowrap;
   flex-shrink: 0;
-  transition: transform 0.28s var(--ease-out), box-shadow 0.28s ease;
+  transition: transform 0.28s var(--ease-out), box-shadow 0.28s ease, background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .btn-download-lg {
@@ -288,14 +301,16 @@ button {
   position: absolute;
   inset: 0;
   transform: translateX(-125%) skewX(-18deg);
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  background: linear-gradient(90deg, transparent, rgba(45, 212, 191, 0.22), transparent);
   transition: transform 0.72s var(--ease-out);
   pointer-events: none;
 }
 
 .btn-download:hover {
+  background: var(--btn-tile-bg-hover);
+  border-color: var(--btn-tile-border-hover);
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px -12px rgba(29, 78, 216, 0.55);
+  box-shadow: 0 14px 32px -12px var(--btn-tile-glow);
 }
 
 .btn-download:hover::after {
@@ -309,19 +324,23 @@ button {
 .btn-secondary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   padding: 14px 22px;
   border-radius: 999px;
-  border: 1px solid var(--border-strong);
+  background: var(--btn-tile-bg-deep);
+  border: 1px solid var(--btn-tile-border);
   font-size: 14px;
-  font-weight: 500;
-  color: var(--text);
-  transition: background-color 0.25s ease, transform 0.25s var(--ease-out);
+  font-weight: 600;
+  color: var(--btn-tile-fg);
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s var(--ease-out), box-shadow 0.25s ease;
 }
 
 .btn-secondary:hover {
-  background: var(--bg-subtle);
+  background: var(--btn-tile-bg);
+  border-color: var(--btn-tile-border-hover);
   transform: translateY(-1px);
+  box-shadow: 0 12px 26px -12px var(--btn-tile-glow);
 }
 
 /* ==========================================================================
@@ -699,24 +718,27 @@ button {
 }
 
 .tab-chip {
-  padding: 8px 15px;
+  padding: 8px 16px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  background: var(--btn-tile-bg-deep);
+  border: 1px solid var(--btn-tile-border);
   font-size: 13px;
-  font-weight: 500;
-  color: var(--text-muted);
+  font-weight: 600;
+  color: rgba(45, 212, 191, 0.72);
   transition: all 0.25s var(--ease-out);
 }
 
 .tab-chip:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
+  background: var(--btn-tile-bg);
+  color: var(--btn-tile-fg);
+  border-color: var(--btn-tile-border-hover);
 }
 
 .tab-chip.active {
-  background: var(--text);
-  color: var(--bg);
-  border-color: var(--text);
+  background: var(--btn-tile-bg);
+  color: var(--btn-tile-fg);
+  border-color: var(--btn-tile-border-hover);
+  box-shadow: 0 8px 20px -10px var(--btn-tile-glow);
 }
 
 .spec-field-grid {
@@ -1029,19 +1051,20 @@ button {
   width: 34px;
   height: 34px;
   border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--bg-subtle);
+  border: 1px solid var(--btn-tile-border);
+  background: var(--btn-tile-bg);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--text-muted);
+  color: var(--btn-tile-fg);
   flex-shrink: 0;
-  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .modal-close:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
+  color: var(--btn-tile-fg);
+  background: var(--btn-tile-bg-hover);
+  border-color: var(--btn-tile-border-hover);
   transform: rotate(90deg);
 }
 
@@ -1608,20 +1631,22 @@ button {
   top: 14px;
   right: 18px;
   z-index: 210;
-  padding: 6px 13px;
+  padding: 6px 14px;
   border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--bg) 28%, transparent);
+  border: 1px solid var(--btn-tile-border);
   font-family: var(--font-mono);
   font-size: 11px;
-  color: var(--bg);
-  background: transparent;
+  font-weight: 600;
+  color: var(--btn-tile-fg);
+  background: var(--btn-tile-bg);
   opacity: 0;
   animation: introFade 0.5s ease 0.7s forwards;
-  transition: background 0.2s ease, opacity 0.3s ease;
+  transition: background 0.2s ease, border-color 0.2s ease, opacity 0.3s ease;
 }
 
 .intro-skip:hover {
-  background: color-mix(in srgb, var(--bg) 14%, transparent);
+  background: var(--btn-tile-bg-hover);
+  border-color: var(--btn-tile-border-hover);
 }
 
 /* Leaving state (at 3.0s): curtain splits, content lifts out, logo glides 1.0s to navbar */
@@ -1739,24 +1764,23 @@ body.intro-done .hero-enter-6 { transition-delay: 0.28s; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--glass-bg);
-  border: 1px solid var(--border-strong);
+  background: var(--btn-tile-bg-deep);
+  border: 1px solid var(--btn-tile-border);
   box-shadow: var(--shadow-lg);
-  backdrop-filter: blur(16px) saturate(140%);
-  -webkit-backdrop-filter: blur(16px) saturate(140%);
-  color: var(--text-muted);
+  color: rgba(45, 212, 191, 0.5);
   cursor: pointer;
-  transition: transform 0.2s var(--ease-out), border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+  transition: transform 0.2s var(--ease-out), border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 body[data-ui-style="material"] .bgm-fab {
-  background: var(--bg-elevated);
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
+  background: var(--btn-tile-bg-deep);
 }
 
 .bgm-fab:hover {
+  background: var(--btn-tile-bg-hover);
+  border-color: var(--btn-tile-border-hover);
   transform: scale(1.06);
+  box-shadow: 0 10px 24px -10px var(--btn-tile-glow);
 }
 
 .bgm-fab:active {
@@ -1764,8 +1788,9 @@ body[data-ui-style="material"] .bgm-fab {
 }
 
 .bgm-fab.is-on {
-  color: var(--accent);
-  border-color: color-mix(in srgb, var(--accent) 48%, var(--border-strong));
+  background: var(--btn-tile-bg);
+  color: var(--btn-tile-fg);
+  border-color: var(--btn-tile-border-hover);
 }
 
 .bgm-fab .bgm-icon-off {
