@@ -515,7 +515,7 @@
       if (apk) {
         const sizeMb = (apk.size / (1024 * 1024)).toFixed(1);
         const metaEl = document.getElementById('release-apk-meta');
-        if (metaEl) metaEl.textContent = `Compatible para Android (11 o superior) y iOS (16 o superior) · ${apk.name} (${sizeMb} MB)`;
+        if (metaEl) metaEl.textContent = `Compatible para Android (11 o superior), iOS (16 o superior) y Windows 10/11 · ${apk.name} (${sizeMb} MB)`;
       }
     })
     .catch(() => {
